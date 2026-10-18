@@ -1,0 +1,202 @@
+New String File Variogram
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Indicator variogram modelling
+ > 
+Variogram
+ > 
+String File Variogram
+Overview
+Procedures
+Examples
+GEOVIA Surpac
+ Print 
+New string file variogram
+You use this function to calculate an experimental variogram from string file data.
+Note
+: This function is useful for calculating a small number of variograms. Best practice for determining 2D or 3D anisotropy ratios is to use a 
+Variogram Map
+.
+To run this function:
+ Choose 
+Block model > Geostatistics > Variogram modelling 
+to launch the 
+Variogram modelling window
+, and then choose 
+File > New > String file variogram
+.
+Fields on the 
+Basic 
+tab of the 
+Variogram Calculation
+ form
+Field
+Description
+Location, Id range, String range
+Specify the sample population by providing the Location, Id range and String range of the string file(s) data. If the String range is left blank, all strings in the specified files will be used. 
+D field, Minimum value, Maximum value
+Provide the description field containing the data. You may also enter minimum and/or maximum values by which to constrain the sample selection. If no minimum and/or maximum value are specified, then no constraints will be applied. 
+Data Selection Windows
+You can calculate a variogram in any direction. The variogram is a search cone (or pyramid) around a central search line. 
+Search type
+Cone
+. The area that the variogram uses for the search is in the shape of a cone. The cone can be limited in length, depending on the 
+Spread limit
+ setting that you enter, and you can extend a cylinder from the flat end of the cone for a specified 
+Maximum distance
+.
+1. spread.
+2. spread limit 
+3. search line
+Pyramid
+. The area that the variogram uses for the search is in the shape of a pyramid. The pyramid can be limited in length, depending on the 
+horizontal spread limit
+ and 
+vertical spread limit
+ settings that you enter, and you can extend a rectangular prism from the base of the pyramid for a specified 
+Maximum distance
+. The 
+Pyramid
+ type is useful if you need to increase the height or width of the search area, rather than having a search area that extends equally in all directions.
+Tip
+: To create a solid and a string file that show the search cone or pyramid, add the following to 
+SSI_ETC\default.ssi
+, and then, in the 
+Variogram Calculation
+ form (or 
+Indicator Variogram Calculation
+ form), click 
+Apply
+. The solid and string files, 
+debug0.dtm
+ and 
+debug0.str
+, are created in the working directory. They show the search shapes around a sample point with the coordinates 10,10,5.
+debug_vg_search_constraints=debug
+ debug_vg_sample_x=10
+ debug_vg_sample_y=10
+ debug_vg_sample_z=5
+Azimuth
+The azimuth is the direction of the search line in a horizontal plane. The value entered is a decimal angle in the range 0 to 360 degrees.
+Plunge
+The plunge is the angle made by the search line with the horizontal in the direction of the azimuth and is entered as a decimal angle in the range -90 degrees (vertically down) to 90 degrees (vertically up). 
+Spread
+This field is available only when 
+Search Type
+ is 
+Cone
+. For each window you are asked to specify a search spread (angular tolerance) which is the angle (in decimal degrees) between the search line and the edge of the window (search cone). The value for the spread must be from 0 to 90. A spread of 90 degrees will generate an omnidirectional variogram.
+ For example, a spread of 5 degrees and an azimuth of 45 degrees will result in a search between 40 and 50 degrees.
+Spread limit
+This field is available only when 
+Search Type
+ is 
+Cone
+. The lateral extent of the search may be restricted by a spread limit which is the maximum distance (in units of measure) which the search may extend from the search line. In effect, the search cone degenerates to a search cylinder with a radius equal to the spread limit. No limit is applied if this field is left blank.
+Horizontal spread
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. 
+Horizontal spread
+ is the horizontal angle (in decimal degrees) between the search line and the edge of the search pyramid.
+The following diagram shows the 
+Horizontal spread
+ where the 
+Plunge
+ is 0.
+Horizontal spread limit
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. The distance away from the search line, in the horizontal direction, at which the search pyramid becomes a rectangular prism.
+The following diagram shows the 
+Horizontal spread limit
+ where the 
+Plunge
+ is 0.
+Vertical spread
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. 
+Vertical spread
+ is the vertical angle (in decimal degrees) between the search line and the edge of the search pyramid.
+The following diagram shows the 
+Vertical spread
+ where the 
+Plunge
+ is 0.
+Vertical spread limit
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. The distance away from the search line, in the vertical direction, at which the search pyramid becomes a rectangular prism.
+The following diagram shows the 
+Vertical spread limit
+ where the 
+Plunge
+ is 0.
+Lag, Maximum distance
+The gamma(h) function is calculated for h given by integral multiples of the specified lag up to a given maximum distance (Max Dist). A lag tolerance of half the lag distance is used. This means if a lag of 2 is used the tolerance is 1 to 3. 
+Output report file name, Output report file format
+Provide the name and format of the file to which to write information regarding the variogram calculations. If the file name is not specified then no file will be written. 
+Display report
+Select this check box if you want the report to be displayed after creation or clear it to just create the report file. 
+Fields on the 
+Advanced 
+tab on the 
+Variogram Calculation
+ form
+Field
+Description
+Minimum XYZ
+The minimum X, Y and Z values used to constrain the samples used . If a sample is below the minimum value in any axis it is not included in the data, even if the values for the other two axis are above the minimum. 
+ Maximum XYZ
+The maximum X, Y and Z values used to constrain the samples used. If a sample is above the maximum value in any axis it is not included in the data, even if the values for the other two axis are below the maximum.
+ Minimum
+The minimum value of the lag slider. 
+Maximum
+The maximum value of the lag slider. 
+Increment
+The amount the lag slider is moved when you click the buttons on either side of the slider.
+Treat negative values as
+The method for dealing with negative sample values. Options are:
+ZEROS: All negative samples are transformed to zero before statistical calculations are performed.
+UNDEFINED: Any negative sample is not included in the statistical calculations. 
+NEGATIVE: All negative samples are included in the statistical calculations with their original value. 
+Cross variography
+To perform an estimation with co-kriging, you need a variogram, called a cross-variogram, that describes the correlation of different variables. To model a cross-variogram, there must be data points that contain values for both variables.
+Calculate cross-variography
+Selected: A cross-variogram is modelled.
+Cleared: A cross-variogram is not modelled.
+Secondary D field
+The field that contains the data for the second variable.
+Note
+: The field that contains the data for the first variable is specified on the 
+Basic
+ tab, in 
+D field
+.
+Minimum value
+The minimum value used when creating the cross-variograms. Samples below this value are not used.
+Maximum value
+The maximum value used when creating the cross-variograms. Samples above this value are not used.
+Result
+One experimental variogram is displayed for each row of data in the 
+Data Selection Windows
+ table.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

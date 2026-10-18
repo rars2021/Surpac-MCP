@@ -1,0 +1,139 @@
+Open Slice File
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Block Caving
+ > 
+Open Slice File
+GEOVIA Surpac
+Open Slice File
+Use this command to open a slice file. Each slice collects material ore from a fraction of a block model. Each block model fraction is made up of a number of closely placed blocks. The material collected in each slice is then evaluated for grade values, dollar values, and so on, and passed to the draw cones.
+Prerequisites:
+The slice 
+.dsf
+ file and the draw point (
+.sdm
+) file is defined.
+To run this function
+: Choose 
+Caving
+ > 
+Block Caving
+ > 
+Open slice file
+, or...
+In the 
+Function Chooser
+, type CAVING OPEN SLICE FILE, and press ENTER.
+Fields on the 
+Caving display: vertical column
+ form
+Field
+Description
+Project input
+Project name
+The name of the input project file to use for opening the slice file.
+ [Refresh button]
+Loads the form values from the input project file.
+Slice file
+The .
+dsf
+ slice file that you want to load and display.
+Draw points
+The name of the input draw points 
+.sdm
+ file to use for opening the slice file.
+Description
+The description of the project (useful if using various scenarios).
+Data type
+ The set of pre-defined values like GRADE, dilution percent, dollar value, and so on, from the slice file. You can also set the attributes of the draw point (
+.sdm
+) numerical value. These are populated after selecting the refresh button.
+Vertical scale
+The value used to scale the output.
+Tube radius
+The radius of the displayed columns.
+Tube sides
+The number of facets on each displayed column.
+Show azimuth, zenith
+Selected:
+Cleared:
+Show draw cone
+Selected: Displays the draw cones in 
+Graphics
+ based on the curve shape defined using the curve widget. You can define cones in the curve widget to create a curve which can then be displayed in 
+Graphics
+.
+Cleared: Displays the columns in 
+Graphics
+.
+Colour
+The colour you want to select for the columns. You can select a colour from the existing swatch of colours.
+Colour profile
+The style (
+.ssi
+) file that you want to select to visualize the slice file with different colour profiles. In the 
+.ssi
+ file, you can define the colours for different range of values.
+Tip
+: You can define a colour profile in the 
+Colour widget
+.
+Data options
+Grade label
+The grades that are available when you select the 
+GRADE
+ data type.
+Note
+: This field is available only when you select GRADE in the 
+Data type
+ list.
+Restricted by a HOD
+Selected: The draw point (
+.sdm
+) file and the attribute that has the HOD information is available to restrict by a HOD.
+Cleared: The draw point (
+.sdm
+) file and the attribute that has the HOD information is unavailable to restrict by a HOD.
+Registered list HOD
+The draw point file that has the HOD information.
+Registered list HOD field
+The attribute which has the height of draw (HOD) information.
+Restricted by tons
+Selected: Displays the draw cones according to the values set in 
+Exclude when less than
+.
+Cleared: Displays the draw cones without restriction by tons.
+Exclude when less than
+The value (in tons) that you want to use to restrict the columns.
+Note
+: This field is available only when 
+Restricted by tons
+ is selected.
+Project output
+Project name
+The path of the output project file name, opened by the open slice file function.
+Buttons on the 
+Build slice file
+ form
+Column
+Description
+Validate
+Validates the mandatory inputs that you have provided on this form.
+Save
+Saves the values in the 
+.xml
+ file.
+Run
+Initializes and runs the CAVING OPEN SLICE FILE function. Also, validates and saves the values in the 
+Caving display: vertical column
+ form.
+Cancel
+Closes this form.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

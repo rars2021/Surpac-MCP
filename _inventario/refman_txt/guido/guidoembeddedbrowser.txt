@@ -1,0 +1,169 @@
+GuidoEmbeddedBrowser
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+GUIDO
+ > 
+GuidoEmbeddedBrowser
+GEOVIA Surpac
+GuidoEmbeddedBrowser
+A GuidoEmbeddedBrowser is used to support a HTML browser.
+Synopsis
+GuidoEmbeddedBrowser [Name] { }
+For example: 
+GuidoEmbeddedBrowser browser_docker {
+-position Center
+-browser_type side
+-width 285
+}
+Switches
+You can use the following switches to modify the default behaviour of the Embedded Browser component.
+-show_title 
+[title]
+The 
+-show_title
+ switch sets the title of the browser.
+For example: 
+-show_title "This is the title for the dockable pane"
+showDockableTitle 
+$MyObject showDockableTitle [title]
+The 
+showDockableTitle
+ switch sets the title of the browser after it is created and initialized.
+For example: 
+$browser_docker showDockableTitle “This is the title”
+-height 
+[height]
+ The 
+-height
+ switch sets the default height allocated on the browser for an object. Height is measured by the normal height of a text character. You can use height to assist with the layout of objects on the form or to allocate size to containers such as a GuidoScrollPane.
+For example: 
+-height 80
+setHeight 
+$MyObject setHeight [height]
+The 
+setHeight
+ switch sets the height of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setHeight 85
+-width 
+[width]
+ The 
+-width
+ switch sets the default width allocated on the browser for an object. Width is measured by width of the M character as it is the widest in the alphabet. Width is specified for widgets, such as fields and browser fields to provide a reasonable area. You can also use width to assist with the layout of objects on the form or to allocate size to containers such as a GuidoScrollPane. 
+For example: 
+-width 50
+setWidth 
+$MyObject setWidth [width]
+The 
+setWidth
+ switch sets the width of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setWidth 45
+-initState 
+[state]
+The 
+-initState
+ switch flags the state of the browser. The available options are:
+auto-hide: Browser is shown and not pinned.
+hidden: Browser is minimized.
+default: Browser is shown and pinned. This is the default state. 
+For example: 
+-initState autohide
+setInitState 
+$MyObject setInitState [state]
+The 
+setInitState
+ switch sets the initial state of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setInitState autohide
+-dock 
+[dock position]
+The 
+-dock
+ switch sets the browser position within the parent canvas. The available options are:
+north: Docks the docking pane at the top of the parent container.
+east: Docks the docking pane at the right of the parent container.
+south: Docks the docking pane at the bottom of the parent container.
+west: Docks the docking pane at the left of the parent container.
+For example: 
+-dock north
+setDockingPosition 
+$MyObject setDockingPosition [dock position]
+The 
+setDockingPosition
+ switch sets the docking position of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setDockingPosition north
+-dock_index 
+[index]
+The 
+-dock_index
+ switch sets the docking index, that is, it controls the ordering of the tabs for items docked in the same location. If two panels are docked in the east, the panel with the lower docking index appears first in the tabbing order.
+For example: 
+-dock_index 1
+setDockingIndex 
+$MyObject setDockingIndex [index]
+The 
+setDockingIndex
+ switch sets the docking index of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setDockingIndex 1
+-caption 
+[caption text]
+The 
+-caption
+ switch allows you to specify extra text to appear in the title bar.
+For example: 
+-caption "Title bar text"
+setCaption 
+$MyObject setCaption "Title bar text"
+The 
+setCaption
+ switch sets the caption of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setCaption "Title bar text"
+-icon 
+[icon path]
+The 
+-icon
+ switch inserts an image (gif/jpg/png) for the icon in the form. Note that although this switch maybe applied to most Guido objects it only has relevance to GuidoButtons and GuidoLabels. The pathname is relative to the standard SSI_RESOURCES: logical (normally set to /ssi_V?.??/share/resource/)
+ For example: 
+-icon "icons/16/3d_mode.png"
+-unselected_icon 
+[icon path]
+The 
+-unselected_icon
+ switch is used for toggle buttons.
+For example: 
+-unselected_icon "icons/16/2d_mode.png"
+setIconByName 
+$MyObject setIconByName [icon path]
+The 
+setIconByName
+ switch sets the icon of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setIconByName "icons/16/2d_mode.png"
+-available_buttons 
+[button flags]
+The 
+-available_buttons
+ switch sets the buttons to be displayed in the docking pane; supports autohide, close, floating, and maximise. These values can be used inclusively by using a "|" or operator.
+For example: 
+-available_buttons floating|autohide
+setAvailableButtons 
+$MyObject setAvailableButtons [button flags]
+The 
+setAvailableButtons
+ switch sets the available buttons of the Embedded Browser component after it is created and initialized.
+For example: 
+$browser_docker setAvailableButtons floating|autohide
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

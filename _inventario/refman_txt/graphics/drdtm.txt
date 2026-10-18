@@ -1,0 +1,108 @@
+Draw DTM/3DM
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Display
+ > 
+Surface or solid
+GEOVIA Surpac
+Display surface or solid
+You use this function to display 
+a part of
+ a surface or solid so that you can see and work with only the part of the object that you want.
+Prerequisites:
+ The object is open and completely, or partially, hidden by the ERASE DTM/3DM function.
+Note
+: If the object is open, it is listed in the 
+Layer Manager
+.
+To run this function:
+ Choose 
+Display > Surface or solid
+, or 
+Solids > Display > Display object
+, or...
+In the 
+Function Chooser
+, type DRAW OBJECTS, and press ENTER.
+Fields on the 
+Drawing
+ form
+Field
+Description
+Layer name
+The name of the layer that contains the data you want to display. 
+ The active layer is the default value. 
+ You can draw data from all layers in 
+Graphics 
+by leaving this field blank.
+Object range
+The string or triobject range you want to display in 
+Graphics
+. 
+ The range must be a standard range specifier. You can leave this field blank to draw all objects in the active layer. 
+Trisol range
+The segment or trisolation range being drawn in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+ You can leave this field blank to draw all trisolations of each object being drawn. 
+Triangle range
+The triangle range being drawn in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+ You can leave this field blank to draw all triangles in each trisolation being drawn.
+The triangle range can be useful when you are trying to diagnose problems creating 3DMs, for example, when you want to see if you have unintentionally created duplicate triangles.
+Desc field number
+This field does not apply to solids.
+Text Alignment
+This field does not apply to solids.
+Display object number
+Selected: The object number is displayed in 
+Graphics
+.
+Cleared: The object number is not displayed in 
+Graphics
+.
+Display trisolation number
+Selected: The trisolation number is displayed in 
+Graphics
+.
+Cleared: The trisolation number is not displayed in 
+Graphics
+.
+Position of text in object
+The position of object or trisolation number in an object. The available options are:
+Top right
+: The object or trisolation number is displayed in the top-right corner of the bounding box that envelopes the trisolation.
+First triangle
+: The object or trisolation number is displayed in the first triangle of the trisolation.
+Centroid
+: The object or trisolation number is displayed at the centroid of the trisolation. When you select this option, if the trisolation is not closed, the object or trisolation number is displayed at the centroid of the first triangle.
+Display point cloud
+This field does not apply to solids.
+Output
+The objects and trisolations that you specified are drawn.
+Tip
+: When you select the 
+First triangle
+ or 
+Centroid
+ option, if the object or trisolation number is not visible in 
+Graphics
+, use the transparency slider toolbar to view the object or trisolation number. To make the transparency slider toolbar available, right-click the empty space beside the menus, choose 
+Toolbars
+, and then select 
+Scale and transparency
+.
+See also
+TOGGLE COLOUR INTERPOLATION
+TOGGLE COLOUR INDEX INTERPOLATION
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

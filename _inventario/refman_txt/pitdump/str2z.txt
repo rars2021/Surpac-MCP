@@ -1,0 +1,82 @@
+EXPAND STR to Elevation
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Expand string
+ > 
+To elevation
+GEOVIA Surpac
+Expand string to elevation
+You can use this function to make a copy of a selected string and expand or contract all segments of the string. 
+ The segments of the string can be projected up or down to a constant elevation. 
+ You can use a maximum bench height as an additional control to ensure that the expanded segments do not exceed a required maximum bench height.
+Prerequisites:
+ A string is open in 
+Graphics
+.
+To run this function:
+ Choose 
+Design > Expand string > To elevation
+, or...
+In the 
+Function Chooser
+, type EXPAND STRING TO ELEVATION, and press ENTER.
+Note
+: This function works on both open and closed segments of the selected string.
+Fields on the 
+Expand string to elevation
+ form
+Field
+Description
+String
+Display only. The string number of the selected string.
+Minimum Z value
+Display only. The minimum Z value of the selected string.
+Maximum Z value
+Display only. The maximum Z value of the selected string.
+Define the method of expansion
+Target elevation
+The elevation that the selected string is projected to. 
+ New points are inserted into the selected string to ensure a precise change at the target elevation if the selected segments span the target elevation. 
+Maximum bench height
+The projection of the selected string towards the target elevation can result in a design which is unacceptable for the type of mining equipment you are using. 
+ This can be due to unacceptably high benches resulting in dangerous mining conditions. You can restrict the bench heights to ensure that they do not exceed a pre-determined maximum limit for bench height by entering the required maximum bench height here. 
+ If you do not want to limit bench height, use a high value such as 9999. 
+Note
+: The maximum bench height is always a positive value.
+Z direction
+The Z direction determines whether the points on the selected string are projected up to the target elevation, or down to the target elevation.
+up
+: The position of any points which are currently above the target elevation will be the same in the new segment.
+down
+: The position of any points which are currently below the target elevation will be the same in the new segment.
+Horizontal direction
+expand
+: The selected string is expanded to create the new string.
+contract
+: The selected string is contracted to create the new string.
+Output
+All segments of the selected string are copied and modified according the controlling variables described above. 
+ The new segments are drawn in 
+Graphics
+. 
+ Any loops that may form as a result of contracting portions of the segments are removed.
+The number of the new string is one greater than the selected string.
+Troubleshooting
+Message
+Description
+String xxx, segment xxx, point xxx is a spike
+Spikes or foldbacks are found in the segment being expanded. 
+ This prevents the creation of the new segment. 
+ A marker is displayed at the point where the spike is found so that you can correct the problem.
+Slope angle xxx is invalid
+The slope angle is between 0 and 0.1 or 89.9 and 90. 
+ These slope angles are not allowed because they are considered unrealistic. 
+ Change the slope angle before trying to expand the segment again.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

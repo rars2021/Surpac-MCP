@@ -1,0 +1,256 @@
+Template Mixing 3D
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Sublevel Caving
+ > 
+Template Mixing 3D
+GEOVIA Surpac
+Template Mixing 3D
+You can use the template mixing 3D (TM3D) tool to get the estimation mineable grades resulting from mixing and dilution.
+After you set up the schedule with the ring extraction sequence, the grades are calculated according to the mixing of materials using TM3D.
+TM3D uses a scenario bucket (with dates and tons to be mined for each ring) and depletes the tons from the ring file using template mixing to simulate the flow and dilution process.
+The template mixing tool results:
+Sheets in the TM3D spreadsheet setup file: 
+Schedule sheet: contains the summary on tons and grades mined per period. 
+Sector sheet: contains the summary on tons and grades mined per sector.
+Set of spreadsheet files:
+TM3D: contains details of tons and grades mined per ring per period for pivot table type analysis in the spreadsheet.
+TM3D_Insitu: contains details of tons and grades per ring before the mining started. These values could be used as a baseline in calculation of losses and dilution or for other advanced analysis.
+TM3D_Mined: contains details of tons and grades mined per ring for pivot table type analysis in the spreadsheet.
+TM3D_Residual: contains details of tons and grades remaining in each ring at the end of the run. It is possible to use these values to update tons and grades in rings for possible multi-lift or other advanced analysis.
+TM3D_Depletion: contains details of tons and grades mined per ring per increment for pivot table type analysis in the spreadsheet. It is useful to study details of the shut-off grade process, especially to see how grades vary within one ring during detailed incremental depletion. Usually, the material in a ring is homogeneous at the start so that the grade variability is only introduced as material is mixed from other rings.
+Optional updates to the scenario bucket (tons mined until shut-off grade).
+Optional updates to the extraction percent field in the ring file (corresponds to tons mined until shut-off grade).
+.
+jpg
+ (or .
+png
+ or .
+bmp
+) files for each period to help understand the flow inputs and behavior.
+Modes for running TM3D:
+Basic run
+Shut-off analysis
+Steps to perform a basic run:
+Set up ring grades, neighbours, mixing parameters, and extraction percentage.
+Run tactical sequencing tool (TTL) to create a scenario which is to be evaluated.
+Run TM3D to get depletion results.
+Post-process results in a spreadsheet.
+Steps to perform a variable shut-off analysis:
+Set up and do a basic run.
+Use tons drawn and grades from basic run to decide on shut-off strategy:
+Shut all rings to a single shut-off dollar value.
+Shut rings using a variable shut-off value for each ring (set up in the buckets sheet).
+Set a minimum tons which has to be mined (for example, swell) before a ring is closed.
+Use the SHUT_SPECIAL option to ensure that all rings must exceed the shut-off value before the ring is closed. Use the option when some rings have an initial low grade which is followed by a high grade in higher rings.
+Set the appropriate shut-off keywords (and buckets).
+Run the TM3D again. The rings are shut-off when the shut-off condition is triggered.
+Depending on keyword settings, the tonnage at which the ring was closed is defined in the scenario bucket. Also, the actual extraction percentage at which the ring was closed is defined in the ring workspace field.
+Using the modified scenario or extraction percentage, the TTL tool is run again to define a new tonnage profile for subsequent TTL and TM3D iterations.
+Iterate between TM3D and TTL to get a final run and process it as basic run to get depletion results.
+Post-process results in a spreadsheet.
+Prerequisites:
+The ring volumetrics is performed to transfer grades and density values from block model to rings.
+The quick neighbouring tool (QNT) is run to set neighbours between rings.
+Mixing parameters and extraction percentage set up.
+Schedule is set up with the TTL tool to estimate the mixed (or diluted) grade that can be mined in each ring.
+Before performing the basic run, set up the calculation in TM3D with:
+TM3D advanced profile
+Spreadsheet file setup
+Spreadsheet file setup
+ The spreadsheet must have a table sheet with the following columns:
+Period numbers
+Start date
+Duration
+Calculation method
+Target tons
+Note
+: The TM3D spreadsheet must saved in the SLC folder of the project.
+To run this function
+: Choose 
+Caving
+ > 
+Sublevel Caving
+ > 
+Template mixing 3D
+, or...
+In the 
+Function Chooser
+, type TEMPLATE MIXING 3D, and press ENTER.
+Fields on the 
+Template mixing 3D
+ form
+Field
+Description
+Project input
+Project name
+The name of the input project file to use for the template mixing 3D tool.
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Block model
+The input block model that spatially represents the location of the mineralization.
+Ring file
+The rings file that contains the grade and density values.
+Description
+The description of the project (useful if using various scenarios).
+Block model attributes
+Grade attributes
+The attribute name of the component grade of a block model that needs to be mined.
+Required attributes
+Density
+The attribute name for the density value of each block.
+Rock type
+The rock type attribute to manage mining rates, mining costs, and so on.
+Percent
+The attribute name for the percentage of the block model to be used for mining. If you do not specify a value in this field, the default percent is 100%.
+Project output
+Output ring file
+The .
+sdm
+ file in which the created rings file are saved.
+Project name
+The path of the output project file name, generated by the template mixing 3D function.
+Buttons on the 
+Template mixing 3D
+ form
+Column
+Description
+Validate
+Validates the mandatory inputs that you have provided on this form.
+Save
+Saves the values in the 
+.xml
+ file.
+Run
+Initializes and runs the TEMPLATE MIXING 3D function. 
+Advanced profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the default values for the template mixing 3D profile.
+Cancel
+Closes this form.
+Columns on the 
+Caving advanced profile
+ form
+Column
+Description
+Active
+Selected: The advanced profile setting is applied.
+Cleared: The advanced profile setting is not applied.
+Name
+The name of the attribute imported from the profile that is already defined for the template mixing 3D function.
+Value
+The value for the attribute.
+Comment
+The description of the attribute that is defined for a template mixing 3D profile.
+Note
+: You can also add, delete, or insert values for one or more rows for generating a different output.
+ Fields on the 
+Caving advanced profile
+ form
+ Fields
+ Description
+EXCEL_FILE
+The input and output spreadsheet. For example, 
+\tm3d.xlsx
+.
+SCENARIO_WORK
+The workspace for scenarios.
+SCENARIO
+The name of the scenario.
+EXTERNAL_TONS
+The value of external tons. The default value is 1,000,000.
+EXTERNAL_SHEET
+The value that reads data from an external spread sheet. The default value is 0.
+EXTERNAL_ELT
+The grade element to track external. The default value is 0.
+TOP_ELT
+The grade element number to track top fraction in primary rings.
+RING_ELT
+The grade element number to track primary ring extraction.
+PSTQ_INPUT
+The value that reads data and then writes to the PSTQ. The values that you can enter are: 0 or 1 for disabled, and 2 for enabled.
+BOTTOM_MIX
+The minimum bottom fraction before top and bottom are mixed. The default value is 0.5.
+SHUT_GRADE
+The shut-off grade for rings. The default value is 0.
+SHUT_TONS
+The shut-off applied after the tons are mined. The default value is 0.
+SHUT_ELT
+The shut-off grade element number. The default value is 0.
+SHUT_SPECIAL
+The value that denotes shutting only after the grade value is above shut-off. The values that you can enter are: 0 and 1.
+SAVE_EXTR_PER
+The save Extr_percent to ring file (or 0). The default value is 0.
+SAVE_TONS_MINED
+The scenario bucket to save tons mined info or null.
+INCREMENT_SIZE
+The increment size in days. The default value is 2.
+USE_BUCKET_SHEET
+The bucket sheet for shut-off is used. The values that you can enter are: 0 and 1.
+PLOT
+ Each step is plotted or saved. The values that you can enter are: 0 for off, 1 for .
+jpg
+, 2 for .
+png
+, and 3 for .
+bmp
+.
+DEPLETE_TO_FILE
+The detailed depletion report is generated to a 
+.csv
+ file.
+DEPLETE_FILE_FULL
+All grade elements are included in the depletion report. The values that you can enter are: 0 and 1.
+MINESCHED_STR
+The tunnel strings are written to MineSched. The values that you can enter are: 0 and 1.
+REDIRECT_LINKS
+Redirect links to external from air rings. The values that you can enter are: 0 and 1.
+DUMP_ACTIVE
+The non-frozen rings are written to 
+tmd3d.csv
+. The values that you can enter are: 0 and 1.
+DTF_WORK
+The option to get tons from the 
+.dtf
+ workspace.
+DTF_NAME
+The name of the 
+.dtf
+ record in the 
+.dtf
+ workspace.
+USE_TTL_DTF_CSV
+The 
+ttl_dtf.csv
+ file is used for tons input. The values that you can enter are: 0 and 1.
+CALCULATE_STEPS
+The block ring step numbers from a scenario are calculated. The values that you can enter are: 0 and 1.
+STEP_OFFSET
+The offset between regular and linked block rings. The values that you can enter are: 0, 1, 2, and so on.
+CAVE_RATE
+The approximate cave rate (m/period) for block rings with CALCULATE_STEPS.
+STEP_COLOUR
+The colour profile for the step display.
+STEP_DISTANCE
+The vertical distance to filter step calculations (0 to skip).
+STEP_AUTO
+Option to auto set block rings active to prevent mining air. The values that you can enter are: 0 and 1.
+USE_GRIDXYZ
+The 
+vols_xyz.exp
+ file from VOLS is used to set TOP/BOT components. The values that you can enter are: 0 and 1.
+LABELS_GRIDXYZ
+The number of grade elements to be updated from block model via gridxyz option.
+TOP_FRAC
+The fraction of TOP to add to BOT is low. The values that you can enter are: 0 for off and 1 for on.
+IDLE_MAX
+Idle periods (no tons) before the application stops.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

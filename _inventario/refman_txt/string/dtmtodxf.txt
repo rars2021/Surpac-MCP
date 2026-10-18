@@ -1,0 +1,42 @@
+DTM to DXF
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+File
+ > 
+Export
+ > 
+DTM file to DXF
+GEOVIA Surpac
+Export DTM file to DXF
+In converting a DTM file to a DXF file, each triangle is stored as a 3D face, allowing hidden line and perspective views of surfaces within the CAD package.
+To run this function:
+ Choose 
+File > Export > DTM file to DXF
+, or...
+In the 
+Function Chooser
+, type DTM TO DXF, and press ENTER.
+Define the dtm files to convert
+The inputs required are 
+Location
+, 
+ID range
+ and 
+Layer ID
+ of the DTM files which are to be converted and the layer name for the DXF files.
+You must also nominate whether to place all trisolations in the same DXF layer, or separate them into different layers. 
+ If you choose Y to separate them, the layer names will be changed to < entered layer name&gt_obj_< number&gt_tris_< number&gt. 
+ This way, all objects will be contained in their own layers.
+Result
+One DXF file is created for each DTM file in the specified range. 
+ Each DXF file will have the same 
+Location
+ and 
+ID number
+ as the DTM file from which it originated and will have a file extension of '.dxf'. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

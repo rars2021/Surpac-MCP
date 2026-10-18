@@ -1,0 +1,141 @@
+Apply Boundary
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+File tools
+ > 
+Apply boundary string
+GEOVIA Surpac
+Apply boundary string
+You can use this function to include or exclude the strings that lie inside the boundary of a polygon. 
+ This function is analogous to a pastry cutter. 
+ You can use this function to apply a boundary that consists of one or more closed segments of one string to a range of strings or 
+.obs
+ files. 
+ You can then create new string files that contain only the string segments or points that are inside or outside the boundary.
+To run this function:
+ Choose 
+File tools > Apply boundary string
+, or
+In the 
+Function Chooser
+, type APPLY BOUNDARY, and press ENTER.
+Fields on the 
+Extract strings inside/outside a boundary
+ form
+Field
+Description
+Define the boundary string
+Location
+The name and location of the string file that contains the string you want to use as the boundary.
+Note
+: The string file must be a closed string, and can consist of one or more segments. 
+ The Z values in the boundary string are not relevant.
+ID number
+The ID number of the string file that contains the string you want to use as the boundary.
+Boundary string number
+The number of the string that you want to use as the boundary.
+Define the existing string files
+Location
+The name and location of the string or 
+.obs
+ files to which you want to apply the boundary string.
+ID range
+The ID range of the string or 
+.obs
+ files to which you want to apply the boundary string.
+Any spot height strings
+The spot height strings that you want to use.
+It is very important to determine whether the file contains the spot height strings. 
+ The points in a spot height string are tested to determine whether:
+they are inside or outside any segment of the boundary string 
+ they will be written to the new file.
+ However, the strings which are not spot heights have line segments connecting consecutive points in the string, and if any of those segments cross the boundary string, a new point is written to the output file. 
+ This point is at the intersection point and has a Z value which is interpolated between the points on either side of the boundary. 
+ The Z values of the boundary string have no relevance to the APPLY BOUNDARY function.
+For example, the three spot height strings with some points inside a boundary string:
+If the strings 1 to 3 in the example are nominated as the spot heights, the resultant strings appear as:
+If the strings in the example are not nominated as the spot heights, the resultant strings appear as:
+Range
+The range of the spot height strings that you want to use.
+Note
+: This field is available only when the 
+Any spot height strings
+ check box is selected.
+Define the files to be created
+Location
+The name and location of files that contain the required inside or outside data.
+ID range
+The ID range of files that contain the required inside or outside data.
+Note
+: The number of values in the output range must match the number of values in the input range.
+Retain string numbers
+Selected: The string numbers in the input (existing) string files will be retained in the output file.
+Cleared: Each segment in the output file will be assigned a string number, starting with 1.
+For example, if you want to extract data within the boundary, and data string 1 is not a spot height string, the required output will be the internal line segments labeled A and B. 
+ If you select this check box, both the segments will be identified as string 1. 
+ If you clear this check box, a new string number is assigned to each segment, for example, segment A will be string 1 and segment B will be string 2. 
+ This sequential renumbering is automatic, thus, there may not be any correlation between the input and output string numbers.
+1. data string
+2. boundary string
+Retain descriptions
+Selected: The point description fields in the input files will be retained in the output file.
+Cleared: The point description fields in the input files will not be retained in the output file.
+Select data
+Inside: When this option is selected, the data will be inside the boundary string.
+Outside: When this option is selected, the data will be outside the boundary string.
+Note
+: The concept of inside and outside will be reversed if the boundary string is in an anticlockwise direction.
+Include boundary data
+Selected: The data on the boundary of a polygon will be considered to be inside the polygon.
+Cleared: The data on the boundary of a polygon is will not be considered to be inside the polygon.
+Note
+: If the sample data is on the boundary of two or more polygons, or common in the overlapping boundaries, the data will be included in the output of all the covering polygons, which further impacts functions, such as GRADE CALCULATION, and so on.
+Output
+A series of new string files are produced, which contain strings that include intersections with the boundary.
+The Z value at each intersection will be an interpolation along the original string.
+The spot height strings are treated as unrelated points, which are either inside or outside the boundary.
+If the input files contain only spot height strings, the output string files will contain points with the same string numbers. 
+ Otherwise, each segment in the output string file will have a unique string number assigned to it.
+Special Considerations
+When you save points to the string files, the coordinates are rounded to three decimal places, which sometimes cause problems with regard to the locations of points relative to the string.
+Sometimes, it results in points being located marginally (< 0.002) on the wrong side of the boundary string. 
+ If this data is subsequently merged with the original boundary string, and used in the 
+Create DTM
+ function, it may result in the spurious break line intersections.
+To overcome this issue, the boundary string is modified (transparently and temporarily for the duration of the APPLY BOUNDARY function only) by expanding or contracting each closed segment of the boundary string by an offset distance of 0.01. 
+ There, the spurious intersections will never occur.
+The result of this adjustment is the strings that have been clipped to a boundary will never come closer than 0.01 to the boundary string.
+1. offset = 0.01
+2. original anticlockwise boundary segment
+3. original clockwise boundary segment
+x = location of new points at intersection with adjusted boundary
+-- = temporary adjustment of boundary segments
+Extraction Type
+Boundary String Direction
+Modification
+Inside
+Clockwise
+Contracted
+Inside
+Anticlockwise
+Expanded
+Outside
+Clockwise
+Contracted
+Outside
+Anticlockwise
+Expanded
+Messages
+Message
+Description
+The shapes being intersected overlay each other ambiguously
+There was a problem of ambiguity which can be resolved by altering the boundary string by:
+Expanding or contracting it by a small amount, or 
+Shifting it in the X and/or Y direction by a small amount.
+Generally, 0.05 is sufficient.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

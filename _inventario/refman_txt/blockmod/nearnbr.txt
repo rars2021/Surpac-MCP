@@ -1,0 +1,143 @@
+Nearest Neighbour
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Estimation
+ > 
+Nearest neighbour
+GEOVIA Surpac
+Nearest neighbour estimation
+You use this function to assign values to blocks in the model by assigning the values from the nearest sample point to the block attribute of interest.
+To run this function:
+ Choose 
+Block model > Estimation > Nearest neighbour
+, or...
+In the 
+Function Chooser
+, type BM FILL NEAR NEIGHBOUR, and press ENTER.
+In the 
+Function Chooser
+, type BM FILL NEAR NBR, and press ENTER.
+Determining the nearest neighbour can include a 3D search ellipsoid and maximum search distance to limit the blocks that are affected.
+The source of sample data for estimation can be either a string file or another block model.
+Fields on the 
+Data source specifications
+ form
+Field
+Description
+Data source type
+BLOCK MODEL: The data you are using for estimation is in a block model.
+STRING FILE: The data you are using for estimation is in a string file.
+Location
+The name of the string files that contain the data you want to use for estimation.
+Id range
+The Id range of string files you want to use for estimation.
+String range
+The range of string files that contain the data you want to use for estimation.
+Desc Labels
+The description field labels for the string file input. The list is available only for an 
+.sdm
+ input file format.
+Tip
+: Click 
+Load
+ to get the complete list of description field labels as available in the 
+.sdm
+ file.
+Weight by a field
+Selected: The result of the estimation is additionally weighted by the value of a D field of a string. This feature is useful when the composite length is stored in a D field. If there are many samples with a small composite length, when this option is selected (and 
+Desc field
+ is set to the D field that contains the composite length) the small samples do not have a disproportionate influence on the estimated result.
+Cleared: The result of the estimation is not weighted by the value of a D field.
+This field is available only when 
+Data source type
+ is set to 
+STRING FILE
+.
+Desc field
+The D field that the estimation uses to weight the result. Typically, this is a D field that contains a composite length. This field is available only when 
+Data source type
+ is set to 
+STRING FILE
+, and 
+Weight by a field
+ is selected.
+Constrain data
+Selected: The block model data is constrained before it is used for estimation.
+Cleared: The block model data is not constrained before estimation.
+Note
+: When you constrain the data source, a block model constraint is used to determine which sample points to select. If you use a geometric constraint that involves a solid or surface, such as inside a 3DM or above a DTM, the sample points selected will not comply exactly with the geometric boundary. Instead they will be consistent with the block model constraint of the geometric boundary. This approximation is dependent on the block model resolution.
+Save constrained sample points
+Selected: The constrained sample data, used for estimation,is saved to a string file.
+Cleared: The constrained sample data is not saved.
+Output location
+The name and directory location where you would like to save the constrained sample points.
+Output id number
+The id number for the string file containing the constrained sample points.
+Attribute to fill
+The names of the attributes you are modelling. These attributes can be modelled from the same, or different, description fields in the string file, or from different attributes in the block model.
+Description Field
+The description field for the attribute. If you are estimating from a string file, you must complete this field.
+Attribute Name
+The name of the attribute. If you are estimating from a block model, you must complete this field.
+Anisotropic dist to nearest sample
+The attribute to store the anisotropic distance to the nearest informing sample. This must be a real attribute. If you leave this field blank then the estimation attribute is not stored.
+True Dist to nearest sample
+The attribute that stores the distance from the block centroid to the nearest informing sample. The type of the attribute must be real. If the attribute does not already exist, it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Fields on the 
+Nearest neighbour search parameters
+ form
+Field
+Description
+Maximum search radius
+The maximum search distance to locate samples for estimation, measured in the direction of the major axis. The search distances for the semi-major and minor axes are influenced by the anisotropy ratios which are used to define the shape of the ellipsoid. Only if these ratios are both equal to 1.0 will the maximum search distance be equal in all directions.
+Maximum vertical search distance 
+The maximum vertical distance to a sample for use in estimation. 
+Note
+: This is a 
+vertical 
+search distance and is not influenced by the orientation of the search ellipsoid. To be used in estimating a value for a block, a point must first fall within the search ellipsoid and it must also be within the maximum vertical search distance.
+Estimation Block Size (X, Y, Z)
+The estimation block size you want to use at the time of estimation. The available values are multiples of the existing model. This variable cell size feature makes estimate easier when the data density and ore body shape requires different “user" block sizes.
+For example:
+for a close drilling pattern and narrow vein domain, you can use a smaller cell size
+for larger ore bodies with wider drill spacing, you can use a multiple of the smallest block size 
+Search Ellipsoid Specifications
+Ellipsoid orientation
+Bearing
+The bearing of the long axis of the search ellipsoid. 
+Plunge
+The angular displacement of the major axis from the horizontal in a vertical plane through the major axis. The displacement is negative if the major axis plunges downwards.
+Plunge is measured from a horizontal plane (measured from X or Y when rotation convention is ZXY or ZYX).
+Dip
+The angular displacement of the semi-major axis from the horizontal in a vertical plane normal to the major axis. The displacement is positive if the dip is to the left looking down the plunge of the major axis.
+1. minor axis
+ 2. major axis
+ 3. semi-major axis
+ 4. positive tilt direction
+ 5. tilt about major axis
+Anisotropy ratios
+major/semi-major
+The ratio of the length of the major axis to the length of the semi-major axis.
+major/minor
+The ratio of the length of the major axis to the length of the minor axis.
+Rotation Convention
+The order of the axis and rotation direction for each axis. The drop down lists commonly used rotations. To define an alternative that is not listed, choose 'Other' and use the option buttons to select the rotation you require.
+Constrain interpolation?
+Selected: Constrains the blocks being estimated.
+Cleared: The blocks are not constrained.
+Report file name
+The name of the file to contain the estimation parameters.
+Format
+The file format for the file to contain the estimation parameters.
+Output
+The values for the selected blocks are estimated for the modelled attribute according to the estimation parameters entered.
+Note
+: When you record nearest neighbour in a macro, it uses the following labels 'majorbrg' as 'axis_1', 'dip' as 'axis_2' and 'tilt' as 'axis_3'. The same labels are used when you use different rotation like (Geology ZYZ LLL). This helps to preserve the behaviour of old macros.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

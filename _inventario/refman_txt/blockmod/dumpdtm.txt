@@ -1,0 +1,56 @@
+Dump DTM
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Block model
+ > 
+Export
+ > 
+Block faces to DTM
+GEOVIA Surpac
+Export block faces to DTM
+By using various constraint combinations it is possible to produce complex images from a block model. 
+ On occasions it is useful to be able to produce contour outlines of the block model image presented in 
+GRAPHICS
+. 
+ These contour outlines may be used as an aid for mine planning or geological modelling tasks, when the perimeter of a constraint is required as a single polygon rather than a polygon for each of the individual blocks inside the constraint.
+To run this function:
+ Choose 
+Block model > Block model > Export > Block faces to DTM
+, or...
+In the 
+Function Chooser
+, type BM GRAPHICS DUMP DTM, and press ENTER.
+This function makes it possible to do this by creating a DTM file by using the exterior faces of the block model (inside the current constraint) to create a set of triangles. 
+ This DTM representation of the block model image may then be processed by either the 
+Contour Extract
+ function or the 
+Slice Object
+ function.
+Fields on the 
+Dump block model image to a DTM file
+ form
+Field
+Description
+Define the DTM file to create
+Location
+The name and location of the DTM file which you want to create.
+Object ID
+The object number of the DTM file which you want to create.
+Object name
+The object name of DTM file which you want to create.
+Purpose
+The purpose of the DTM file which you want to create.
+Increment Object ID
+Selected: Increments each trisolation as a new object ID. 
+Cleared: Retails all the trisolations in the same triobject.
+Output
+The DTM file created by this function is always identified as Object 1, Trisolation 1.
+A DTM file will only be created if faces from a block model have been drawn and not yet erased.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

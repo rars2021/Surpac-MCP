@@ -1,0 +1,202 @@
+Blast Single Hole
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Blast design
+ > 
+Blast design
+ > 
+Create single holes
+GEOVIA Surpac
+Single hole
+You can use this command to create a single blasthole.
+To run this function:
+Design > Blast Design > Blast Design > Create single holes
+, or...
+In the 
+Function Chooser
+, type BLAST SINGLE, and press ENTER.
+Fields on the 
+Single hole parameters
+ form
+Field
+Description
+Collar Elevation
+Elevation Method
+The method for determining collar elevation. Options are: 
+Fixed
+, 
+Selected Point
+, 
+DTM layer
+, 
+DTM file
+. 
+Elevation
+The collar elevation. This field appears if the elevation method is 
+Fixed
+. 
+Toe Elevation
+Toe Position Method
+The toe position method. Options are: 
+Set Length
+, 
+Set Elevation
+, 
+DTM layer
+, 
+DTM file
+, 
+Set to Segment
+, 
+Selected Point
+. 
+Hole Length
+The length of all holes. This field appears if the toe position method is 
+Set Length
+.
+Subdrill distance
+The extra hole length that will be added to the specified hole length. 
+Hole Settings
+Hole Bearing
+The bearing of the hole. 
+Hole Dip
+The dip of the hole. 
+Hole Diameter
+The diameter of the hole. 
+Add holes to
+The hole group in which new holes are added. The available options are: 
+New hole group
+Existing hole group
+String number
+The string number of an existing hole group in which a new hole is added. 
+Note
+: This field is available only when 
+Existing hole group
+ is selected for the 
+Add holes to
+ option.
+Select
+Click to select holes from an existing hole group.
+Note
+: This option is available only when 
+Existing hole group
+ is selected for the 
+Add holes to
+ option.
+Blast Settings
+Rock name
+Select one of the rocks from the pre-defined list. The list of rock types is defined in 
+drill and blast settings
+. 
+Pattern Identifier
+The pattern identifier for the holes. 
+Drill Rig
+The drill rig name. 
+Labelling Options
+Smart label
+When you use a 'smart label' you can make Surpac automatically label a blast hole with a numbering system that consists of a letter and a number (instead of only a number), for example, C001 - C030 for the first row, D001 - D030 for the second row, and so on.
+To use a smart label, you set 
+Initial label
+ to a value that contains a letter and number, for example A1.
+Selected: The blast hole is numbered using a smart label. 
+Initial label
+ and 
+Reset number
+ is available. 
+Hole ID prefix
+, 
+Hole ID suffix
+, and 
+Starting value
+ are unavailable.
+Cleared: The blast hole is numbered using a simple system of the format 1, 2, 3. 
+Hole ID prefix
+, 
+Hole ID suffix
+, and 
+Starting value
+ are available. 
+Initial label
+ and 
+Reset number
+ is unavailable.
+Initial label
+The label for the blast hole when you are using smart labels. The two valid formats for the 
+Initial label
+ are 
+<letter><separator><number>
+ and 
+<number><separator><letter>
+. Valid separator characters are: space, underscore, hyphen, and hash (#).
+Some examples of initial labels are: 
+A1
+, 
+DX1
+, 
+P100
+, 
+1C
+, 
+A 1
+, 
+A_1
+, 
+A-1
+, and 
+A#1
+. 
+If 
+Initial label
+ is blank (and the 
+Pad Length
+ is 1), the label for the blast hole is 
+A1
+.
+Reset number
+Selected: The numeric part of the blast hole label resets to the initial value for each row. For example, if 
+Initial label
+ is A7, the first hole in the second row is B7.
+Cleared: The numeric part of the blast hole label increments when the row changes. For example, if 
+Initial label
+ is A7, and there are 10 holes in each row, the last hole in the first row is A16 and the first hole in the second row is B17.
+Note
+: If the 
+Renumber holes
+ option is cleared, this option has no effect.
+Hole ID Prefix
+The hole prefix string. This is added to the hole ID before incrementing the numerical part. 
+Hole ID Suffix
+The hole suffix string. This is added to the hole ID after incrementing the numerical part. 
+Starting Value
+The starting value for the incremental part of the hole ID. 
+Pad Hole_Id
+Selected: Pad the numerical portion of the hole ID to a specific length. 
+Cleared: There is no padding applied to the hole ID. 
+Pad Length
+The length to pad the hole ID to. 
+Pad Character
+The character with which to pad the hole ID. 
+Renumber holes
+Selected: The holes of the selected group are renumbered.
+Cleared: The holes of the selected group are not renumbered.
+Note
+: This option is available only when 
+Existing hole group
+ is selected for the 
+Add holes to
+ option.
+Output
+Single holes with specified settings are graphically created by mouse clicks.
+Messages
+Message
+Description
+Validation of field 'XXXX' failed A blank value may not be entered.
+Enter a value for the field.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

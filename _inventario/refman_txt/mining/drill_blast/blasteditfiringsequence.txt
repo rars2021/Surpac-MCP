@@ -1,0 +1,85 @@
+Blast Edit Firing Sequence
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Blast design
+ > 
+Firing sequence
+ > 
+Edit firing sequence
+GEOVIA Surpac
+Edit firing sequence
+The function 
+BLAST EDIT FIRING SEQUENCE
+ allows you to edit a firing sequence that was generated using BLAST GENERATE FIRING SEQUENCE or BLAST GENERATE CUSTOMISED FIRING SEQUENCE.
+You can use this function to change the delay assigned to a particular row, which is then used to automatically calculate the new cumulative delay time of the corresponding rows, with the new delay times assigned to the d14 fields of the blast holes in the respective rows.
+You can also use this function to change the position, type, and delay for the detonator on each hole in a row of the blast pattern. You can control the detonator parameters for each hole of each row manually, or you can set the pattern in one row and then copy the pattern to all rows of the blast pattern.
+To run this function:
+ Choose 
+Design > Blast design > Firing sequence > Edit firing sequence
+, or...
+In the 
+Function Chooser
+, type BLAST EDIT FIRING SEQUENCE, and press ENTER.
+The following prompt is displayed:
+Select the row / blast hole to edit the firing sequence.
+When you select the row, the 
+Customised firing sequence
+ form is displayed.
+Fields on the 
+Customised firing sequence
+ form
+Field
+Description
+Tie in line/row number
+Display only. The number of the line or row you selected in Graphics. The number updates when you move between rows of the blast pattern using the 
+Previous 
+and 
+Next 
+buttons.
+Inter row delay
+The delay between rows. The list contains the delays specified in the blast defaults.
+Next and Previous buttons
+The 
+Previous 
+button displays the data for the preceding tie in line or row. The 
+Next 
+button displays the data for the following tie in line or row. The 
+Tie in line/row number
+ and 
+Detonator details
+ table update whenever a new line or row is selected.
+Adjust hole to hole delay
+Selected: Allows you to modify the hole-to-hole delay using the columns of the 
+Detonator details
+ table.
+Cleared: The existing hole delays are used.
+Detonator details
+Allows you to change, add, or remove detonator delays for the holes in the blast pattern. The 
+Hole ID
+,
+ Depth from
+, and 
+Depth to 
+columns are read only. You can modify the 
+Position
+, 
+Name
+, and 
+Delay 
+columns to change the location, type, and delay for the detonator.
+Copy this pattern to all rows
+Copies the delay pattern selected for the current row to all rows of the firing sequence. 
+The pattern is matched hole to hole within each row. This means that if you set the pattern in a row that contains less than the maximum number of holes for any row in the pattern, the holes of some rows are not updated by this function. For example, if you set a delay pattern in row 3, which has 12 holes, and row 7 of your pattern contains 26 holes, the last 14 holes of row 7 are not affected when you apply the pattern to all rows.
+When you use this function a verification form appears confirming that you want to override the delay settings in all rows of the firing sequence.
+Get original blast row information
+Clears the changes that have been made to the blast row and reapplies the original settings.
+Output
+The parameters are applied to the holes of the blast pattern.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

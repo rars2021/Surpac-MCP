@@ -1,0 +1,84 @@
+Layer copy rotate
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Edit
+ > 
+Layer
+ > 
+Rotate and copy
+GEOVIA Surpac
+Layer copy rotate
+You can use this function to copy all strings in the active layer to a new position by rotating them around a point. The centre of rotation can be a digitised location on the screen, or if snap mode is set to 
+Point
+, an existing point you select.
+Note
+: When snap mode is set to 
+Point
+, only the point representing the centre of rotation 
+ responds to snap mode. The dynamic rotation of the string uses the location of the cursor.
+Prerequisites:
+ At least one point that you want to copy is displayed in 
+Graphics
+.
+To run this function:
+ Choose 
+Edit > Layer > Rotate and copy
+, or
+In the 
+Function Chooser
+, type LAYER COPY ROTATE, and press ENTER.
+Digitise the pivot point to rotate about
+Position the cursor and select the point about which the rotation is performed. By using snap to point, you can ensure that the centre 
+ of rotation is at a specific pivot point.
+Select any string to copy and drag all the strings about the pivot point
+Position the cursor and select any string. Then, with the mouse button still depressed, move the 
+ cursor to rotate all strings about the pivot point.
+Note
+: Snap mode does not affect this dynamic feedback process.
+Rotate the strings to the desired position and then release the mouse button. The 
+Layer copy rotate
+ form appears.
+Fields on the 
+Layer copy rotate
+ form
+Field
+Description
+From Layer
+The layer from which the strings are copied.
+Note
+: This field is read-only.
+To Layer
+ The active layer to which the strings are copied. Strings are always copied into the active layer even if the string selected is in a different layer.
+Note
+: This field is read-only.
+X
+The X coordinate of the pivot point.
+Note
+: If required, you can modify this value.
+Y
+The Y coordinate of the pivot point.
+Note
+: If required, you can modify this value.
+Z
+The Z coordinate of the pivot point.
+Note
+: If required, you can modify this value.
+Angle
+The angle of rotation in decimal degrees.
+Note
+: If required, you can modify this value.
+Complete the 
+Layer copy rotate
+ form and choose 
+Apply
+ to copy and rotate strings to the new position.
+Output
+All strings that are selected in the from layer are copied into the active layer and rotated to the angle specified in 
+Graphics
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,116 @@
+Classify SDM
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Solids tools
+ > 
+SDM tools
+ > 
+Classify SDM
+GEOVIA Surpac
+Classify SDM
+You can use this function to classify a 
+.sdm
+ file that contains solids based on metadata. The output 
+.sdm
+ or 
+.dtm
+ file contains objects that are renumbered based on the metadata classifications that you specify. This function is particularly useful when you want to renumber a group of solids (produced from the STOPE SLICER or STOPE OPTIMIZER functions) by grade metadata.
+To run this function:
+ Select 
+Solids > Solid tools > Classify SDM
+, or
+In the 
+Function Chooser
+, type CLASSIFY SDM, and press ENTER.
+Fields on the 
+SDM classification
+ form
+Field
+Description
+Input
+Input file name
+The name of the input SDM file to be classified based on the metadata.
+Object range
+The range of objects that you want to classify.
+Classification name
+The name of the attributes in the input (
+.sdm
+) file. These attributes are used as metadata to classify the input (
+.sdm
+) file.
+Styles file name
+Select a style file in this field to apply the style on the output generated. This field is optional.
+Output
+Output file name
+The name of the output classified file.
+Note
+: By default, the output file is saved as a 
+.sdm
+ file. You must manually enter the 
+.dtm
+ file extension to save the output file as a 
+.dtm
+ file. For example, enter 
+<filename>
+.dtm
+.
+Object ID
+The ID of the new object for the trisolation in the output file.
+Object name
+The name of the new object.
+Value
+The set of values available for the selected classification name, which are used to classify the input (
+.sdm
+) file.
+From
+ The start value of the range for the selected classification name, which are used to classify the input (
+.sdm
+) file.
+Note
+: This field is available only when the type of your selected classification name is 
+Int
+ or 
+Real
+.
+To
+ The end value of the range for the selected classification name, which are used to classify the input (
+.sdm
+) file.
+Note
+: This field is available only when the type of your selected classification name is 
+Int
+ or 
+Real
+.
+Output
+The input 
+.sdm
+ file is classified and saved as an output 
+.sdm
+ or 
+.dtm
+ file in the current working directory. A message appears: 
+The file <filename> has been saved.
+Messages
+Message
+Description
+Warning: Enter a valid object range.
+The object range that you had entered was invalid.
+Warning: Row 
+<1>
+ and row 
+<2>
+ have the same object ID. Enter a different object ID for each row.
+Two or more rows cannot be assigned the same object ID.
+Failed to save the SDM file {0}.
+The 
+.sdm
+ file could not be saved.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

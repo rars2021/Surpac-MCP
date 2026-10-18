@@ -1,0 +1,60 @@
+Identify Point
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Inquire
+ > 
+Point properties
+GEOVIA Surpac
+Point properties
+This function allows you to select a point and display the data about that point.
+To run this function:
+ Choose 
+Inquire > Point properties
+, or...
+In the 
+Function Chooser
+, type IDENTIFY POINT, and press ENTER.
+Position the cursor and select the point of interest.
+Details about the selected point are displayed in the message window. 
+ The information displayed includes:
+Point number
+String number
+Segment number
+Y coordinate value
+X coordinate value
+Z coordinate value
+Point description
+For point cloud files:
+Select the point of interest
+.
+Details about the selected point are displayed in the message window. 
+ The information displayed includes:
+Point cloud layer name
+Y coordinate value
+X coordinate value
+Z coordinate value
+R (Red component) value of the point colour
+G (Green component) value of the point colour
+B (Blue component) value of the point colour
+Laser Intensity (the amount of energy returned to the sensor from the laser pulse)
+Deviation of the point from the mesh
+Classification of the point into a meaningful category, such as Ground, Vegetation, Building, and so on.
+Note
+: Laser Intensity, Deviation, and Classification information is displayed only if the value of the following keys are present in the point cloud, and are set to 
+true
+ in the 
+defaults.ssi
+ file:
+pointCloud.show_intensity
+pointCloud.show_deviation
+pointCloud.show_classification
+The message window is used to display the results.
+The IDENTIFY POINT function remains switched on until you press the 
+Cancel
+ button.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

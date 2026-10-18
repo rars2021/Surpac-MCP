@@ -1,0 +1,83 @@
+Draw No Labels
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Display
+ > 
+Strings
+ > 
+As lines
+GEOVIA Surpac
+Display strings as lines
+You can use this function to draw strings as a line connecting the points.
+To run this function:
+ Choose 
+Display > Strings > As lines
+, or...
+In the 
+Function Chooser
+, type DRAW LINES (DRWLIN), and press ENTER.
+Fields on the 
+Drawing
+ form
+Field
+Description
+Draw Lines
+Layer name
+The name of the layer that contains the data you want to display. 
+ The active layer is the default value. 
+Tip
+: If you want to draw data from all layers in 
+Graphics
+, leave this field blank.
+String range
+The string range you want to display in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+Segment range
+The segment range which you want to draw in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+Segment point range
+The segment point range which you want to draw in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+ This range is the range of points within each segment for which the markers are drawn. 
+Desc field number
+The entry in this field has no effect for this function. 
+Text Aligment
+The entry in this field has no effect for this function. 
+Position of text in segment
+The entry in this field has no effect for this function. 
+Display point cloud
+Selected: Executes the DRAW LINES function on the point cloud data.
+Cleared: Does not execute the DRAW LINES function on the point cloud data.
+Note
+: This check box is available only when the point cloud file is available in 
+Graphics
+.
+Range specifications 
+If any of the range is blank, this signifies that all ranges of particular strings, segments, or segment points drawn. 
+ Therefore, click 
+Apply
+ to draw all strings. A range specifier takes the form of 'a, b, c', where each of the values 'a', 'b', and 'c' represent real numbers and it is interpreted as from 'a' to 'b' in steps of 'c'. 
+ The value 'c' is optional, and if it is not present, a step size of 1 is assumed. 
+ The value 'b' is also optional, and if it is not present, a simple range which represents a single value is defined. 
+ Ranges can be made complex by concatenating ranges together using the ';' character. 
+ Thus, a complex range may take the form, '1,9,2;20,100,10'.
+Location for legend, Legend title
+It is often very useful to have a legend presented on the graphics screen to provide a simple and intuitive means of describing the meaning of the colours for each of the strings that have been drawn. 
+ A number of drawing functions have the ability to create such a legend for the data which is drawn.
+Follow 
+this link
+ for complete details on how legends work for each of the functions which draw string data.
+Output
+The strings that you specified are drawn as a line connecting the points.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

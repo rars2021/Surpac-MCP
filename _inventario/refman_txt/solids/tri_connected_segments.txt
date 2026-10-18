@@ -1,0 +1,117 @@
+Triangulate All Connected Segments
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Triangulate
+ > 
+Connected segments
+ > 
+All
+GEOVIA Surpac
+Triangulate All Connected Segments
+Choose this function if you have a set of closed segments that you want 
+ to triangulate completely, and there are at least two connected open or 
+ closed segments joining each of the closed sections (polygons) together.
+To run this function:
+ Choose 
+Solids > Triangulate > Connected segments > All
+, or...
+In the 
+Function Chooser
+, type TRIANGULATE ALL CONNECTED SEGMENTS, and press ENTER.
+All segments in the current layer which are connected to any other segment, 
+ or individually selected segments can be used to create a closed solid. 
+ After creating the solid, you should validate the solid to check for errors 
+ in the triangulation. A valid solid will be formed when all segments cross 
+ at coincident points, and sufficient control strings exist. Invalid solids 
+ can be created when:
+Lines pass through or very near to points. 
+Two or more points are very close to one another, 
+ but not coincident. 
+Two lines intersect in 3D, but do not contain any 
+ points where they intersect. 
+These problems can be solved by ensuring that wherever two segments cross, 
+ they contain exactly coincident points. If all segments cross at coincident 
+ points, adding more control strings near the error can also help. Control 
+ strings can be open or closed, and be of any string or segment number 
+ and direction, but must be snapped to existing points.
+There are some general 
+guidelines
+ that should be followed to get the most out of this function. For a description 
+ of the algorithm used to create the triangulation, go 
+here
+. 
+NOTE: The algorithm uses a semi-random approach to producing the final 
+ triangulation. This will cause consecutive runs of the functions to potentially 
+ cause different results. If a particular data set is producing good results 
+ sometimes, and bad results other times, it is an indication that more 
+ control is required to consistently produce a good solid. 
+Fields on the 
+Triangulate all connected segments
+ form
+Field
+Description
+Trisolation
+Object
+The object number that will be created in the output.
+Trisolation
+The triangulation number that will be created in the output.
+Selection method
+All strings/segments
+ When this option is selected, all the segments of all the strings in the current layer will be triangulated. 
+ You can use this option if you have a set of strings that are known to form a good triangulation. 
+Range of strings/segments
+When this option is selected, the selected strings and segments will be triangulated. 
+ This option does not triangulate between certain segments, but includes all of the selected segments in the triangulation. 
+ If you want to triangulate only between two connected segments, see the 
+Triangulate Control Segments
+ function.
+Selected control segments
+When this option is selected, the selected segments and all the segments that are physically connected to that segment will be triangulated. 
+ You ca use this option if you have a number of separate ore bodies in a layer, and you want to triangulate only one at a time. 
+Selected segments
+ When this option is selected, the selected segment will be triangulated.
+ This option does not triangulate between certain segments, but includes all of the selected segments in the triangulation. 
+ If you want to triangulate only between two connected segments, see the 
+Triangulate Control Segments
+ function.
+Strings/segments
+String range
+The strings that will be included in the triangulation.
+Segment range
+The segments that will be included in the triangulation.
+Triangulation algorithm
+First normal
+When this option is selected, a valid triangulation is created for your data, in most of the cases. This option is selected by default.
+Note
+: When 
+First normal
+ cannot create a valid triangulation, you can select 
+Average normal
+.
+Average normal
+When this option is selected, a valid triangulation is created if your data contains:
+ more than four line segments coming out of any one point
+segments that connect the closed cross sections lie on exactly the same plane as that cross section
+Validation
+Validate output
+Selected: Validates the output trisolations.
+Cleared: Does not validate the output trisolations.
+Report file
+The file browser to select a file or add a new file to save the validation report. By default, the validation report file is saved with a 
+.not
+ extension, by default.
+Note
+: This field is available only when the 
+Validate output
+ check box is selected.
+Examples:
+Triangulating all connected strings and segments in a layer (automatically closing solid)
+Triangulating all connected strings and segments in a layer 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

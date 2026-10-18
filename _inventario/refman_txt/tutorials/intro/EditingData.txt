@@ -1,0 +1,731 @@
+Editing Data
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Introduction
+ > 
+Introduction tutorial
+ > 
+Task: Use orbit mode to rotate data
+GEOVIA Surpac
+Orbit mode
+Orbit mode is the default 
+Graphics
+ mode, where you can rotate data in three dimensions. When you are using the orbit tool, 
+Surpac
+ operates in function-centric mode.
+Task: Use orbit mode to rotate data
+Click 
+Reset graphics
+.
+Open 
+survey1665.str
+ in 
+Graphics
+.
+On the 
+Tools
+ toolbar 
+, click the 
+Orbit view tool
+.
+Click and drag in 
+Graphics 
+to rotate the data.
+The data rotates in three dimensions.
+Selection modes
+There are several ways of selecting data:
+ Select
+ mode
+ Point/Triangle/Block
+ mode
+ Segment/Trisolation
+ mode
+ String/Object/Cloud
+ mode
+Box select points
+ selection
+When you use any of these section tools, 
+Surpac
+ operates in data-centric mode.
+Task: Change selection modes
+On the 
+Tools
+ toolbar 
+, click the drop-down triangle 
+ on the 
+Select tool
+.
+Click 
+Select Point/Triangle/Block
+.
+The 
+Select tool
+ now displays the 
+Point/Triangle/Block
+ selection mode 
+.
+Click the 
+Select tool 
+ (not the drop-down triangle 
+).
+The icon now displays 
+Segment/Trisolation
+ selection mode 
+.
+Click the 
+Select tool 
+ again.
+The icon now displays 
+String/Object/Cloud
+ selection mode 
+.
+Click the 
+Select tool
+ icon 
+ again.
+The icon now displays 
+Select
+ selection mode 
+.
+On the 
+Tools
+ toolbar 
+, click the 
+Box select points
+ selection icon 
+.
+The 
+Tools
+ toolbar now displays 
+Box select points
+ selection mode: 
+.
+On the 
+Tools
+ toolbar, click the 
+Select tool
+.
+The 
+Tools
+ toolbar now displays 
+Select
+ selection mode 
+.
+Press the 
+ESC
+ key.
+The 
+Tools
+ toolbar now displays the 
+Orbit view tool
+ mode 
+.
+Task: Use Point/Triangle/Block mode to delete points
+Click 
+Reset graphics
+.
+Open 
+survey1665.str
+ in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Point/Triangle/Block
+.
+Click the point as shown.
+Right-click in 
+Graphics
+ to display a shortcut menu.
+From the shortcut menu, select 
+Delete
+.
+The point is deleted.
+Hold the CTRL key, and click the points as shown.
+Press the DELETE key.
+The points are deleted.
+Task: Use Segment/Trisolation mode to reverse segments
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Segment/Trisolation
+.
+Hold the CTRL key, and click the segments as shown.
+Right-click in 
+Graphics 
+to display a shortcut menu.
+From the shortcut menu, select 
+Reverse
+.
+The new segment directions are displayed in the 
+message window
+.
+String 2 Segment 1 is now Anti-clockwise
+String 2 Segment 3 is now Anti-clockwise
+Task: Use Select mode to break, join, and renumber segments
+With select mode, you can select either points or segments. This mode allows you to perform many string editing tasks quickly.
+Choose 
+Display > Point > Numbers
+.
+Enter the information as shown, and click 
+Apply
+.
+Point numbers are displayed.
+Note
+: It is not necessary to display point numbers. This is only done to clearly identify points that you will select in the following steps.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select
+.
+Hold the CTRL key, and click points 11 and 14.
+Right-click in 
+Graphics
+ to display a shortcut menu.
+From the shortcut menu, select 
+Break segments at selected points
+.
+Click at a location between the two points on the segment to be deleted, as shown.
+Right-click in 
+Graphics
+ and select 
+Delete
+ from the shortcut menu.
+Hold the CTRL key, and select two points to be joined (105 
+ and 216).
+Note
+: If two segments of different string numbers are connected, the string number of the first point selected is used for the result. In the preceding example, if point 105 is selected first, then the resulting string number will be 1. If point 216 was selected first, the resulting string number will be 8.
+Right-click in 
+Graphics
+ and select 
+Connect points
+ from the shortcut menu.
+Hold the CTRL key, and select two points to be joined (130 
+ and 25).
+Right-click in 
+Graphics
+and select 
+Connect points
+ from the menu.
+The points are joined.
+Repeat steps 4 to 12 for other locations, until you get the final result is as displayed below.
+Choose 
+Display > Strings > With string numbers
+.
+Enter the information as shown, and click 
+Apply
+.
+Next, you use the select tool to select and renumber all segments of string 2 to string 1.
+Click at a location between two points on the segment that you will renumber.
+Right-click in 
+Graphics
+ and choose 
+Select strings
+ from the shortcut menu.
+Both segments of string 2 are selected.
+Choose 
+Edit > String > Renumber
+.
+Enter the information as shown, and click 
+Apply
+.
+Task: Use String/Object/Cloud mode to delete and clean strings
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select String/Object/Cloud
+.
+Click string 30008 as shown.
+Right-click in 
+Graphics
+ and select 
+Delete
+ from the shortcut menu.
+Click string 1, as shown.
+Right-click in 
+Graphics
+ and select 
+Clean
+ from the shortcut menu.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+File > Save as
+.
+Enter the information as shown, and click 
+Apply
+.
+Task: Use String/Object/Cloud to renumber a string
+Click 
+Reset graphics
+.
+Open 
+survey1665.str
+ in 
+Graphics
+.
+Choose 
+Display > Strings > With string numbers
+.
+Enter the information as shown, and click 
+Apply
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select String/Object/Cloud
+.
+Click string 30008 as shown.
+ Right-click in 
+Graphics
+ and select 
+Renumber
+ from the shortcut menu.
+Enter the information as shown, and click 
+Apply
+.
+The string 30008 is renumbered as string 1.
+Task: Use Point/Triangle/Block mode to select a block
+Click 
+Reset graphics
+.
+Open 
+block_model.mdl
+ in 
+Graphics
+.
+When a block model is open, the name of the block model is displayed on the 
+Status
+ bar at the bottom of the 
+Surpac
+ window.
+Click 
+block_model
+, and select 
+Display
+.
+The 
+Draw block model
+ form appears.
+Enter the information as shown, and click 
+Apply
+.
+The block model is displayed in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Point/Triangle/Block
+.
+Click and select the block as shown.
+You can view and edit the attribute values for the selected block in the 
+Properties
+ pane. The selected block is indicated with the green border. You can modify the border colour in the 
+Default Preferences > Graphics > Tool settings > BlockModel select tool settings
+ section. 
+You can select multiple blocks and inspect their weighted averages for their attributes. In addition, you can edit the values for multiple blocks.
+Task: Use Point/Triangle/Block mode to save blocks as constraint
+Click 
+Reset graphics
+.
+Open 
+block_model.mdl
+ in 
+Graphics
+.
+When a block model is open, the name of the block model is displayed on the 
+Status
+ bar at the bottom of the 
+Surpac
+ window.
+Click 
+block_model
+, and select 
+Display
+.
+The 
+Draw block model
+ form appears.
+Enter the information as shown, and click 
+Apply
+.
+The block model is displayed in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Point/Triangle/Block
+.
+Click and select the block as shown. You can select multiple blocks.
+ Right-click in 
+Graphics
+ to display a shortcut menu.
+From the shortcut menu, select 
+Save blocks as constraint
+.
+The 
+Save selected blocks as Constraint
+ form appears.
+In the 
+Save selected blocks as Constraint
+ form, enter the name of the constraint file to create a new file, or select an existing constraint file if you want to overwrite.
+Click 
+Apply
+.
+The constraint file (.con) is created and saved.
+Task: Use Point/Triangle/Block mode to constraint a block model using a plane
+Click 
+Reset graphics
+.
+Open 
+block_model.mdl
+ in 
+Graphics
+.
+When a block model is open, the name of the block model is displayed on the 
+Status
+ bar at the bottom of the 
+Surpac
+ window.
+Click 
+block_model
+, and select 
+Display
+. 
+The 
+Draw block model
+ form appears.
+Enter the information as shown, and click 
+Apply
+.
+The block model is displayed in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Point/Triangle/Block
+.
+Click and select the block as shown.
+ Right-click in 
+Graphics
+ to display a shortcut menu.
+From the shortcut menu, select 
+Quick constraints > Below plane X
+.
+The blocks that are below the X plane, that has the X value of the centroid are constrained in 
+Graphics
+.
+Task: Use Segment/Trisolation to constraint a block model using a DTM file
+Click 
+Reset graphics
+.
+Open 
+block_model.mdl
+ in 
+Graphics
+.
+When a block model is open, the name of the block model is displayed on the 
+Status
+ bar at the bottom of the 
+Surpac
+ window.
+Open 
+ore1.dtm
+ in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Segment/Trisolation
+.
+ Select the solid and right-click in 
+Graphics
+ to display a shortcut menu.
+From the shortcut menu, select 
+Quick constraints > Inside solid
+.
+The blocks that are inside the solid are constrained.
+In the 
+Status
+ bar at the bottom of the 
+Surpac
+ window, click 
+block_model
+, and select 
+Display
+.
+The 
+Draw block model
+ form appears.
+Enter the information as shown, and click 
+Apply
+.
+The constrained block model is displayed in 
+Graphics
+.
+Task: Use String/Object/Cloud mode to constraint a block model using a string file
+Click 
+Reset graphics
+.
+Open 
+block_model.mdl
+ in 
+Graphics
+.
+When a block model is open, the name of the block model is displayed on the 
+Status
+ bar at the bottom of the 
+Surpac
+ window.
+Open 
+bench105.str
+ in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Segment/Object/Cloud
+.
+ Select the string and right-click in 
+Graphics
+ to display a shortcut menu.
+From the shortcut menu, select 
+Quick constraints > Inside string Z
+.
+The blocks that are inside the string along the Z extents are constrained.
+In the 
+Status
+ bar at the bottom of the 
+Surpac
+ window, click 
+block_model
+, and select 
+Display
+.
+The 
+Draw block model
+ form appears.
+Enter the information as shown, and click 
+Apply
+.
+The constrained block model is displayed in 
+Graphics
+.
+Task: Use String/Object/Cloud mode to select a point cloud
+Click 
+Reset graphics
+.
+Open 
+point_cloud.xyz
+ in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select String/Object/Cloud
+.
+Click and select the point cloud as shown.
+In the 
+Properties
+ pane, you can view the spatial information, such as the total number of points in the selected point cloud and the number of points currently rendered in 
+Graphics
+. 
+Task: Use Segment/Trisolation or String/Object/Cloud mode to explode a string or segment into two points segments
+Click 
+Reset graphics
+.
+Open 
+survey1665.str
+ in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Segment/Trisolation
+ or 
+Select String/Object/Cloud
+.
+Select any string or segment as shown.
+Right-click in 
+Graphics
+, and select 
+Explode to lines
+ from the shortcut menu.
+The selected segment or string is exploded into two points segments. Each highlighted consecutive point represents the start and end points of a segment.
+Task: Use Segment/Trisolation or String/Object/Cloud mode to explode a string or segment into single point segments
+Click 
+Reset graphics
+.
+Open 
+survey1665.str
+ in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Segment/Trisolation
+ or 
+Select String/Object/Cloud
+.
+Select any string or segment as shown.
+Right-click in 
+Graphics
+, and select 
+Explode to points
+ from the shortcut menu.
+The selected segment or string is exploded into single point segments.
+The Move tool
+After you select data, you can use the 
+Move tool
+ to move it:
+constrained along an axis
+constrained in a plane
+unconstrained
+Task: Move data along an axis
+Click 
+Reset graphics
+.
+Open 
+lev1665.str
+ in 
+Graphics
+.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Point/Triangle/Block
+.
+Hole the CTRL key, and click the two points as shown.
+From the 
+Tools
+ toolbar, 
+ click the 
+Move tool
+. 
+Click and drag the X axis (red), as shown:
+Before
+After
+The Status bar displays coordinate values as well as the movement.
+Task: Move data in a plane
+Click 
+Reset graphics 
+.
+Enter the information as shown, and click 
+Apply
+.
+Open 
+ore1.str
+ in 
+Graphics
+.
+Rotate the data as shown in the image in step 6 below.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select Segment/Trisolation
+.
+Click the segment as shown.
+On the 
+Tools
+ toolbar, 
+ click the 
+Move tool
+ icon 
+ .
+Click and drag the red and blue corner to constrain the movement to the XZ plane.
+Before
+After
+Only the X and Z values in the Status bar change as you move the segment.
+Click 
+Reset graphics
+.
+Enter the information as shown, and click 
+Apply
+. 
+Task: Move data in three dimensions
+Click 
+Reset graphics 
+.
+Open 
+und1.str
+ in 
+Graphics
+.
+Open 
+und_layout.str
+ in 
+Graphics
+.
+Click and drag in 
+Graphics
+ to rotate the data as shown.
+From the 
+Selection
+ menu on the 
+Tools
+ toolbar, click 
+Select String/Object/Cloud
+.
+Click the string in 
+und_layout.str
+. 
+On the 
+Tools
+ toolbar, click the 
+Move tool
+ icon 
+ .
+Click inside the yellow square at the intersection of the three axes and move the string as shown.
+All three coordinates in the Status bar change as you move the string.
+Click 
+Reset graphics 
+.
+Enter the information as shown, and click 
+Apply
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

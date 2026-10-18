@@ -1,0 +1,94 @@
+How to use variogram maps to create anisotrophy ellipsoid parameters
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+Geostatistics
+ > 
+How to use variogram maps to create anisotrophy ellipsoid parameters
+GEOVIA Surpac
+How to use variogram maps to create anisotrophy ellipsoid parameters
+Here are the complete set of steps to obtain all of the anisotropy ellipsoid parameters:
+1. From the Geostatistics menu, select Variogram modelling to open the variogram window
+2. From the Variogram map menu, select New variogram map
+3. Enter the variogram map parameters and APPLY 
+4. Use the lag slider to alert you to areas of high and low variance on the variogram map. 
+ In other words, move the lag slider back and forth, and watch the colours on the variogram map change. 
+ You will most likely see that throughout a range of lag values, there will be areas on the variogram map which will be consistently high, and others which will be consistently low. 
+ Using the example given above, note that the orientation of 15 degrees above the horizontal (on the left) will consistently display colours on the low end of the variance values, as represented by the legend to the right. 
+ You will notice that very small lag values are usually not useful.
+5. Once you have an idea of what may appear to be the orientation of the longest range, use the Next direction function (under the Display menu) to rotate the black line on the variogram map to that direction.
+6. Now use the lag slider to improve the quality of the experimental variogram for that direction. 
+ You may also find that Set axis limits function (again, under the Display menu) may help you to view this variogram.
+7. Create a variogram model for that orientation. 
+ From the Display menu, you may wish to select Display/Hide variance to show the data variance (often used as the total sill).
+8. Use the Next direction (and/or Previous direction) function to rotate through all of the other orientations. 
+ The major axis should be that variogram which has the lowest variance for the longest distance. 
+9. If another orientation appears to have a longer range and a lower variance than your current model, modify the model to fit that experimental variogram. 
+ Modifying the lag distance for that orientation may help you get a better fit.
+10. Repeat the previous two steps until you are satisfied that you have the orientation of the major axis. ]
+ From the File menu, select Save, then Variogram model to save a *.VGM for this orientation, which is the major axis. 
+ This is an optional step, but can be helpful in a future step.
+11. From the Variogram map menu, select Select direction of maximum continuity.
+12. Click and drag the red line on the variogram map until it is aligned with the orientation of the major axis.
+13. From the Variogram map menu, select Save DTM. 
+ This is an optional step, but may help you to display the orientation of the primary variogram map in three dimensions in graphics.
+14. From the Variogram map menu, select Secondary Variogram map. 
+ The direction of maximum continuity (the red line) will display as the intersection of the primary and secondary variogram maps. 
+ The orientation of this line should be relatively close to what will become the semi-major axis.
+15. Use the Next direction (and/or Previous direction) function to rotate the black line on the variogram map to that direction.
+16. Now use the lag slider to improve the quality of the experimental variogram for that direction. 
+ You may also find that Set axis limits function (again, under the Display menu) may help you to view this variogram. 
+17. Create a variogram model for this orientation, which will become the semi-major axis. 
+ From the Display menu, you may wish to select Display/Hide variance to show the data variance (often used as the total sill).
+18. Use the Next direction (and/or Previous direction) function to rotate through all of the other orientations. 
+ The semi-major axis should be that variogram which has the lowest variance for the longest distance.
+19. If another orientation appears to have a longer range and a lower variance than your current model, modify the model to fit that experimental variogram. 
+ Modifying the lag distance for that orientation may help you get a better fit.
+20. Repeat the previous two steps until you are satisfied that you have the orientation of the major axis.
+21. From the Variogram map menu, select Select direction of maximum continuity.
+22. Click and drag the red line on the variogram map until it is aligned with the orientation of maximum continuity.
+23. From the Variogram map menu, select Save DTM.
+ This is an optional step, but may help you to display the orientation of the secondary variogram map in three dimensions in graphics.
+24. From the Variogram map menu, select Extract variograms along axes. 
+ The experimental variogram for the major axis will be displayed in red.
+25. Use the Next direction function (and/or Previous direction) to advance through the four views of the experimental variograms – one each of the major, the semi-major, and the minor axes, and one of all variograms together. 
+ Stop when you get to the view of all three variograms.
+26. If you saved a *.VGM (variogram model) for the major axis, display it now (from the File menu, select Open, then Variogram model). 
+ If you did not previously save a variogram model, create a variogram to fit the major axis (from the Variogram menu, select Model).
+27. Ensure that the variogram for the semi-major axis is either the same as, or to the left of the variogram model for the major axis. 
+ You may need to use the lag slider to improve the quality of the variogram. 
+ By definition, the range of the major axis must be equal to or longer than the range of the semi-major axis for a given sill.
+If the variogram representing the semi-major axis is to the right of the model for the major axis, then you need to start again from step 1, using the orientation of the current semi-major axis within the primary variogram map. 
+ The current semi-major axis is now a more likely candidate for the orientation of the major axis.
+28. Ensure that the variogram for the minor axis is either the same as, or to the left of the variogram model for the semi-major axis. 
+ You may need to use the lag slider to improve the quality of the variogram. 
+ By definition, the range of the semi-major axis must be equal to or longer than the range of the minor axis for a given sill.
+If the variogram representing the minor axis is to the right of the model for the semi-major axis, then you need to start again from step 14.
+ The current minor axis is now a more likely candidate for the orientation of the semi-major axis.
+Note: It is often difficult or impossible to interpret the experimental variogram for the minor direction.
+ If you cannot get a visually acceptable minor variogram, but you do have good quality variograms for the major and semi-major axes, you may choose to continue, and determine the ratio for the minor axis based on other factors, such as geometry.
+29. Once you have assured yourself that your variograms are acceptable, use the Next direction function to advance to the next variogram, the major axis.
+ Ensure that the variogram model fits the experimental variogram.
+30. Again use the Next direction function to advance to the next variogram, the semi-major axis. 
+ Modify the lag if required to improve the quality of the experimental variogram.
+31. From the Variogram map menu, select Change anisotropy.
+32. Click and drag the sill/range marker to the left until the variogram model matches the experimental variogram for the semi-major axis. 
+Note: You will not be able to modify either the nugget or the sill – only the range is changed to calculate the anisotropy ratio.
+33. Use the Next direction function to advance to the next variogram, the minor axis. 
+ Modify the lag if required to improve the quality of the experimental variogram.
+34. From the Variogram map menu, select Change anisotropy.
+35. Click and drag the sill/range marker to the left until the variogram model matches the experimental variogram for the minor axis. 
+Note: It is often difficult or impossible to interpret the experimental variogram for the minor direction.
+ If you cannot get a visually acceptable minor variogram, but you do have good quality variograms for the major and semi-major axes, you may choose modify the range until the ratio for the minor axis is equal to some value you have chosen based on other factors, such as geometry.
+36. From the Variogram map menu, select Create anisotropy ellipsoid report.
+ This report will contain values for the orientation of the anisotropy ellipsoid, as well as the major/semi-major and major/minor anisotropy ratios.
+37. From the Variogram map menu, select Ellipsoid visualiser. 
+ You can view or save the ellipsoid.
+38. From the File menu, select Close to exit the variogram modelling window.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

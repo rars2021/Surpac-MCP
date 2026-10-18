@@ -1,0 +1,160 @@
+Tcl Macros & Scripts
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+Overview
+GEOVIA Surpac
+Tcl Macros and Scripts
+You can perform repetitive operations efficiently by using Surpac 
+ macros. 
+Macros are recorded in a 'scripting' language known as Surpac Command Language (SCL). SCL is based on the widely available Tool Command Language (TCL).
+Before SCL was implemented in Surpac, you could record macros as .
+cmd
+ files. The .
+cmd
+ macro interpreter subsystem is still included with Surpac, so you can still run .
+cmd
+ files. You can also run compiled macros (.
+cmz
+ files) using the MACRO PLAYBACK function.
+You can start recording, end recording, and run macros, by using functions or keyboard shortcuts.
+Function
+Key
+Description
+MACRO RECORD START
+F4
+Start recording a macro. A form appears and you are prompted to enter a name for the macro.
+MACRO RECORD END
+F5
+End recording the macro. Exiting Surpac while recording the macro also ends recording of the macro. If you have the required credentials, you can choose to save the file in the local directory or upload the file as an Enterprise Document in your Collaborative Space.
+MACRO PLAYBACK
+F6
+ Run a macro. A form appears and you are prompted to enter the name of the macro, the macro playback options and the arguments (10 or fewer) to pass to the macro.
+Uploading macros to 3DEXPERIENCE
+Only if you are using a Collaborative Designer for 
+Surpac
+ license to connect 
+Surpac
+ to the 
+3D
+EXPERIENCE platform, when you end the recording of the macro, you can choose to save the file in the local directory or upload the file as an Enterprise Document in your Collaborative Space.
+Fields on the 
+Upload
+ form
+Field
+Description
+Title
+The name of the macro file. Initially, name the file the same as that of the macro playback. If the file is loaded from the 
+3D
+EXPERIENCE platform, retain the same title.
+Target Bookmark Folder
+The default bookmark folder in which the document is referenced. 
+[icon]
+Browse and create a new bookmark on the 
+New Bookmark
+ form.
+Description
+The optional description of the file.
+Credentials
+The current MySession credentials. The credentials available to you are displayed in a list.
+Upload [button]
+Uploads the file to the Collaborative Space.
+Cancel [button]
+The file is saved to your computer.
+Running macros from the command line
+You can also run macros from the command line by typing the following command: 
+surpac2 macroname
+Debugging SCL Scripts
+It is possible to use the TclPro Debugger to step-through and debug SCL 
+ scripts. To debug scripts, TclPro 1.4 must be installed on your system, 
+ and you also have to specify inside the 
+defaults.ssi
+ file 
+ where TclPro is installed. Below is a short guide to getting the TclPro 
+ Debugger working with your scripts. 
+Install TclPro 1.4.
+In Surpac, execute the 
+SETTINGS
+ command (or select 
+Customise > Default Preferences
+). On the 
+Miscellaneous
+ tab, change the Scl prodebug file option so it points to the correct place. 
+ The 
+Prodebug.tcl
+ file is normally found in 
+c:/Program Files/TclPro1.4/win32-ix86/bin/prodebug.tcl
+ . If you installed TclPro to a different location, you will need to change 
+ this. If the location of this file is not specified correctly, then the 
+Enable SCL Debugging
+ option in the 
+MACRO PLAYBACK
+ form is disabled.
+Before you play any scripts, start the TclPro Debugger.
+In the Debugger, Select 
+File > New Project...
+ and then click 
+Remote Debugging Option
+.
+Ensure that the 
+Port number
+ is the same as the 
+scl_debug_port
+ option in the 
+Defaults.ssi
+ file.
+Click 
+OK
+. 
+A new Project, which Surpac will connect to, is started.
+Start Surpac, or whichever product you are using.
+Execute the 
+MACRO PLAYBACK
+ command.
+Select or type the .
+tcl
+ file to debug as per normal.
+In the 
+MACRO PLAYBACK
+ form, check the 
+Enable SCL Debugging
+ option.
+Click 
+Apply
+.
+Surpac starts the script, at which point the TclPro Debugger takes control, and execution of the script stops at the first line of the .tcl file.
+Troubleshooting
+The creation of macros involves the use of a text 
+ editor and this can lead to errors in syntax when playing back your macros. The following are some tips you may like to follow when trying to track down 
+ problems within your macro:
+When a macro aborts, check the message window
+The error messages in the window indicates 
+ the type of problem and gives you some idea where to look for the problem. 
+ You may have to scroll back through your message window to find where the 
+ macro failed. When an error is encountered with a Surpac Function, 
+ the line number is displayed. This doesn't mean that the problem 
+ is exactly at this line, but may be just after the line number. Remember 
+ that when Surpac reports an error for a FORM that you use a continuation 
+ character (\) within macros so that you don't end up with incredibly long 
+ lines for each form. However, when Surpac reports an error for a form 
+ it always indicates this as being the first line, when it may in fact be 
+ further down than this.
+Check variable names 
+Variable names are case sensitive. A variable called level 
+ is different to a variable called Level; therefore, always check that the spelling 
+ for variable names is consistent.
+Check that brackets and apostrophes are well-formed
+Elements that are well-formed have a corresponding closing tag for every opening tag. An error indicating a parsing problem, or a problem evaluating a 
+ function more often than not indicates that brackets and quotations aren't 
+ closed properly. Every opening "(" should have a closing " )".
+Check that there are no characters after a continuation character 
+Any characters (for example, a TAB or a space) that fall directly after a 
+ continuation character within a form causes the macro to fail with 
+ a parsing error.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,72 @@
+DTM to a point cloud file
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+DTM to a point cloud file
+GEOVIA Surpac
+DTM to a point cloud file
+You can use this function to create a point cloud from a trisolation. This function creates a point cloud file and a cache folder in the current working directory.
+Prerequisites:
+ A DTM file is available in 
+Graphics
+.
+To run this function:
+ Select 
+Solids > Mesh tools > DTM to a point cloud file
+, or 
+Surfaces > Mesh tools > DTM to a point cloud file
+, or
+In the 
+Function Chooser
+, type DTM TO CLOUD, and press ENTER.
+Fields on the 
+Point cloud converter
+ form
+Field
+Description
+Input
+Graphics layer
+Read-only. The active layer in which the DTM file is available.
+Object ID
+The ID number of the object that has the trisolation from which you want to use to create a point cloud.
+Trisolation ID
+The ID number of the trisolation that you want to use to create the point cloud.
+Settings
+Number of output points
+The number of points to be available in the resultant point cloud. The default value is 1000000. 
+Tip
+: To have a more dense point cloud, increase the number of points.
+Sampling capacity
+The number of categories in which the triangles of the input trisolation are classified based on their area. The default value is 100.
+Tip
+: If you want more accurate resultant point cloud, set the sampling capacity to a higher value.
+Minimum deviation
+The minimum allowed deviation between the resultant point cloud and the input trisolation. The default value is 0.
+Maximum deviation
+The maximum allowed deviation between the resultant point cloud and the input trisolation. The default value is 0.1.
+Discarded triangle area
+The minimum area of the triangle to be considered in the resultant point cloud. The default value is 0.1.
+Output
+Output file
+The name of the output point cloud file (without the extension) and corresponding cache folder.
+Cloud format
+The file format of the point cloud. The available file formats are 
+.dspc
+, 
+.asc
+, and 
+.xyz
+. The default file format is 
+.dspc
+.
+Output
+The point cloud file and cache folder are created in the current working directory. The colour of the point cloud is taken from the information in the cache folder. In case of 
+.xyz
+ files, if the cache folder is not available, the default colour is applied to the point cloud. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

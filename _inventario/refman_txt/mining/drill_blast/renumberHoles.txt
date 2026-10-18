@@ -1,0 +1,201 @@
+Renumber holes
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Blast design
+ > 
+Blast design
+ > 
+Renumber holes
+GEOVIA Surpac
+Renumber holes
+You can use this function to renumber blast holes that are displayed as strings. One situation where this is useful is when you have clipped the blast holes to a boundary string and removed some of the blast holes that were previously at the start of the numbering sequence.
+Prerequisites:
+ For this function to be useful, some blast holes are displayed in 
+Graphics
+ as strings.
+To run this function:
+ Choose 
+Design > Blast design > Blast design > Renumber holes
+, or...
+In the 
+Function Chooser
+, type BLAST ASSIGN HOLE ID, and press ENTER.
+Fields on the 
+Renumber holes
+ form
+Field
+Description
+Renumber
+Single Holes
+. Only a single point is renumbered. If you did not select a blast hole before running this function, you are prompted to select a point after you click 
+Apply
+.
+Hole Groups
+. All the holes in a blast zone are renumbered. If you did not select a blast hole before running this function, you must select a blast hole after you click 
+Apply
+ to successfully renumber all the holes in that blast zone.
+Note
+: Each blast zone is created when you create the blast pattern, and choose the option to modify burden and spacing by polygon.
+All Holes
+. All holes are renumbered, even if the holes have different pattern identifiers.
+Define direction
+Selected. You define the direction of the blast hole rows by selecting two holes in 
+Graphics
+.
+Cleared. The new numbering order is the order in which the holes were created.
+Hole order
+Regular. The direction of hole renumbering for all holes is the 
+Define direction
+.
+Zig-Zag. The order of hole renumbering alternates between the 
+Define direction
+, and the opposite direction. That is, if the 
+Define direction
+ is left to right, the first row is left to right, the second row is right to left, and the third row is left to right.
+Burden tolerance
+Surpac uses 
+Burden tolerance
+ to determine whether a hole is part of a row. A hole is considered to be in a row if it is within half of the 
+Burden tolerance
+ value on either side of the 
+Define direction
+ line. This is useful when holes are not arranged in a straight line.
+Retain group
+Selected. All the holes with the same pattern identifier are renumbered as a group. Then the holes of the next pattern identifier (in the direction you specified) are renumbered next.
+Cleared. Holes are renumbered as if they belong to the same string. The pattern identifier does not affect numbering.
+Smart label
+When you use a 'smart label' you can make Surpac automatically label the blast holes with a numbering system that consists of a letter and a number (instead of only a number), for example, C001 - C030 for the first row, D001 - D030 for the second row, and so on.
+To use a smart label, you set 
+Initial label
+ to a value that contains a letter and a number, for example A1. The numeric part of the label increments for each hole number in the row, for example the three holes in the first row are A1, A2, and A3. The alphabetic part of the label increments when the row changes, so in the same example the first three holes in the second row are B1, B2, and B3 (or, if you clear the 
+Reset number
+ check box to make the numeric part of the numbers continuous across rows, B4, B5, and B6).
+Selected: Blast holes are numbered using a smart label. 
+Initial label
+ and 
+Reset number
+ are available. 
+Hole ID prefix
+, 
+Hole ID suffix
+, 
+Starting value
+, and 
+Sequence rows
+ are unavailable.
+Cleared: Blast holes are numbered using a simple system of the format 1, 2, 3. 
+Hole ID prefix
+, 
+Hole ID suffix
+, 
+Starting value
+, and 
+Sequence rows
+ are available. 
+Initial label
+ and 
+Reset number
+ are unavailable.
+Initial label
+The label for the first blast hole when you are using smart labels. The two valid formats for the 
+Initial label
+ are 
+<letter><separator><number>
+ and 
+<number><separator><letter>
+. Valid separator characters are: space, underscore, hyphen, and hash (#).
+Some examples of initial labels are: 
+A1
+, 
+DX1
+, 
+P100
+, 
+1C
+, 
+A 1
+, 
+A_1
+, 
+A-1
+, and 
+A#1
+. 
+If 
+Initial label
+ is blank (and the 
+Pad Length
+ is 1), the label for the first blast hole is 
+A1
+.
+Reset number
+Selected: The numeric part of the blast hole label resets to the initial value for each row. For example, if 
+Initial label
+ is A7, the first hole in the second row is B7.
+Cleared: The numeric part of the blast hole label continues when the row changes. For example, if 
+Initial label
+ is A7, and there are 10 holes in each row, the last hole in the first row is A16 and the first hole in the second row is B17.
+Sequence rows
+Selected. The hole number of each hole is increased by 
+(<row number>-1) * Row increment
+. 
+For example, if the hole number of the first hole in row 4 would have been 1, but 
+Sequence rows
+ is selected, and 
+Row increment
+ is set to 200, the number of that hole is set to 601.
+Cleared. Holes are renumbered sequentially.
+Row increment
+The value used for 
+Row increment
+ in the 
+Sequence rows
+ equation. 
+Row increment
+ is available only when 
+Sequence rows
+ is selected.
+Hole ID Prefix
+Characters to place in each hole ID before the numeric part of the ID (but after the pattern identifier).
+Hole ID Suffix
+Characters to place in each hole ID after the numeric part of the ID.
+Starting Value
+The starting number of the sequence to use when renumbering the holes.
+Pad Hole_Id
+Selected. When the holes are renumbered, the 
+Pad Character
+ is added to the front of the numerical portion of the hole id.
+Cleared. The hole ID is not padded.
+Pad Length
+The length of each hole id, not including prefix or suffix. If the length of a hole ID is less than this number, the 
+Pad Character
+ is added to the front of the hole ID as many times as needed to increase the length of the hole ID to 
+Pad Length
+.
+For example, if 
+Hole ID Prefix
+ is 
+Pre
+, 
+Starting Value
+ is 97, 
+Pad Length
+ is 6 and 
+Pad Character
+ is 0, the first hole ID is 
+Pre000097
+.
+Pad Character
+The padding character to place in front of the hole id.
+Output
+The hole ids of the blast holes, displayed in 
+Graphics
+, are renumbered in the way that you specified.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

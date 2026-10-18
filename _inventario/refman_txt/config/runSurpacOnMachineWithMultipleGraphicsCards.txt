@@ -1,0 +1,76 @@
+Running Surpac on a laptop with switchable graphics cards
+Open topic with navigation
+GEOVIA Surpac
+Running Surpac on a Laptop with Switchable Discrete and Integrated Graphics Cards
+If your laptop contains more than one graphics card it is important to configure your machine to use the high performance card when running Surpac. Surpac is a graphically intensive application and using the high performance graphics card makes sure you get the best graphical performance for your machine.
+Configure a NVIDIA Optimus Enabled Laptop to Use the High Performance Graphics Card when Running Surpac
+Note
+: An alternative to this procedure is to select the high-performance NVIDIA processor in the global settings.
+On your desktop, right-click and select 
+NVIDIA Control Panel
+.
+Click 
+Manage 3D Settings
+.
+Click the 
+Program Settings
+ tab.
+In the 
+Select a program to customize
+ list, select 
+Surpac2.exe
+.
+Note
+: If 
+Surpac2.exe
+ is not available in the list, click 
+Add 
+and select 
+GEOVIA Surpac Application
+, then click 
+Add selected program
+.
+For the 
+Preferred graphics processor
+, select 
+High-performance NVIDIA processor
+.
+Click 
+Apply
+.
+Configure an AMD/Radeon Laptop to Use the High Performance Graphics Card when Running Surpac
+AMD Switchable Graphics Technology allows you to switch between a discrete high-powered graphics card and the integrated onboard graphics card. Using this technology,when the laptop is plugged in, AMD Radeon discrete graphics is used to provide maximum performance. You can disable this feature in the AMD Catalyst Control Center under the Switchable Graphics settings.
+Note
+: This is a general procedure; the process for specific versions of Catalyst Control Center could differ from the steps below.
+On your desktop, right-click and select 
+Catalyst Control Center
+.
+Click 
+Power
+.
+Click 
+Switchable Graphics
+.
+Select 
+Surpac2.exe
+.
+Note
+: If 
+Surpac2.exe
+ is not available in the list, click 
+Browse
+, and then navigate to the installation folder to select 
+Surpac2.exe
+.
+For the 
+Graphics processor
+, select 
+High Performance
+.
+Click 
+Apply
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

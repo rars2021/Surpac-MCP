@@ -1,0 +1,57 @@
+SclDeleteAttribute 
+Open topic with navigation
+GEOVIA Surpac
+SclDeleteAttribute 
+Overview
+You can use this command to delete specified attribute from entire object.
+Synopsis
+$TrisolationHandle SclDeleteAttribute attributeName 
+Description
+This Scl command deletes specified attribute form all trisolations in a triobject.
+Arguments
+$TrisolationHandle
+Handle to the trisolation for which you want to delete the named attribute. Passed by value.
+attributeName
+ Passed by value. Name of the attribute that you want to delete. 
+Returns
+Returns TRUE when the command is executed successfully. Returns FALSE when the attribute you want to delete, is absent, is not found.
+Examples
+#
+ # #
+ # This example deletes user specified attribute in sdm displayed in 
+the active layer in Graphics.
+ # For each trisolation in each triobject displayed in the active layer in Graphics,
+ # Delete an attribute named Ore if found
+ # after running the macro you can use the Select Segment/Trisolation icon 
+ # on the Tools toolbar to see the properties of each trisolation
+ # to see attribute Ore is deleted.
+ # Also count of trisolations from which attribute Ore has been sucessfully deleted
+ # and count of trisolations in which attribute Ore not found
+ #
+ SclGetActiveViewport ViewportHandle
+ $ViewportHandle SclGetActiveLayer SwaHandle
+ $SwaHandle SclGetTriobjects TriobjectsHandle
+ $TriobjectsHandle SclIterateFirst TriobjectsIterator
+ # 
+ # Set status count to zero
+ #
+ set QuadStatusCount 0
+ set QuadStatusFalseCount 0
+ while {[$TriobjectsIterator SclIterateNext TriobjectHandle] == $SCL_TRUE} {
+ $TriobjectHandle SclIterateFirst TrisolationIterator
+ while {[$TrisolationIterator SclIterateNext TrisolationHandle] == $SCL_TRUE} {
+ set status [$TrisolationHandle SclDeleteAttribute quad ]
+ if {"$status" == "True"} {
+ incr QuadStatusCount
+ }
+ if {"$status" == "False"} {
+ incr QuadStatusFalseCount
+ }
+ }
+ }
+puts "Attribute quad has been sucessfully deleted from $QuadStatusCount trisolations"
+puts "Attribute quad is missing or not found in $QuadStatusFalseCount trisolations"
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

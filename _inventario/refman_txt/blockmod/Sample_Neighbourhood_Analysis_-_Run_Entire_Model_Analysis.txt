@@ -1,0 +1,72 @@
+Sample Neighbourhood Analysis - Run Entire Model Analysis
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Interpolator
+ > 
+Sample neighbourhood analysis
+ > 
+Run entire model analysis
+GEOVIA Surpac
+Run Entire Model Analysis
+This function allows you to perform quantitative estimation analysis estimation for each block that has been estimated and for any, or all, estimation runs defined in the Interpolator parameter file.
+To run this function:
+ Choose 
+Block model > Interpolator > Sample neighborhood analysis > Run entire model analysis
+The result produced by this function is, for each attribute estimated and for each estimation run included in the analysis, a block model that contains attributes for:
+estimated grade
+block dispersion variance – measure of degree of difference in the block grades (depends on block size - Average covariance of points within the block with every other point in the block)
+cv - coefficient of variation. 
+ It is defined as the ratio of the standard deviation to the mean. 
+ This is a measure of the relative variation of the data and is calculated by dividing the standard deviation by the mean of the distribution. 
+ It provides a very useful guide to the variability of the data and their subsequent suitability for use in geostatistics. 
+ As a general rule, those distributions with a coefficient of variation less than one should produce a reasonable variogram model. 
+ If the coefficient of variation is greater than one it implies that the data are quite variable and it is difficult to produce a good variogram model. 
+ If the coefficient of variation is greater than two, there is virtually no chance of producing a good variogram model.
+kriging variance - measure of relative confidence in measurement. 
+ i.e. the sum of weighted point to block variability – variability within a block + LaGrange multiplier.
+LaGrange multiplier - parameter used to ensure weights sum to 1.
+minimum grade of the informing samples
+maximum grade of the informing samples
+mean grade of the informing samples 
+The MEAN is the arithmetic average of the data and is computed by dividing the sum of a set of data by the number of data points.
+median grade of the informing samples. 
+ The midpoint in a series of numbers; half the data values are above the median, and half are below.
+number of informing samples
+linear slope of regression of true to estimated block grade i.e. Conditional bias slope = (block variance - kriging variance + | LaGrange |) /(block variance - kriging variance + |2 * LaGrange |)
+standard deviation
+standard deviation = square root of variance
+2 times the standard deviation
+Variance – measure of degree of difference in the sample data - average squared deviations about the mean
+Variance = 
+The purpose of performing the estimation analysis is to give you a range of useful quantitative analysis statistics so you can interrogate the model in each of the regions estimated to assess the quality of the estimation. 
+ Perhaps the most convenient method of assessing the quality of the estimation is to load the resultant block models the display the estimated blocks and colour them by one or more of the quantitative estimation analysis attributes. 
+ An example of this is shown below with a block model colour by the linear slope of regression of true to estimated block grade.
+Enter the name of the input and output parameter files and click 
+Apply
+ to display the Interpolator form to give you the opportunity to review and modify the estimation parameters before applying the form to commence the neighbour analysis process. 
+ Click 
+Apply
+ on the Interpolator form to commence running the entire model quantitative kriging analysis.
+Note: neighbourhood analysis is for ordinary kriging only – if you choose to run this function on a model filled using Inverse distance estimation then you will get the following message:
+"Neighbourhood analysis is only possible for ordinary kriged models. 
+ This is an inverse distance model so the analysis will be terminated. 
+ Press any key to continue"
+The block model files that are created have a naming scheme to help you easily identify the attribute being modelled, the estimation method used, the purpose of the model and the estimation run to which the model applies. 
+ The model file name is composed of 4 parts
+<attribute name>_<estimation method>_qkna_<run number>.mdl
+A model name like au_ok_qkna_r3.mdl therefore can be interpreted as:
+Attribute name is 
+au
+Estimation method is ordinary kriging. 
+ The alternative is idp to indicate 
+inverse distance to a power
+"qkna" indicates the model is used for quantitative kriging neighbourhood analysis
+The model was estimated using the parameters from run 3 of the Interpolator parameter file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

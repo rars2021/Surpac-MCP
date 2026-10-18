@@ -1,0 +1,67 @@
+Macros
+Open topic with navigation
+GEOVIA Surpac
+Macros
+You can perform repetitive operations efficiently by using Surpac 
+ macros. 
+Macros are recorded in a 'scripting' language known as Surpac Command Language (SCL). SCL is based on the widely available Tool Command Language (TCL).
+Before SCL was implemented in Surpac, you could record macros as .
+cmd
+ files. The .
+cmd
+ macro interpreter subsystem is still included with Surpac, so you can still run .
+cmd
+ files. You can also run compiled macros (.
+cmz
+ files) using the MACRO PLAYBACK function.
+You can start recording, end recording, and run macros, by using functions or keyboard shortcuts.
+Function
+Key
+Description
+MACRO RECORD START
+F4
+Start recording a macro. A form appears and you are prompted to enter a name for the macro.
+MACRO RECORD END
+F5
+End recording the macro. Exiting Surpac while recording the macro also ends recording of the macro. If you have the required credentials, you can choose to save the file in the local directory or upload the file as an Enterprise Document in your Collaborative Space.
+MACRO PLAYBACK
+F6
+ Run a macro. A form appears and you are prompted to enter the name of the macro, the macro playback options and the arguments (10 or fewer) to pass to the macro.
+Uploading macros to 3DEXPERIENCE
+Only if you are using a Collaborative Designer for 
+Surpac
+ license to connect 
+Surpac
+ to the 
+3D
+EXPERIENCE platform, when you end the recording of the macro, you can choose to save the file in the local directory or upload the file as an Enterprise Document in your Collaborative Space.
+Fields on the 
+Upload
+ form
+Field
+Description
+Title
+The name of the macro file. Initially, name the file the same as that of the macro playback. If the file is loaded from the 
+3D
+EXPERIENCE platform, retain the same title.
+Target Bookmark Folder
+The default bookmark folder in which the document is referenced. 
+[icon]
+Browse and create a new bookmark on the 
+New Bookmark
+ form.
+Description
+The optional description of the file.
+Credentials
+The current MySession credentials. The credentials available to you are displayed in a list.
+Upload [button]
+Uploads the file to the Collaborative Space.
+Cancel [button]
+The file is saved to your computer.
+Running macros from the command line
+You can also run macros from the command line by typing the following command: 
+surpac2 macroname
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

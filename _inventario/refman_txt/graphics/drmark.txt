@@ -1,0 +1,99 @@
+Draw Markers
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Display
+ > 
+Point
+ > 
+Markers
+GEOVIA Surpac
+Display point markers
+You can use this function to draw a marker at points that you specify using standard range specifications. 
+ The presentation style for the data that are drawn is defined in the 
+drawing styles
+ file that is associated with the string file in the active graphics layer. 
+ This function only draws markers and disregards the 
+Drawing Method
+ defined in the styles file. 
+To run this function:
+ Choose 
+Display > Point > Markers
+, or...
+In the 
+Function Chooser
+, type DRAW MARKERS (DRWM), and press ENTER.
+Note
+: This function only draws data from the active graphics layer.
+Fields on the 
+Drawing
+ form
+Field
+Description
+Draw Markers
+Layer name
+The name of the layer that contains the data you want to display. 
+ The active layer is the default value. 
+Tip
+: If you want to draw data from all layers in 
+Graphics
+, leave this field blank.
+String range
+The string range you want to display in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+Tip
+: If you want to draw all strings in the active layer, leave this field blank.
+Segment range
+The segment range which you want to draw in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+Tip
+: If you want to draw all segments of each string drawn, leave this field blank.
+Segment point range
+The segment point range which you want to draw in 
+Graphics
+. 
+ The range must be a standard range specifier. 
+ This range is the range of points within each segment for which the markers are drawn. 
+Tip
+: If you want to draw all points in each segment drawn, leave this field blank. To obtain different effects, a value of 
+1,2
+ can draw only the first and second points of each segment.
+Desc field number
+The entry in this field has no effect for this function. 
+Text aligment
+The entry in this field has no effect for this function. 
+Position of text in segment
+The entry in this field has no effect for this function. 
+Display point cloud
+Selected: Executes the DRAW MARKERS function on the point cloud data.
+Cleared: Does not execute the DRAW MARKERS function on the point cloud data.
+Note
+: This check box is available only when the point cloud file is available in 
+Graphics
+.
+Range specifications 
+If any of the range is blank, this signifies that all ranges of particular strings, segments, or segment points drawn. 
+ Therefore, click 
+Apply
+ to draw all strings. A range specifier takes the form of 'a, b, c' where each of the values 'a', 'b' and 'c' represent real numbers and it is interpreted as from 'a' to 'b' in steps of 'c'. 
+ The value 'c' is optional and if it is not present then a step size of 1 is assumed. 
+ The value 'b' is also optional and if it is not present then 'a' defines a single value. 
+ Ranges can be made complex by concatenating ranges together using the ';' character. 
+ Thus a complex range may take the form, '1,9,2;20,100,10'.
+Location for legend, Legend title
+It is often very useful to have a legend presented on the graphics screen to provide a simple and intuitive means of describing the meaning of the colours for each of the strings that have been drawn. 
+ A number of drawing functions have the ability to create such a legend for the data which is drawn. 
+Follow 
+this link
+ for complete details on how legends work for each of the functions which draw string data. 
+Output
+The markers that you specified are drawn.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

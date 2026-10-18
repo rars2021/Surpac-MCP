@@ -1,0 +1,274 @@
+Model Reblocking
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Block Modelling
+ > 
+Block modelling tutorial
+ > 
+Task: Import a block model from a .csv file
+GEOVIA Surpac
+Importing
+Task: Import a block model from a 
+.csv 
+file 
+Choose 
+Block model > New/Open
+.
+The 
+Select model
+ form is displayed.
+Type the name for the new block model, and then click 
+Apply
+.
+The 
+Creating Definition for new block model
+ form is displayed.
+Click 
+Apply
+.
+The 
+Creating new block model definition 
+form is displayed.
+In the
+ Coordinate extents
+ set the minimum and maximum values to the dimensions of the original model.
+In the 
+User block size
+ type the dimensions of the parent blocks of the original model.
+In the 
+Sub blocking
+ box select 
+Free
+.
+Click 
+Apply
+.
+The 
+ icon is displayed below the 
+Message
+ window with the name you have chosen for your model.
+Choose 
+Attributes > New
+.
+The 
+Add attributes
+ form is displayed.
+Enter the details for the grade attribute as in the form below, and then click 
+Apply
+.
+Choose 
+Block model > Import > Text file
+.
+The
+ Import centroids
+ form is displayed.
+In the 
+Input File
+ box, navigate to the text file you want to import.
+Enter the 
+Number of header lines
+ as 1, select 
+Delimited?
+ and set the 
+Delimiter 
+to a comma ",".
+Complete the remainder of the form as shown, and then click 
+Apply
+.
+The 
+Define attributes
+ form is displayed.
+Use 
+Attribute for column #
+ to match the attributes of the block model to the column number, and then click 
+Apply
+.
+A report showing the results of the import is displayed.
+Choose 
+Block model > Save
+ to save the model.
+An 
+.fbm
+ file is created.
+Tip
+: It is good practice to compare volumes, grades and metal between your parent block model and your new model to ensure it has imported correctly.
+Task: Import a block model for Whittle from a 
+.csv 
+file 
+Choose 
+Block model > Block model > New/Open
+.
+The 
+Select model
+ form is displayed.
+Type the name for the new block model, and then click 
+Apply
+.
+The 
+Creating Definition for new block model
+ form is displayed.
+Click 
+Apply
+.
+The 
+Creating new block model definition 
+form is displayed.
+In the
+ Coordinate extents
+ set the minimum and maximum values to the dimensions of the original model.
+In the 
+User block size
+ type the dimensions of the parent blocks in the original model.
+In the 
+Sub blocking
+ box select 
+Standard
+, and choose 1.25, 1.25, 1.25 for the 
+Minimum block size
+.
+Click 
+Apply
+.
+The 
+Model confirmation
+ form is displayed.
+Click 
+Create model
+.
+The 
+ icon displays below the message window with the name you have chosen for your model. 
+Choose 
+Attributes > New
+.
+The 
+Add attributes
+ form is displayed.
+Enter the details for the grade attribute as in the form below, and then click 
+Apply
+.
+Choose 
+Block model > Import > Text file
+.
+The
+ Import centroids
+ form is displayed.
+Navigate to the text file you want to import.
+Enter the 
+Number of header lines
+ as 1, select 
+Delimited?
+ and set the 
+Delimiter 
+to a comma ",".
+Select 
+Regular block size?
+ and set the
+ Target block size (X, Y, Z)
+ to 1.25, 1.25, 1.25.
+Complete the remainder of the form as shown, and then click 
+Apply
+.
+The 
+Define attributes
+ form is displayed.
+Use 
+Attribute for column #
+ to match the attributes of the block model to the column number, and then click 
+Apply
+.
+A report showing the results of the import is displayed.
+Choose 
+Block model > Save
+ to save the model.
+A 
+.mdl
+ file is created.
+Note
+: 
+The number of blocks created may be different to the parent model because Surpac creates super blocks from adjacent blocks that have the same attributes.
+Tip
+: It is good practice to compare volumes, grades and metal between your parent block model and your new model to ensure it has imported correctly.
+Task: Import a block model from a 
+.csv 
+file using the BM IMPORT CSV function
+Choose 
+Block model > Block model > Import > CSV File
+.
+The 
+Create block model from CSV
+ form appears.
+Enter the information as shown.
+Click 
+Apply
+.
+The 
+Create definition for new block model
+ form appears.
+Click 
+Apply
+.
+The 
+Define attributes 
+form appears.
+In the 
+Attribute for column #
+ table, map the header column of the CSV to the column number as shown.
+Notes
+:
+It is mandatory to map the 
+X
+, 
+Y
+, and 
+Z
+ values from the CSV file to calculate the block model extends.
+If you map all the three block size values, the mapped values override the 
+User block size
+ values entered in the 
+Create definition for new block model
+ form.
+Click 
+Apply
+.
+The 
+Model confirmation
+ form appears. 
+Click 
+Create model
+.
+The 
+Add attributes 
+form appears.
+Enter the information as shown.
+Note
+: It is mandatory to add the attributes that are mapped in the 
+Attribute for column #
+ table.
+Click 
+Apply
+.
+A block model report appears.
+Choose 
+Block model > Save
+ to save the model.
+A 
+.mdl
+ file is created.
+Notes
+:
+To see all of the steps performed in this task, run 
+_21_import_csv_for _block_model.tcl
+. Click 
+Apply
+ on any forms that appear.
+The number of rows loaded and rejected vary depending on:
+The rotation applied in the X, Y, and Z directions, if any.
+The 
+User block size
+ values that are not overridden by the mapped values.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,724 @@
+Grade Control Parameters
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+BM grade control
+ > 
+Grade Control Parameters
+GEOVIA Surpac
+Grade Control Parameters
+You can use this function to create a Grade control parameter (also known as, GCP) file using the parameters that you have specified.
+To run this function: Choose 
+Block model
+ > 
+BM grade control
+ > 
+Grade control parameters
+, or....
+In the 
+Function Chooser
+, type BM GRADE CONTROL PARAMETERS (BMGCP), and press ENTER.
+The tabs on the 
+Grade control
+ form are:
+Input/output
+ tab
+You can use the 
+Input/output
+ tab to provide input and specify the required output for generating the GCP file.
+Fields on the 
+Input/output
+ tab
+Field
+Description
+Input
+Grade control directory
+The directory where you load the input file and save the output file.
+Grade control parameter file
+The input file to which you want to save the parameters.
+Organization name
+The name of your organization.
+Project name
+The name of your project.
+Description
+Description of your project.
+Author
+Author of your project.
+Output
+Grade control parameter file
+The output file that is created and in which the specified parameters are saved.
+GC directory, block model, and drillhole database
+ tab
+You can use the 
+GC directory, block model, and drillhole database
+ tab to select directory, drillhole databases, and block model source for the GCP file.
+Fields on the 
+GC directory, block model, and drillhole database
+ tab
+Field
+Description
+Grade control directory
+The directory for the input file and where you want to save the output file.
+GC control database
+The path to the Grade control database.
+Exploration drillhole database
+The path to the Grade control exploration database.
+Resource block models
+The path to the master block model for the Grade control.
+Directory of the bench models
+The directory for the bench block model.
+Add attributes
+ tab
+You can use the 
+Add attributes
+ tab to insert, update or remove an attribute to a model. By default, the 
+Add attributes
+ table contains the attribute values present in the current model.
+Columns on the 
+Add attributes
+ tab
+Field
+Description
+Attribute Name
+The name of the attribute that you want to add to the current model.
+Type
+The data type of the attribute you are adding to the model. Valid entries are Character, Real, Float, Integer, and Calculated.
+Decimals
+The number of decimals in the attribute value for the output. It does not affect how the information is stored in the block model, but when using BM BLOCK ID, BLOCK MODEL REPORT or any function which outputs an attribute value, the output value is given with this number of decimals. Leave this field blank to use the default. This field is only useful when using a real or float type attribute (or a calculated attribute with a real result).
+Background Value
+The value that is used to fill the model outside the areas that are directly interpolated from other data.
+Description / Expression
+The text description for all stored attributes (Integer, float, real, and character). For calculated attributes, enter the expression which will be used to calculate the value of the attribute.
+Fields on the 
+Add attributes
+ tab
+Field
+Description
+Summary
+Selected: The summary is used for the block model.
+Cleared: The summary is not used for the block model.
+Resource
+Selected: The resource is used for the block model.
+Cleared: The resource is not used for the block model.
+Input data
+ tab
+You can use the 
+Input data
+ tab to add values for the parameters that are loaded in the output file. 
+The tabs on the 
+Input data
+ tab are:
+Drillhole database
+ tab
+You can use the 
+Drillhole database
+ tab to set parameters to process drillhole data.
+The 
+Drillhole database
+ tab consists of two sections: 
+Fields for compositing
+Calculated fields
+In the 
+Fields for compositing
+ table, you must specify the component values (specified on the drillhole database) on the basis of which the composites (average) are calculated. The composites are interpolated in the block model.
+In the 
+Calculated fields
+ table, you must specify the mathematical operations to be performed on the component values after compositing is done.
+Fields on the 
+Drillhole database
+ tab
+Field
+Description
+Sample table
+The table with the samples data.
+Field Name
+The name of the component.
+Accuracy
+The number of decimal places to be calculated in output.
+Grade range
+The range for component grade value. Based on this, the composites created are categorized into low grade, medium grade, and high grade.
+String Range
+The range of strings to be assigned to the composites according to the range specified in the 
+Grade range
+ field.
+Unit
+The unit of measurement of the component. The unit is used to calculate the mass of the metal.
+Default waste grade
+The grade of useful component in the waste rock.
+Top cut grade
+The value of the top cut grade for each of the component.
+Report
+The component which is included in the generated report.
+Plot
+The component which is plotted.
+ODBC
+Selected: The database connected through ODBC can be used.
+Cleared: The database connected though ODBC is not used.
+String number composite without assay
+The number of the strings that you want to use to create a composite, in the case when there is no sampling data for the drillhole for any element.
+Load database attributes
+Loads all the database attributes from the database connected through 
+ODBC
+.
+All the fields in the 
+Calculated fields
+ table are the same as in the 
+Fields for compositing
+ table except the 
+Formula
+ field where you can specify the expression for the calculation of component value.
+Block model parameters
+ tab
+You can use the 
+Block model parameters
+ tab to set parameters to process on the block model data.
+The 
+Block model parameters
+ tab consists of two sections:
+Attributes
+Calculated attributes
+Fields on the 
+Block model parameters
+ tab
+Field
+Description
+GC directory, block model and drillhole database
+Selected: The block model is constrained, and a portion of the block model, controlled by the settings in the constraint file, is loaded into Surpac.
+Grade attribute
+Attribute name of the component in the block model.
+The name of the attribute in the report 
+The name of the attribute to be used in the report generated.
+Diluted ore grade
+The grade of component in the rock based on losses and dilution.
+Grade range
+The range for component grade value. Based on this the resultant average are categorized into low grade, medium grade, and high grade.
+String Range
+The range of strings to be assigned to the composites according to the range specified in the 
+Grade range
+ field.
+Plot
+The component which is plotted.
+All the fields in the 
+Calculated attributes
+ table are the same as in the 
+Attributes
+ table except the 
+Formula
+ field where you can specify the expression for the calculation of component value.
+Lithology
+ tab
+You can use the 
+Lithology
+ tab to configure lithological codes to a block model.
+Fields on the 
+Lithology
+ tab
+Field
+Description
+Use
+Selected: All the fields are available
+Cleared: The fields are unavailable
+Lithology
+Table of lithologic intervals
+The drillhole database table that provides lithological intervals to the block model.
+Field Name
+The fields that you want to use in a block model from the drillhole database table.
+BM attribute
+The attribute that you want to use in a block model from the table in the drillhole databases.
+Interpolation
+Radius
+The radius of the material.
+Bearing
+A parameter for the search ellipsoid.
+Dip
+A parameter for the search ellipsoid.
+Plunge
+A parameter for the search ellipsoid.
+Major/Semi-major ratio
+A parameters of the variogram structure.
+Major/Minor ratio
+A parameters of the variogram structure.
+Columns on the 
+Lithology
+ tab
+Field
+Description
+Material code
+The name of the material.
+String
+The string number specific to the material.
+DB code
+The numeric code specific to the material in the lithological table of drillhole database.
+BM code
+The numeric code specific to the material to be used in the block model.
+Density
+The density of the material to be used on the block model.
+Domains
+ tab
+You can use the 
+Domains
+ tab to provide values for the solid file where the ore body is defined.
+Columns on the 
+Domains
+ tab
+Field
+Description
+Ore domains
+Domain name
+The domain name of the useful ore type.
+Domain ID
+The domain ID of the useful ore type.
+Domain DTM solid file
+The solid file where useful ore type is defined.
+Lithology
+Selected: The values on the 
+Lithology
+ tab are used for calculating output useful ore values.
+Cleared: The values on the 
+Lithology
+ tab are not used for calculating output useful ore values.
+Formula for calculating density
+The formula for calculating density of the useful ore type.
+Colour
+The colour of the useful ore type.
+Material Domains
+Domain name
+The domain name of the waste ore type.
+Domain ID
+The domain ID of the waste ore type.
+Domain DTM solid file
+The solid file where waste ore type is defined.
+Lithology
+Selected: The values on the 
+Lithology
+ tab are used for calculating output waste ore values.
+Cleared: The values on the 
+Lithology
+ tab are used for calculating output waste ore values.
+Formula for calculating density
+The formula for calculating density of the waste ore type.
+Colour
+The colour of the waste ore type.
+Domain limitation method
+Two options are available for domain limitation method:
+Solids
+Strings
+DTM surfaces
+ tab
+You can use the 
+DTM surfaces
+ tab to provide values for the DTM surfaces you use.
+Fields on the 
+DTM surfaces
+ tab
+Field
+Description
+Mining area
+Topography surface
+The file for the topography surface.
+Object ID
+The object ID for the topography surface.
+Trisolation ID
+The trisolation ID for the topography surface.
+Pit DTM surface file
+The file for the pit DTM surface.
+Object ID
+The object ID for the pit DTM surface.
+Trisolation ID
+The trisolation ID for the pit DTM surface.
+Interpolation parameters
+ tab
+Interpolation parameters are the Surpac standard inputs required for either 
+Inverse distance
+ or 
+Ordinary kriging
+. You should specify the parameter for each component separately.
+Fields on the 
+Interpolation parameters
+ tab
+Field
+Description
+Interpolation method
+Ordinary kriging
+The 
+option
+ to generate an estimated value for each block in a block model.
+Inverse distance
+The 
+option
+ to estimate values based on the weighted values of data points closest to the block centroid.
+Input parameters
+Description
+The description of the interpolation domain.
+Domain ID
+Corresponds to the 
+Domain ID
+ value on the 
+Domains
+ tab.
+BM attributes
+The block model component attributes.
+Maximum search distance
+The maximum radius of the search ellipsoid used for interpolation.
+Bearing
+A parameter for search ellipsoid.
+Dip
+A parameter for search ellipsoid parameter.
+Plunge
+A parameter for search ellipsoid parameter.
+Major:Semi
+A parameter for anisotropy coefficients.
+Major:Minor
+A parameter for anisotropy coefficients.
+Sill
+A variogram parameter.
+Nugget
+A variogram parameter.
+Range
+A variogram parameter.
+Min Samples
+The minimum number of samples in the interpolation.
+Max Samples
+The maximum number of samples in the interpolation.
+Sill 2
+Parameters of the second variogram structure.
+Range 2
+Parameters of the second variogram structure.
+Major:Semi2
+Parameters of the second variogram structure.
+Major:Minor2
+Parameters of the second variogram structure.
+Use block size(X,Y,Z)
+The block size you want to use for calculations.
+Classification of varieties
+ tab
+You can use the 
+Classification of varieties
+ tab to assign some extra attributes to individual block of the block model and to classify the ore grade materials.
+Fields on the 
+Classification of varieties
+ tab
+Field
+Description
+Parameters of materials
+Material ID
+The name of the ore grade to be assigned to the block.
+String material
+The string number to be used for material class outline when saving to a file.
+String bench plan
+The string number to be used for material class outline on the plot of the whole bench.
+#<n> Attribute
+The attribute of the block model, based on which the sorting will be performed.
+#<n> Operator
+The logical operators (>, <, =, and so on) used to compare values.
+#<n> Meaning
+The boundary value based on which the sorting will be performed.
+Area
+ tab
+You can use the 
+Area
+ tab to customize pit names and to assign benches and lifts in the area where the mining operations are performed.
+Fields on the 
+Area
+ tab
+Field
+Description
+Pit ID
+Pit ID
+Pit name for which block model is created.
+Bench RL range
+The range of elevation of the bench
+Bench height
+The height of the bench
+Number of lifts
+The number of lifts working on the bench, if lifts are used for mining.
+Parameters of the sub-stages
+Lift ID
+The ID of the lift working on the bench.
+Height of lift
+The height of the lift working on the bench.
+Additionally
+ tab
+You can use the 
+Additionally
+ tab to add optional parameters to the composites and components.
+Fields on the 
+Additionally
+ tab
+Field
+Description
+Options
+Composite Length
+The length of composite, extracted by drillholes sampling.
+Minimum % for composite
+The percentage limit of the length of the interval at which composite is created
+Limit interpolation composite by Z
+Selected: The 
+Distance above BM (m)
+ and 
+Distance under BM (m)
+ fields are available. Use these fields to apply constraint value to the data for interpolation.
+Cleared: The 
+Distance above BM (m)
+ and 
+Distance under BM (m)
+ fields are not available.
+Distance above BM (m)
+The distance above and below the bench that is used as vertical constraint for partial block model.
+Search distance for the collars above the upper mark of the composite (m)
+The distance of search for collars above the upper mark of the bench to involve the bench to interpolation of the quality parameters to the block model.
+Search distance for the collars under the upper mark of the composite (m)
+The distance of search for collars under the upper mark of the bench to involve the bench to interpolation of the quality parameters to the block model.
+Horizontal expansion distance (m)
+The horizontal distance by which the blast block boundary expands affecting the data in drillholes of the neighboring blast blocks.
+Subdrill (m)
+The value subtracted from the height of each well for the subsequent calculation of the average height of the bench in the graded block.
+Volume calculation method
+Area Capacity
+The volume which is the product of the block area and the average height of the drillholes.
+Block model
+The volume which is calculated according to the sub-blocking and parameter of partial percentage of occurrence (calculated according to the pit surfaces and the design surface of the block).
+The method of assigning content to ore
+Standard 
+The grade attribute in the commodity ore is assigned values based on the values in the 
+Loss and dilution
+ section.
+Calculation
+ The grade attribute in the commodity ore is assigned values using contact lengths and the loss and dilution triangles.
+Loss and dilution
+Angle of dilution triangle
+The angle of the side slope.
+Dip of orebody
+The average angle of incidence of the ore body in this area.
+Coefficient of ore bench
+The ratio of the height of the ore part of the bench to the height of the work bench.
+Standard losses
+The value of the normative indicator of losses at the enterprise.
+Normal dilution
+The value of the normative indicator of dilution at the enterprise.
+Density of diluted material
+The density of the host rocks used to calculate the diluting mass.
+Plot
+ tab
+You can use the 
+Plot
+ tab to add parameters for the plotting functions. You can use the 
+Ore block plan
+ and the 
+Bench plan
+ sections to set parameters for graded blocks and benches, respectively.
+Fields on the 
+Plot
+ tab
+Field
+Description
+Ore block plan
+Drawing area
+A drawing area from the options in the list.
+Grid
+A grid for drawing from the options in the list.
+Border
+A border for drawing from the options in the list.
+Title block
+A stamp for drawing from the options in the list.
+Note entity
+The instruction for printing a text file, with volume-quality indicators for the block, from the options in the list.
+Bench plan
+Drawing area
+A drawing area from the options in the list.
+Grid
+A grid for drawing from the options in the list.
+Border
+A border for drawing from the options in the list.
+Title block
+A stamp for drawing from the options in the list.
+Grade control DB string number
+String number for grade control database.
+Exploration DB string number
+String number for exploration database.
+Ore sort string number
+String number to sort ores.
+Update bench BM
+ tab
+You can use the 
+Update bench BM
+ tab to specify the grade control and exploration data attributes to map to the bench block model.
+Fields on the 
+Update bench BM
+ tab
+Field
+Description
+Match attributes BM
+GC
+The attribute of the grade control data that is to be mapped to the bench block model. 
+Summary
+The attribute of the exploration data that is to be mapped to the bench block model.
+Resource
+The attribute of the any other data source that is to be mapped to the bench block model.
+Code polygon
+ tab
+You use the 
+Code polygon
+ tab to populate a polygon with the volumetric and grade metadata from a connected block model. SDM files are the preferred save plugin to preserve metadata.
+On the 
+Code polygon
+ tab, you can specify the polygon you want to populate with the attributes or metadata from a block model opened in the active layer.
+Fields on the 
+Code polygon
+ tab:
+Field
+Description
+Selected string
+Extent
+The dimension (X, Y, or Z) of the polygon, by which you want to populate the metadata from the block model.
+Lower bound
+The lowest limit of 
+Extent
+ on the polygon in Graphics, where the attributes from the specified block model can be applied.
+Upper bound
+The highest limit of 
+Extent
+ on the polygon in Graphics, where the attributes from the specified block model can be applied.
+String range
+The range of string number of the polygon that you want to compute. Only the string whose string number is within this range will be computed with the selected metadata from a connected block model.
+Tip
+: To see the string number for any part of the polygons, on the 
+Tools
+ toolbar, click the 
+Select
+ tool, and choose 
+Select Segment/Trisolation
+.
+Segment range
+The range of segment number of the polygon that you are computing. Only the segments whose segment number is within this range will be computed with the selected metadata from a connected block model.
+Tip
+: To see the segment number for any part of the polygons, on the 
+Tools
+ toolbar, click the 
+Select
+ tool, and choose 
+Select Segment/Trisolation
+.
+Block model settings
+Specific gravity by
+attribute
+. The 
+Attribute
+ field provides the density value.
+value
+. The 
+Value
+ field provides the density value as a single number.
+Attribute
+The attribute, in the block model, that stores density.
+Replace negatives with
+Any negative value in the density attribute in the block model, is replaced by the 
+Replace negatives with
+ value. For example, if you have some air blocks, in the model, that currently have a negative density, you might use a 
+Replace negatives with
+ value of 0.
+Use partial percentages
+Selected: Uses sub-blocking to include data from blocks that are partially within the objects you are selecting to copy attributes from, but whose centroids are outside the objects. 
+Cleared: For the polygon report to use any data from a given block, the centroid of that block must be inside the objects you are selecting to copy attributes from.
+Precision
+Precision level 1 means that Surpac splits each block into 8 when doing sub-blocking. Precision level 2 means that each of those 8 sub-blocks are split into 8 more sub-blocks.
+Ore/rock type attribute for classification
+You can optionally specify an attribute such as material, zone, or ore_waste. For example, the ore_waste attribute indicates whether a block is ore or waste. The code polygon report then shows how much ore is in each stope, and how much waste.
+The attribute must have a type of character, integer, or be a calculated attribute that evaluates to a character or integer.
+Attributes
+The attribute that stores the resource grade. You can add additional rows for each additional resource of interest.
+Contained metal factor
+A number that is multiplied by the grade when the populated polygon report is produced. Usually 
+Contained metal factor
+ is 1. Contained metal factor is useful if you need to convert grade from one unit of measurement to another, for example from ounces per tonne to grams per tonne.
+Metal units
+The unit of measurement that you would like to appear in the populated polygon report in the column that shows the weight of resource in each stope.
+Replace negatives with
+Any negative value in the resource grade is replaced with the 
+Replace negatives with
+ value. This is useful when a negative grade in the block model has been used to mark a block as waste. In that situation you could use a 
+Replace negatives with
+ value of 0. 
+If you do not replace negatives , the blocks with a negative grade would reduce the contained metal values shown in the code polygon report.
+Code solid
+ tab
+You use the 
+Code solid
+ tab to populate a solid with the volumetric and grade metadata from a connected block model. SDM files are the preferred save plugin to preserve metadata. 
+On the 
+Code solid
+ tab, you can specify the solid you want to populate with the attributes or metadata from a block model opened in the active layer.
+Fields on the 
+Code solid
+ tab:
+Field
+Description
+Selected object
+Object range
+The range of triobject number of the solid that you want to compute. Only the triobjects whose triobject number is within this range will be computed with the selected metadata from a connected block model.
+Tip
+: To see the triobject number for any part of the solids, on the 
+Tools
+ toolbar, click the 
+Select
+ tool, and choose 
+Select Segment/Trisolation
+.
+Trisolation range
+The range of trisolation number of the solids that you are computing. Only the triobjects whose triobject number is within this range will be computed with the selected metadata from a connected block model.
+Tip
+: To see the triobject number for any part of the solids, on the 
+Tools
+ toolbar, click the 
+Select
+ tool, and choose 
+Select Segment/Trisolation
+.
+Block model settings
+Specific gravity by
+attribute
+. The 
+Attribute
+ field provides the density value.
+value
+. The 
+Value
+ field provides the density value as a single number.
+Attribute
+The attribute, in the block model, that stores density.
+Replace negatives with
+Any negative value in the density attribute in the block model, is replaced by the 
+Replace negatives with
+ value. For example, if you have some air blocks, in the model, that currently have a negative density, you might use a 
+Replace negatives with
+ value of 0.
+Use partial percentages
+Selected: Uses sub-blocking to include data from blocks that are partially within the objects you are selecting to copy attributes from, but whose centroids are outside the objects. 
+Cleared: For the solids report to use any data from a given block, the centroid of that block must be inside the objects you are selecting to copy attributes from.
+Precision
+Precision level 1 means that Surpac splits each block into 8 when doing sub-blocking. Precision level 2 means that each of those 8 subblocks are split into 8 more subblocks.
+Ore/rock type attribute for classification
+You can optionally specify an attribute such as material, zone, or ore_waste. For example, the ore_waste attribute indicates whether a block is ore or waste. The code solids report then shows how much ore is in each stope, and how much waste.
+The attribute must have a type of character, integer, or be a calculated attribute that evaluates to a character or integer.
+Attributes
+The attribute that stores the resource grade. You can add additional rows for each additional resource of interest.
+Contained metal factor
+A number that is multiplied by the grade when the populated solids report is produced. Usually 
+Contained metal factor
+ is 1. Contained metal factor is useful if you need to convert grade from one unit of measurement to another, for example from ounces per tonne to grams per tonne.
+Metal units
+The unit of measurement that you would like to appear in the populated solids report in the column that shows the weight of resource in each stope.
+Replace negatives with
+Any negative value in the resource grade is replaced with the 
+Replace negatives with
+ value. This is useful when a negative grade in the block model has been used to mark a block as waste. In that situation you could use a 
+Replace negatives with
+ value of 0. 
+If you did not replace negatives , the blocks with a negative grade would reduce the contained metal values shown in the code solids report.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,96 @@
+Multi Domain Analysis
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Multi Domain Analysis
+GEOVIA Surpac
+Multi Domain Analysis
+You can use this function to generate a box and whisker plot for each domain so that you can compare different domains of a mineral deposit.
+To run this function:
+ Choose 
+Block model > Geostatistics > Multi Domain Analysis
+, or...
+In the 
+Function Chooser
+, type 
+BOX AND WHISKER or BXW, and press ENTER.
+Fields on the 
+Box and Whisker
+ form
+Field
+Description
+Files and Description Fields for Data
+Composite File
+The input string file (with the file extension) for which you want to generate the plot.
+String range
+The range of strings in the input composite file for which you want to generate the plot. If this field is blank, all the strings are used.
+D Field
+The description field, in the composite file, in which the grades are stored.
+Name
+The domain name you want to use as a data label in the plot and report.
+Minimum value
+The minimum value below which the samples are ignored.
+Maximum value
+The maximum value above which the samples are ignored.
+Output
+Generate Plot
+Selected: The box and whisker plot is generated.
+Cleared: The box and whisker plot is not generated.
+Plot Outliers
+Selected: The outliers are displayed in the plot.
+Cleared: The outliers are not displayed in the plot.
+Note
+: This check box is available only when the 
+Generate Plot
+ check box is selected.
+Generate Report
+Selected: The box and whisker report is generated.
+Cleared: The box and whisker report is not generated.
+Output file
+The name of the output file (without the file extension) to which you want to output the report. 
+Report format
+The file format of the report. The available options are:
+.html/htm
+ (Hyper Text Markup Language): The standard format for viewing with a Web browser.
+.rtf
+ (Rich Text Format): This format is used in many word processors, especially Microsoft Word.
+.pdf
+ (Adobe Acrobat, Portable Document Format): A common format for reports and documents.
+.ps
+ (PostScript): Some printers can handle this format, so sending this file directly to the printer results in consistent printouts.
+.not
+ (
+Surpac
+ Note File): The original text-based note file output.
+.csv
+ (Comma Separated Values): This file format can be imported into a spreadsheet or database program.
+Output
+The box and whisker plot and report are created.
+Messages
+Message
+Description
+File <<Composite File>> not found.
+The input composite file was not found.
+Description field <<Desc field>> does not exist in string <<string name>>
+The description field does not exist in the input file.
+Domain Name must be different, <<Name>> entered more than once, provide different name in the Name column.
+An error occurred while validating the parameters, enter a different name for each line.
+Either generate plot or report.
+You must select either 
+Generate Plot
+ or 
+Generate Report
+ check box.
+Strings have been identified without description field.
+The value in the description field does not exist for all the strings.
+Description field << name >> consists of all null values.
+The values in the description field were null.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,73 @@
+How to produce DTM / DTM intersections
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+DTM surfaces
+ > 
+How to produce DTM / DTM intersections
+GEOVIA Surpac
+How to produce DTM / DTM intersections
+Upper triangles of 2 DTMs
+This function takes two DTMs as input and creates a new DTM, which is an upper surface combination of the two input files. 
+We will look at combining a DTM representing a proposed waste stockpile and a DTM representing the topographical ground profile to produce a new DTM of the ground profile containing the waste stockpile. 
+1. Open the two DTMs, appending them both into the same layer. 
+ These represent a topographic surface and a dump surface model. 
+2. From the 
+Surfaces
+ menu, select 
+Clip or intersect DTMs
+, then 
+Upper triangles of 2 DTMs
+. 
+The DTM/DTM Upper Results Storage form is displayed. 
+ You are prompted for a layer name in which to display the resultant DTM and the object number to assign to this DTM. 
+3. Enter values of your choice, e.g. Layer Upper, object number 3. 
+ The layer name cannot be the same as any of the current layers. 
+4. Now follow the prompt by picking each of the DTMs. 
+ The order of selection is not important. 
+The program will go through the process of joining the two DTMs, finishing with the statement 
+Calculations are completed.
+ You will now be in the layer you specified with the resultant DTM displayed. 
+ The result is a DTM of the waste stockpile surface incorporated into the topographic surface. 
+Lower triangles of 2 DTMs
+This function takes two DTMs as inputs and creates a new DTM, which is a lower surface combination of the two inputs. 
+We will look at combining a DTM representing a proposed pit design and a DTM representing a topographical ground profile to produce a new DTM of the ground profile containing the pit design. 
+1. Open the two DTMs appending them both into the same layer. 
+ These represent a topographic surface and a pit design surface model.
+2. Go through exactly the same process as described in the above exercise except choose 
+Lower triangles of 2 DTMs
+. 
+ The result is a surface representing the pit incorporated into the topography.
+Create solid by intersecting 2 DTMs
+This function takes two DTMs as inputs and creates a 3DM, which is the volume enclosed between the intersection of the two DTMs. 
+We will look at combining a ground terrain profile with a proposed pit profile to find the volume of material which must be extracted to create the pit. 
+1. Open the two DTMs, appending them both into the same layer. 
+ These represent a topographic surface and a pit design surface model. 
+2. From the 
+Surfaces
+ menu, select 
+Clip or intersect DTMs,
+ then 
+Create solid by intersecting 2 DTMs
+The DTM/DTM Intersect Results Storage form is displayed. 
+ You are prompted for a layer name in which to display the resultant DTM and the object number to assign to this DTM. 
+ Enter values of your choice, e.g. Layer Intersect, object number 3. 
+ The layer name cannot be the same as any of the current layers. 
+3. Follow the prompt by picking each of the DTMs. The upper DTM (topography) must be selected first, followed by the lower DTM (pit). 
+ The program will go through the process of joining the two DTMs, finishing with the statement 
+Calculations are completed.
+4. The result is a solid 3DM representing the material that will have to be removed from the designed pit. 
+5. From the 
+Solids
+ menu, select 
+Solids tools
+, then 
+Report volume of solids
+ to create a note file with the volume of the pit below the topography. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

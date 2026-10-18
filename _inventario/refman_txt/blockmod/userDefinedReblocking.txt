@@ -1,0 +1,160 @@
+User defined reblocking
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Block model
+ > 
+User Defined Reblocking
+ > 
+User Defined Reblocking
+GEOVIA Surpac
+User defined reblocking
+You can use the BM CONVERTER function to take a model with a certain user block size, and create a new model with different user block sizes. You can also use this function to regularize the model to a given block size.
+To run this function:
+ Choose 
+Block model
+ > 
+Block model
+ > 
+User defined reblocking
+, or...
+• In the Function Chooser, type BM CONVERTER, and press ENTER.
+This function reblocks to a block size that may be larger or smaller than the blocks that exist in the model. Usually this function works and process similar to the 
+Block Model Converter
+. 
+Note
+: This function does not consider calculated attributes and they won’t be visible in the list of attributes in form.
+The block models that are supported are:
+Surpac block model (.
+mdl
+)
+Free block model (.
+fbm
+)
+Datamine block model (.
+dm
+)
+Micromine block model (.
+dat
+)
+Vulcan block model (.
+bmf
+)
+CSV block model (.
+csv
+)
+GEMS project file (.
+gpr
+)
+GEMS block model (.
+bpr2
+)
+Fields on the 
+Block Model Converter
+ form
+Field
+Description
+Main
+Name
+The name of the input model that will be reblocked or converted.
+Output model name
+The name of the output model that is created to contain the results of the reblocking. The current model is not changed in any way. The models are only saved according to the value selected in the 
+Output model type
+ field.
+Output model type
+The type of the model that is created to contain the results of the reblocking. Supported model types are:
+Surpac block model (.mdl)
+Datamine model (.dm)
+Free block model (.fbm)
+CSV block model files (.csv)
+Note
+: For Datamine Block models, attributes length will be trimmed to eight characters if the original length exceeds to more than 8 characters. For example, Attribute name “test_orebody” will be trimmed to “test_ore” in output datamine Block Model.
+Description
+The description of the input model unless modified and the description of the output model.
+User block count
+The block count along the X, Y, and Z Free Block Model(fbm), .
+Select GEMS workspace
+The list of GEMS workspace if the input model is a GEMS project file (.
+gpr
+). Selecting the workspace, automatically fills other fields on the 
+Main
+ tab and 
+Reblock
+ tab, accordingly. The field is available only when valid GEMS project file is selected.
+Block model geometry
+Min coordinates
+The minimum or origin, X, Y, Z coordinates for the block model.
+Max coordinates
+The maximum or origin, X, Y, Z coordinates for the block model.
+User block size
+The X, Y, and Z dimensions for the user block size. This block size is used as the reporting unit for block model reports. It also determines the dimensions of the final volume for the model.
+Min. block size
+The minimum block size is a restriction of Surpac standard models. A block model is defined as a collection of user blocks. If the model definition allows sub-blocking, then there is a minimum block size using a 1 = 0.5, 0.25, 0.125 sub-blocking schema.
+Note
+: Vulcan, Datamine, and free block models do not have a minimum cell size. They have fixed parent cells and children cells of essentially any size.
+User block count
+The number of block count in a particular X, Y, or Z direction. This is calculated by taking difference between maximum and minimum coordinates and dividing it by user block size.
+Rotation
+The bearing (direction of the y axis), dip (direction of the x axis), and plunge (direction of the z axis) of the block model.
+Note
+: As rotation is defined differently for Maptek Vulcan block models and Surpac block models, a Vulcan block model has different rotation values when it is imported into Surpac.
+Reblock
+New min. coordinates
+The minimum or origin, X, Y, and Z coordinates for the output block model. The values cannot be less than that of the minimum coordinates of the input block model in any X, Y, or Z direction.
+New max. coordinates
+The maximum or extents, X, Y, and Z coordinates for the output block model. The values cannot be greater than that of the maximum coordinates of the input block model in any X, Y, or Z direction.
+New user block size (X,Y,Z)
+The new user block size to which the output block model is reblocked. The values for X, Y, or Z cannot be 0.
+New block count
+The number of block count in particular X, Y, or Z direction. The value is the difference between maximum and minimum coordinates divided by the user block size.
+Select all attributes
+Selected: All the attributes in the attributes table are selected.
+Cleared: The attributes are not selected.
+Attribute Name
+The name of the attribute. The name cannot be modified.
+Type
+The type of attribute. The value cannot be modified.
+Include?
+Selected: The attribute in the reblocked model is included.
+Cleared: The attribute in the reblocked model is excluded.
+Default value
+The default value of the attribute. The value is for display-only.
+Calculation method
+The method to calculate the values of the attributes in the blocks of the reblocked model.
+For string and integer attributes, the options are:
+Highest Frequency
+: The attribute value that has the largest volume is assigned to the attribute in the reblocked model.
+Multi-Percentage
+: The attribute is a category for a multi-percentage reblock.
+Note
+: When you select this calculation method, you must select at least one other attribute with a calculation that is not multi-percentage.
+For numeric attributes, the options are:
+Aggregate
+: Aggregates all the values of the attribute for the reblocked model.
+Aggregate Ignore Negatives
+: Aggregates all the values of the attribute but ignores the negative values for the reblocked model.
+Note
+: While calculating values of attributes in the blocks of the reblocked model, negative values are ignored. However, when a block model contains all negative values of attributes, the negative values are used for calculation.
+Aggregate Replace Background
+: Aggregates all the values of the attribute and replaces the background (default) value with the Replacement Value for the reblocked model.
+Aggregate Replace Negatives
+: Aggregates all the values of the attribute and replaces negative values with the Replacement Value for the reblocked model.
+Average
+: Takes the average of the values from the affected source blocks, weighted by the attribute selected in the Weight By column for the reblocked model.
+Average Ignore Negatives
+: Takes the average of the values from the affected source blocks, weighted by the attribute selected in the Weight By column and ignores blocks with negative values for the reblocked model.
+Average Replace Background
+: Takes the average of the values from the affected source blocks, weighted by the attribute selected in the Weight By column and replaces the background (default) value with the Replacement Value for the reblocked model.
+Average Replace Negatives
+: Takes the average of the values from the affected source blocks, weighted by the attribute selected in the Weight By column and replaces negative values with the Replacement Value for the reblocked model.
+Weight by
+The attribute to use as a weighting value for the average calculation methods. If you select the none option, the attribute is weighted by volume. This column is available only when the Calculation Method is set to any of the average calculation methods. Tip: This value is usually the density or a specific gravity attribute.
+Replacement
+The value to replace the default attribute value used in the reblocking calculations or if no value is provided.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

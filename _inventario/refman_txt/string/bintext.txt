@@ -1,0 +1,48 @@
+BINARY <> TEXT
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+File
+ > 
+Export
+ > 
+String / DTM text to binary
+GEOVIA Surpac
+Export String/DTM to binary
+This function provides a simple method of compressing files (converting to binary) or decompressing the files (converting to text) without entering graphics. By not entering graphics a lot more memory remains free and the compression of large files is completed more quickly and less likely to involve the use of swap space.
+To run this function:
+ Choose 
+File > Export > String / DTM text to binary
+, or...
+In the 
+Function Chooser
+, type BINARY TEXT, and press ENTER.
+Define the STRING or DTM file to process
+Location, Range
+Enter the location and Range of the DTM/String files.
+Processing
+If a file in the range does not exist then a warning message will be displayed at the end stating that not all the files in the range exist.
+If a file is already in the format you wish to convert to then a message will inform you of this fact.
+If a file is converted a message tells you the file converted and what format it has been converted to.
+The final message displayed is how many files have been converted
+Troubleshooting
+If...
+Then..
+a warning message appears: 
+String file checksum does match the DTM. The string file may have been modified after saving this DTM file or a rounding error may have occurred when creating the checksum in an older version of the software. Do you wish to continue to load this DTM?
+The string file checksum did not match for the loaded DTM file. If you do not want get this warning message again, select the 
+Do you want to show this warning?
+ check box and click 
+Yes
+.
+Note
+: This warning appears only when the 
+Display checksum warning
+ option is selected in 
+Default preferences
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

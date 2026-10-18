@@ -1,0 +1,438 @@
+Managing Data in Layers
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Introduction
+ > 
+Introduction tutorial
+ > 
+Managing data in layers
+ > 
+Saving workspace settings
+ > 
+Layers and the Surpac work area
+GEOVIA Surpac
+Managing data in layers
+Many computer-aided design (CAD) packages use the term “layer” to define a set of information contained within one file. In this way, a Surpac string number is the same as a CAD package “layer”. However, in Surpac, a layer is an area in memory that contains data displayed in 
+Graphics
+. Layers can contain strings from one or more string files. With this in mind, you can append data from different files into one layer, and create a new file. All layers are contained within the Surpac Work Area (SWA).
+Layers and the Surpac work area
+When Surpac starts, it creates an area in memory called the Surpac Work Area (SWA). All data that is displayed in 
+Graphics
+ is stored within one or more layers, which are located within the SWA. Before you have displayed any data in 
+Graphics
+, the SWA contains one layer, called the “main graphics layer”.
+All layers and its data whether strings or objects in the SWA are displayed in the 
+Layers
+ pane, under 
+Layer Manager
+ at the lower left corner of the Surpac window:
+Creating layers
+When you open a file by dragging it from the Navigator into 
+Graphics
+, you create a new layer with the same name as the file. You can also create a new layer using the 
+New
+ button on the 
+Layer 
+pane.
+Task: Create layers
+Click 
+Reset graphics 
+.
+Open 
+pit1.str 
+in 
+Graphics
+.
+The 
+Layer Manager
+pane now shows two layers, the 
+main graphics layer
+ and a new layer called 
+pit1.str
+ and its elements (the number of strings and number of segments in each string) that becomes the active layer.
+This symbol…
+indicates that the layer is…
+active
+visible
+selectable
+The SWA now contains:
+Open 
+map1.str
+ in 
+Graphics
+.
+The 
+Layer Manager
+pane now shows three layers, and 
+map1.str
+ is the active layer.
+The SWA now contains: 
+Next, you create a circular area, which is the boundary of a waste dump, and save the data to a separate file. As part of this process, you will create a new layer where the data is stored.
+On the 
+Layer Manager
+pane, click 
+ .
+Enter the information as shown, and click 
+Apply
+.
+The new layer is now the active layer.
+Choose 
+Create > Circle by drag
+.
+Click the centre of the circle, drag to the location shown, and then release the mouse button.
+Enter the information as shown, and click 
+Apply
+Press 
+ESC
+ to finish using the function. 
+The 
+waste dump
+ layer is now displayed in red. This occurs when you have changed data in a layer, but you have not saved it to that layer. In this case, a string is added to the layer.
+Choose 
+File > Save > string/DTM
+.
+Enter the information as shown, and click 
+Apply
+. 
+The 
+waste dump
+ layer is now displayed in black.
+The SWA now contains: 
+Appending data to a layer
+You can append data to a layer by holding the CTRL key when dragging a file into 
+Graphics
+. You can also use an option on the 
+Open File
+ form to append data to a layer.
+You can combine data from different files by appending them into one layer, and then saving the file.
+Task: Append data to a layer with the Navigator
+Click 
+Reset graphics 
+.
+Hold the CTRL key, then drag
+pit1.str 
+into 
+Graphics
+.
+Note
+: When you hold the CTRL key and drag a file into 
+Graphics 
+, the cursor is displayed with a plus sign ( 
++
+ )
+. 
+After releasing the mouse button, the 
+Layer Manager
+pane still only shows one layer, the 
+main graphics layer.
+The SWA now contains: 
+Hold the CTRL key, and then drag 
+map1.str
+ into 
+Graphics
+.
+The 
+Layer Manager
+pane still only shows one layer, the 
+main graphics layer.
+The SWA now contains: 
+Next, you save the data from both files to a new file.
+Choose 
+File > Save > String/DTM file
+.
+Enter the information as shown, and click 
+Apply
+.
+The file 
+map_and_pit.str
+ contains all data from 
+pit1.str
+and 
+all data from 
+map1.str
+.
+Task: Append data to a layer with the open file command
+Click 
+Reset graphics 
+.
+Choose 
+File > Open > String/DTM file
+.
+Enter the information as shown, and click 
+Apply
+.
+Setting 
+String Range
+ to 2, means that only string 2 from 
+pit1.str
+ is opened in the 
+main graphics layer
+.
+Choose 
+File > Open > String/DTM file
+.
+Enter the information as shown, and click 
+Apply
+. 
+Setting String Range to 2;12;52 means that only those three strings are opened. Also, because the 
+Replace current data
+ check box was cleared, the data is appended to the 
+main graphics layer
+.
+The SWA now contains:
+Choose 
+File > Save > string/DTM file
+.
+Enter the information as shown, and click 
+Apply
+.
+The file 
+pit_and_buildings.str
+ now contains string 2 from 
+pit1.str
+ and strings 2, 12, and 52 from 
+map1.str
+.
+Replacing data in a layer
+You can replace data in a layer by holding the 
+ SHIFT key when dragging a file into 
+Graphics
+. You can also use an option on the 
+Open File
+ form to replace data in a layer.
+Task: Replace data in a layer with the Navigator
+Click the 
+Reset graphics 
+icon 
+.
+Open 
+map1.str 
+in 
+Graphics
+.
+The 
+Layer Manager
+pane shows the two layers: 
+The SWA now contains:
+Click 
+pit1.str
+ so that it is highlighted in the Navigator.
+Hold the SHIFT key, and then drag 
+pit1.str 
+into 
+Graphics
+.
+When you hold the SHIFT key and drag a file into 
+Graphics
+, the cursor is displayed with an 
+X. 
+. 
+The 
+Layer Manager
+pane still shows both layers: 
+However, the contents of the 
+map1.str
+ layer has been replaced by the data in 
+pit1.str
+:
+The SWA now contains: 
+Task: Replace data in a layer using the open file command
+Click 
+Reset graphics
+.
+Choose 
+File > Open > String/DTM
+.
+Enter the information as shown, and click 
+Apply
+.
+All the data in 
+pit1.str
+ is displayed in the 
+main graphics layer
+.
+Choose 
+File > Open > String/DTM
+.
+Enter the information as shown, and click 
+Apply
+.
+All data in the 
+main graphics layer
+ is replaced by the data in 
+map1.str
+.
+Saving workspace settings
+You can save all the data, layers, and settings in a Surpac Work Area (SWA) file. You can restore all of the information saved opening the SWA file.
+Task: Save a workspace
+Click 
+Reset graphics 
+.
+Open 
+ore1.dtm 
+in 
+Graphics
+.
+Choose 
+View > Surface view options > Lighting options
+.
+Enter the information as shown, and click 
+Apply
+.
+Open 
+pit_design1.str 
+in 
+Graphics
+.
+Open 
+topo1.str 
+in 
+Graphics
+.
+Click in 
+Graphics 
+and drag to rotate into the position shown below.
+Four layers exist in the 
+Layers 
+pane.
+Choose 
+File > Save > Graphics workspace
+.
+Enter the information as shown, and click 
+Apply
+.
+The file 
+ore_pit_topo.swa
+ is created.
+Note
+: The terms “Graphics workspace” and “SWA” both refer to the Surpac Work Area. When you save a workspace, you create a file with a 
+.swa
+ extension.
+Click 
+Reset graphics 
+.
+All the layers are deleted except the default 
+main graphics layer
+.
+Open 
+ore_pit_topo.swa 
+in 
+Graphics
+.
+You have restored the layers in the 
+Layer Manager
+ pane, as well as the lighting settings and the view direction.
+Note
+: SWA files are text files that store information about other files. If you want to open a SWA file on another computer, you need to make sure that the files that are referenced by the SWA file are available on the alternate computer, using the same folder structure.
+Choose 
+View > Surface view options > Lighting options
+.
+Enter the following information, and click 
+Apply.
+The lighting is reset to its original state.
+Managing contents of layer
+You can perform different actions like highlighting, renumbering, or deleting a string, or a segment, or an object within a layer from the 
+Layer Manager
+ pane.
+Task: Highlight data in a layer
+Open 
+map1.str
+ in 
+Graphics
+.
+It is visible in graphics according to current styles.
+Double-click on the string to highlight in 
+Graphics
+. For example, double-click on 
+1
+ under 
+Strings
+ in the 
+Layer Manager
+ pane and observe the graphics. The string named 
+1
+ is highlighted in 
+Graphics
+ with light pink color.
+Similarly to highlight a segment or a trisolation in 
+Graphics
+, double-click on the segment or trisolation number node under string or object name node.
+Context menu for strings/objects
+You can perform various operations through context menu in 
+Layer manager
+. Right-click on any node, depending on its type, various functions can be performed in 
+GEOVIA Surpac
+. The functions are as follows:
+Context menu for strings and segments
+Field
+Description
+Select string or segment
+Selects the string or segment in graphics.
+Properties
+Displays properties of the selected string. You can view or alter the properties. This option is not available on segment node. 
+Display
+Displays a hidden string or segment with its styles. 
+Hide
+Hides the selected string or segment.
+Delete
+Deletes the selected string or segment from the layer. When you delete a segment or a string, the number of other string or segment is adjusted. 
+Renumber
+Renumbers a selected string or segment. This option works similarly as the function STRING RENUMBER and SEGMENT RENUMBER.
+Reverse
+Reverses the direction of segment.
+Description labels
+The description labels that you want to apply to the selected string depending upon the type of file. This option is disabled for a string file (*.str) but you can edit the description for a (*.sdm) file.
+Context menu for triobjects and trisolations
+Field
+Description
+Select triobject or trisolation
+Selects the triobject or trisolation in graphics.
+Zoom to selection
+Zooms and alter graphics to view the selected triobject or trisolation within the graphics.
+Properties
+Displays the properties of that particular object. This option is not available on trisolation node. 
+Display
+Displays hidden trisolation or triobjects with its styles.
+Hide
+Hides the displayed trisolation or triobject.
+Delete
+Deletes the selected triobject or trisolation from the layer.
+Renumber
+Renumbers a triobject or trisolation. This option works similarly as the function OBJECT RENUMBER for objects and TRISOLATION RENUMBER for trisolations.
+Validate solids
+Validates solid for selected triobject or trisolation.
+Validate as DTM
+Validates as DTM for a selected triobject or trisolation.
+Solids repair
+Access all the tools required to correct the invalid triangulation.
+Reverse
+Reverses the direction of trisolation.
+The following buttons and fields are available at the top of the Layer Manager pane. 
+Button or Field
+Description
+New layer
+Creates a new layer under layer manager.
+View/modify layer settings
+View or modify layer properties for single of multiple layers.
+Sort layers
+Sorts the layers under layer manager in ascending order.
+Expand layer
+Expands the layer branch to show type of data in the element.
+Collapse layer
+Collapses a layer branch into one row.
+View active layer
+Adjusts the view of layer manager to show active layer.
+Filter layers
+Filters layers based on characters entered in the 
+search
+ box. 
+Layer Manager
+ shows only those layers that has same substring as entered in the search box. Any operation executed on the layer from the filtered list is applied and appears in the 
+Graphics
+ window.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

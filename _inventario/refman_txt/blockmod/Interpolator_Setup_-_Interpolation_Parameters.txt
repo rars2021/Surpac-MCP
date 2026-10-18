@@ -1,0 +1,59 @@
+Interpolator Setup - Interpolation Parameters
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Block modelling
+ > 
+Interpolator Setup - Interpolation Parameters
+GEOVIA Surpac
+Interpolation Parameters
+The 
+Interpolation Parameters
+ are the Surpac standard inputs required for either 
+Inverse Distance to a Power
+ (IDP) or 
+Ordinary Kriging
+ (OK) interpolation.
+Run
+Interpolator ensures the Run number is synchronised across all the data entry tables.
+Estimation method
+Choose Inverse Distance to use an inverse distance to a power estimation method. 
+ Choose Ordinary Kriging to use the ordinary kriging estimation method.
+ID Power
+If you are using the inverse distance to a power estimation method you must enter the power to be used for the estimator.
+No. of X Desc Pts
+Enter the number of descretisation points in the X direction to be distributed evenly through the block to provide targets for estimation.
+No. of Y Desc Pts
+Enter the number of descretisation points in the Y direction to be distributed evenly through the block to provide targets for estimation.
+No. of Z Desc Pts
+Enter the number of descretisation points in the Z direction to be distributed evenly through the block to provide targets for estimation.
+No. Structures
+Enter the number of variogram structures to be used. 
+ You may have between 1 and 5 structures in the variogram model.
+Nugget
+Enter the nugget value for the variogram model.
+Sill 1, Sill 2, Sill 3, Sill 4, Sill 5
+Depending on the number of structures in the variogram model enter the sill values for each structure in the model.
+Range 1, Range 2, Range 3, Range 4, Range 5
+Depending on the number of structures in the variogram model enter the range values for each structure in the model.
+Azimuth 1, Azimuth 2, Azimuth 3, Azimuth 4, Azimuth 5
+Depending on the number of structures in the variogram model enter the azimuth values for each structure in the model.
+Plunge 1, Plunge2, Plunge3, Plunge4, Plunge 5
+Depending on the number of structures in the variogram model enter the azimuth values for each structure in the model. 
+ The plunge is the angular displacement of the major axis of continuity modelled from the horizontal in a vertical plane through the major axis for the structure. 
+ The displacement is negative if the major axis plunges downwards.
+Dip 1, Dip 2, Dip 3, Dip 4, Dip 5
+Depending on the number of structures in the variogram model enter the azimuth values for each structure in the model. 
+ The dip is the angular displacement of the semi-major axis of continuity modelled from the horizontal in a vertical plane normal to the major axis for the structure. 
+ The displacement is positive if the dip is to the left looking down the plunge of the major axis.
+Major/Semi Ratio 1, Major/Semi Ratio 2, Major/Semi Ratio 3, Major/Semi Ratio 4, Major/Semi Ratio 5
+Depending on the number of structures in the variogram model enter the major/semi major axis ratio values for each structure in the model. 
+ The major/semi major axis ratio is the ratio of the length of the major axis of continuity to the length of the semi-major axis of continuity for the structure.
+Major/Minor Ratio
+Depending on the number of structures in the variogram model enter the major/minor axis ratio values for each structure in the model. 
+ The major/minor axis ration is the ratio of the length of the major axis of continuity to the length of the minor axis of continuity for the structure.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

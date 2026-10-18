@@ -1,0 +1,70 @@
+Probabilities
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Indicator Kriging
+ > 
+IK probabilities
+GEOVIA Surpac
+IK probabilities
+This function will estimate a probability from the cumulative frequency function for a given grade. 
+ Two interpretations may be applied to the estimate. 
+ For example, if a probability of 0.8 is returned for a reporting grade of 5 then we may say that 80% of the block is below 5 and 20% above. 
+ Alternatively we may say that there is an 80% chance that the grade of the block is below 5 and a 20% chance that it is above 5.
+To run this function:
+ Choose 
+Block model > Indicator kriging > IK probabilities
+, or...
+In the 
+Function Chooser
+, type BM IK PROBABILITY, and press ENTER.
+Minimum value
+The minimum value to be used in the extrapolation beyond the limits of the cff. 
+ Leave blank if no minimum is to be applied (defaults to zero).
+Maximum value
+The maximum value to be used in the extrapolation beyond the limits of the cff. 
+ Leave blank if no maximum is to be applied (defaults to `infinity').
+Reporting value
+The value for which a probability will be reported.
+Constrain?
+Enter 'Y' if you wish to restrict the blocks to be estimated or 'N' for unconstrained interpolation. 
+ See 
+Make Constraint
+.
+Choose 
+Apply
+ to perform the estimation or 
+Cancel
+ to return to the
+ INDICATOR KRIGING
+ menu.
+A real attribute of the form _ikr#attribute#percentile_above will be written for each estimated block.
+Messages
+??? blocks processed.
+The given number of blocks were estimated.
+No cumulative frequency function exists for this attribute.
+Please run Indicator Kriging first. 
+ You must run 
+BLOCK MODELLING 
+Indicator Kriging
+ before using 
+Probability
+.
+No model loaded or attribute not selected.
+Either there is no current model or there is no specified attribute with which to do indicator kriging. 
+ Use 
+BLOCK MODELLING Graphics
+ or 
+MODEL 
+Select Model
+ to select a model, or use 
+FILL 
+Indicator Kriging
+ to select an attribute.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

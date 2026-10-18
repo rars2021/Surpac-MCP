@@ -1,0 +1,261 @@
+What's new in Surpac
+Open topic with navigation
+You are here: 
+Getting Started
+ > 
+What's new in Surpac
+GEOVIA Surpac
+What's New in 
+Surpac
+2026
+The following enhancements have been implemented in 
+Surpac
+2026
+Geology
+You can dock the 
+Draw Holes
+ form using the 
+DISPLAY DRILLHOLES DOCKABLE
+ command in the 
+Function Chooser
+. To close the panel, do one of the following:
+Type DRILLHOLE DOCKABLE CLOSE in the 
+Function Chooser
+.
+Click the 
+Close
+ button on the panel.
+This panel also provides frequently used functionality in a toolbar at the top of the panel.
+In the 
+Display Drillholes
+ panel, you can save your changes along with the associated database name in an XML file. You can also load the saved XML file to display the saved changes.
+You can now control the edge or face visibility of connected block model layer using the 
+Block face visibility
+ and 
+Block edge visibility
+ option in the context menu.
+You can dock the 
+Colour by attribute
+ form in Surpac using 
+BM COLOUR DOCKER
+ command in the 
+Function Chooser
+. To close the panel, 
+Type 
+BM COLOUR UNDOCKER
+ in the 
+Function Chooser
+.
+Click on the 
+Close
+ button in the panel.
+You can use the 
+Close all
+ option in the status bar to close all the launched block models, or you can also close block models from the context menu when they are inactive.
+Configuration
+You can group the existing categories like 
+Description fields
+, or attributes in the 
+Properties
+ panel using the 
+Grouping
+ icon. You can group attributes that have names with an "_" into a collapsible group.
+When you enter any value in the 
+Search
+ box, of the 
+Properties
+ panel, 
+Surpac
+ filters any existing related text and displays in the 
+Properties
+ panel.
+In the 
+Ellipsoid Visualiser
+ form, you can select the string file origin x, y, and z co-ordinates in the 
+Graphics
+ window to visualize. You can also select a point in the 
+Graphics
+ window, using the 
+Select X, Y, and Z
+ button and the ellipsoid is drawn in the 
+Graphics
+ window considering the point as origin. To update the parameters of ellipsoid in the 
+Graphics
+ window, click 
+Refresh
+. 
+You can expand and view 
+strings
+ and 
+object-type
+ data in a layer in the 
+Layers
+ pane. 
+Strings: Expand a string to view corresponding strings and segments.
+Objects: Expand object data to view strings, DTMs, and 3DMs. You can expand each object data to display the corresponding string or object numbers and related segments or trisolations.
+You can control the number of elements to load for a layer and expand the layer while loading. You can even switch between the classic layer manager and the new layer manager. You can manage all the settings in the 
+Layer manager
+ display section, when you click 
+Customise
+ > 
+Default preferences
+ > 
+Applications
+.
+Right-click each element to access the context menu. The list of functions are as follows:
+Select:
+trisolation
+triobject
+string
+segment
+Zoom to selection (available at object and trisolation level)
+Properties
+Display
+Hide
+Delete
+Renumber
+Reverse
+Validate Solids (available at object and trisolation level)
+Validate as DTM (available at object and trisolation level)
+Solids repair (available at object and trisolation level)
+You can access the following functions from the toolbar available on the 
+Layer Manager
+:
+New layer
+View/modify layer settings
+Sort layers
+Expand layer
+Collapse layer
+View active layer
+Filter layers
+You can now import and export spreadsheet (excel) file formats (
+.xlsx
+ and 
+.xls
+)
+To export string data to Excel, you can use the following methods:
+In the 
+File
+ menu, you can click 
+Save
+.
+In the 
+File
+ menu, you can click 
+Export
+ > 
+String file to Excel
+.
+In the 
+Function Chooser
+, enter 
+STRING TO EXCEL
+.
+To import Excel to 
+STR
+ or 
+SDM
+, you can use the following methods:
+In the 
+File
+ menu, click 
+Import from Excel file
+In the 
+Function Chooser
+, enter 
+IMPORT FROM EXCEL FILE
+.
+To use 
+Surpac
+2026
+ with DSLS network license, upgrade the license server for DSLS to version R2025x from 3DS Downloads.
+When a license is revoked after the idle timeout, you can acquire the license without repeating the whole process. To acquire the license, you need to interact with the 
+GEOVIA Surpac
+ application, like using scripts to invoke a function or simply moving the pointer. This helps to acquire the license automatically and the application is licensed again. 
+ Applications
+You can monitor and interact with 
+Hide
+ or 
+Show
+ and Active Objects states from 
+MySession
+ when connected to the 
+3D
+EXPERIENCE platform.
+You can execute different releases of 
+GEOVIA Surpac
+ desktop application with the 
+3D
+EXPERIENCE release.
+When you launch 
+GEOVIA Surpac
+ and connect to 
+MySession
+, you can save the settings for cookie management.
+You can apply background color to the latest revision column in 
+MySession
+ using the 
+customize view
+ option.
+Engineering
+You can apply filters to select the drawpoints in the 
+Graphics
+ window. To apply filter, you can use the following methods:
+In the 
+Function Chooser
+, you can type 
+CAVING DRAWPOINT SELECTION (CDS)
+In the 
+Caving
+ menu, you can use the 
+Block caving (PCBC)
+ > 
+Draw point utilities
+ > 
+Select draw points
+ > 
+Define Selection
+.
+To select draw points using the bucket values do one of the following:
+In the 
+Function Chooser
+, enter 
+SELECT BUCKET VALUE (SBV)
+In the 
+Caving
+ menu, you can access 
+Block caving (PCBC)
+ > 
+Draw point utilities
+ > 
+Select draw points
+ > 
+Using Bucket
+.
+The PCBC and PCSLC brandings are added in the Block caving and Sublevel caving menu.
+You can now build 100 slices and the subsequent caving function considers the slice file and works as expected.
+The forms related to the Caving functions display a grid for entering feature parameters and use the same title as the form or button which opens them.
+You can save or load the most recent spreadsheets (Excel files) according to an upgraded library. The upgraded library primarily affects the caving functions and FILE SAVE. The following extensions are available:
+.xls
+.xlsx
+The following extensions are available for some of the functions:
+.xlsm
+.xlsb
+You can now validate the label map data for the following functions:
+Production scheduler
+Best height of draw
+Evaluate marker mixing
+Marker mixing 3D
+Slusher Module
+Tactical sequencing
+The grade elements no longer need to be block model attributes for the following functions:
+Evaluate marker mixing
+Marker mixing 3D
+Slusher Module
+Tactical sequencing
+Transfer tool
+When the attributes are not in the block model, a warning message appears, but the validation passes.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

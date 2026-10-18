@@ -1,0 +1,59 @@
+How to do DTM volume calculations
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+DTM surfaces
+ > 
+How to do DTM volume calculations
+GEOVIA Surpac
+How to do DTM volume calculations
+Create a boundary string
+We will now look at creating a boundary string of the pit to be used in volume calculations.
+A boundary string file can be used for:
+delineating cut and fill material for calculating volumes
+finding the intersection of a fault plane with a surface
+finding where a pit design breaks the natural surface. 
+File-based method
+1. To determine the volume of the pit, we need to define the boundary where the topography cuts the pit design. 
+ We do this by creating a boundary string of the intersection between both DTMs.
+2. From the 
+Surfaces
+ menu, select 
+DTM File functions
+, then 
+Line of intersection between two DTMs
+.
+3. Complete the form, then click 
+Apply.
+ Once this for has been processed, a message will appear in the message window and the string will be displayed in graphics
+Graphics-based method
+1. In this case we must have the DTMs displayed in graphics as the function uses graphics layers to determine its input and output. 
+ Open the topography and the pit in graphics
+2. From the 
+Surfaces
+ menu, select 
+Clip or intersect DTMs,
+ then 
+Line of intersection between two DTMs
+. 
+ Complete the form ,then click 
+Apply.
+This outputs the same result as the file-based functions, but the fields can be selected graphically. 
+ In the graphics-based method, you need to save the string in the intersection layer to a string file if you wish to use it for further processing.
+Cut and Fill Between DTMs
+From the 
+Volumes
+ menu, select 
+Cut and fill between DTMs
+. 
+ Fill in the form , then click 
+Apply
+.
+The results from the DTM volume calculations can be saved to a .csv file and optionally to a boundary string file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

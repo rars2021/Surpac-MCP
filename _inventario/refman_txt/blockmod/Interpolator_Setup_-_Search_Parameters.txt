@@ -1,0 +1,92 @@
+Interpolator Setup - Search Parameters
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Block modelling
+ > 
+Interpolator Setup - Search Parameters
+GEOVIA Surpac
+Interpolator Setup Search Parameters
+The 
+Search Parameters
+ are the Surpac standard inputs required for setting up an estimation search neighbourhood.
+Run
+A unique integer. Interpolator ensures the 
+Run
+ number is synchronised across all the data entry tables.
+Search type
+Choose 
+Ellipsoid
+ for an ellipsoidal search or 
+Octant
+ for an octant search.
+A 
+3D ellipsoid search
+ can be used if the data points used are evenly or equally distributed and do not show any significant clustering. 
+ It uses the nearest samples to the block being estimated up to the maximum number of samples specified.
+An 
+octant search
+ can be used where there is significant clustering of data points. 
+ It divides the horizontal plane into eight equal areas and takes up to n/8 composites from each octant for use in the estimation where 'n' is the specified maximum number of composites. 
+ A limit can be set on the number of empty octants around a block that are allowed before that block will not be estimated.
+Maximum No. of Adjacent Empty Octants
+If an octant search is being used you must enter the maximum number of adjacent empty octants that must contain sample points for the block grade to be estimated.
+Minimum Number of Samples
+Enter the minimum number of samples that must be found to estimate the grade for a block, for example 3.
+Maximum Number of Samples
+Enter the maximum number of samples that will be used for the estimation to minimise processing time, for example 100.
+Limit Samples by Hole Id
+Tick the checkbox to constrain samples by selecting a limited number from each drill hole.
+Hole Id D Field
+Enter the assay description field (Eg D4) that contains the drill hole id.
+Max Samps per Hole
+Enter the maximum number of samples per hole that can be used in the estimation.
+Maximum Search Distance of Major Axis
+Enter the maximum search distance along the major axis to select sample points for the block estimation. 
+ It should generally (although not necessarily) be set to a value slightly greater than the range of the variogram of the major axis. 
+ The exception to this would be where it has been established that the kriging weights based on a typical block / sample configuration tend to zero at a distance shorter than this range. 
+ While the range of the variogram gives the maximum distance at which there is some correlation between data points, it is the magnitude of the kriging weights that ultimately determine the distance to which relevant data will be found.
+The maximum search radius is measured in the direction of the major axis. 
+The search distances for the semi-major and minor axes are calculated by the anisotropy ratios (Major/Semi-Major ratio and Major/Minor ratio) which are used to define the shape of the ellipsoid. 
+ Only if these ratios are both equal to 1.0 will the search distance be equal in all directions.
+Maximum Vertical Search Distance
+Enter the maximum vertical search distance from the block centroid for samples to be included in a block estimation. 
+ Note that this is a VERTICAL search distance and is not influenced by the orientation of the search ellipsoid. 
+ To be used in estimating a value for a block, a point must first fall within the search ellipsoid and it must also be within the maximum vertical search distance.
+Bearing of Major Axis
+Enter the bearing of the major, i.e. the longest, axis of the search ellipsoid.
+Plunge of Major Axis
+Enter the angular displacement of the major axis from the horizontal in a vertical plane through the major axis. 
+ The displacement is negative if the major axis plunges downwards.
+Dip of Semi-Major Axis
+Enter the angular displacement of the semi-major axis from the horizontal measured in a vertical plane normal to the major axis. 
+ The displacement is positive if the dip is to the left looking down the plunge of the major axis.
+ 1. minor axis
+ 2. major axis
+ 3. semi-major axis
+ 4. positive tilt direction
+ 5. tilt about major axis
+Major / Semi-Major Ratio
+Enter the ratio of the length of the major axis to the length of the semi-major axis. 
+ A ratio of 2 indicates that the major axis is twice the length of the semi-major axis. 
+ A ratio of 1 means the axes are of equal length.
+Major / Minor Ratio
+Enter the ratio of the length of the major axis to the length of the minor axis. 
+ A ratio of 2 indicates that the major axis is twice the length of the minor axis. 
+ A ratio of 1 indicates the axes are of equal length.
+Definition of Axes
+The axes and orientation of the ellipsoid may be represented by an aeroplane. 
+ The main body of the aeroplane represents the major axis. 
+ The wings represent the semi-major axis, and the tail represents the direction of the minor axis. 
+ The bearing of the major axis is the direction the plane is flying, and is given as 0 to 360 degrees. 
+ A positive plunge indicates that the aeroplane is climbing up from the horizontal; 
+ a negative plunge indicates that the aeroplane is diving down below the horizontal. 
+ The dip of the semi-major axis is the angle of the left wing of the aeroplane (when looking from the tail to the front of the aeroplane). 
+ A positive dip of the semi-major axis would indicate that the left wing was dipping below the horizontal, and a negative dip would indicate that the left wing was rotated above the horizontal. 
+ The ratio of the length of the major axis to the length of the semi-major or minor axes is called the anisotropy ratio. 
+ If no direction of preference exists, an isotropic model can be used by setting bearing, plunge and dip to 0 degrees and anisotropy ratios to one.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

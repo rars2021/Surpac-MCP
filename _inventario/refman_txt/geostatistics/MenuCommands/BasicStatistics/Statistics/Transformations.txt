@@ -1,0 +1,107 @@
+Transformations
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Basic statistics
+ > 
+Statistics
+ > 
+Transformations
+GEOVIA Surpac
+Statistics Transformations
+Overview
+Function:
+STATS TRANSFORM
+You can use this function to transform the values used for chart display.
+Transformed values are only stored in memory. 
+ This function does not modify existing data files.
+Procedure
+Choose 
+Statistics > Transformations.
+ You will see the 
+Transform
+ form.
+Select a transformation from the list provided.
+None
+x
+t
+ = x
+Log10
+x
+t
+ = log
+10
+x
+The data is transformed, and the X axis remains at a constant scale.
+Log10 (scale)
+The data is not transformed. The X axis is displayed using a Log
+10
+ scale. Use this option as well as the menu command 
+Display > Probability curve
+ to create a Log-Probability graph for data which contains all positive values.
+Log10 (with constant)
+x
+t
+ = log
+10
+(x+c)
+The data (plus the specified constant value) is transformed, and the X axis remains at a constant scale.
+Log10 (with constant) (scale)
+The specified constant is added to the data. The X axis is displayed using a Log
+10
+ scale. Use this option as well as the menu command 
+Display > Probability curve
+ to create a Log-Probability graph for data which contains values of zero or negative values. 
+Note: Ensure that the constant is large enough to transform all data values to a value greater than zero. For example, if the smallest data value is -1, use a scale of 1.001 or larger.
+Natural Log
+x
+t
+ = ln x
+Natural Log (with constant)
+x
+t
+ = ln (x+c)
+Natural Exponential
+x
+t
+ = e
+x
+Power
+x
+t
+ = x
+c
+Box & Cox
+x
+t
+ = (x
+c
+ - 1)/c
+Standardisation
+x
+t
+ = (x - xmean) / (std dev)
+Scale Up
+x
+t
+ = x * c
+Scale Down
+x
+t
+ = x / c
+Provide a constant to be used where c is specified in the above transformations. 
+Fill in the fields on the 
+Transform
+ form.
+Click 
+Apply
+ to display a chart of data transformed by the selected option.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

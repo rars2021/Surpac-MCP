@@ -1,0 +1,527 @@
+Short Interval Control (SIC) Tool
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Operations Scheduler
+ > 
+Short Interval Control (SIC) Tool
+GEOVIA Surpac
+Short Interval Control (SIC) Tool
+You can use this command to generate a draw order using multiple methods and various operational constraints.
+Prerequisites:
+ A project with block model, draw points, and various display profiles defined. 
+An 
+.sdm
+ file with attributes: pblock, sector, group, excel_row, and excel_col fields set up.
+A slice file 
+.dsf
+ with defined attributes.
+Daily tons file (
+.dtf
+) with daily or shift actual tons.
+Spreadsheet (
+SIC_surpac.xlsx
+)
+Shifts sheet with shift details.
+Buckets with draw point specific input.
+Status map with latest draw point specific input.
+Constraints (operational)
+Assay import with latest assay information for each draw point.
+Detail for optional extra inputs and controls.
+XY Curves
+IDLE1
+RATING1
+OVER1
+TONS1
+Defining input sheets
+All the input sheets are defined in the 
+SIC_surpac.xlsx
+ spreadsheet.
+The 
+buckets
+ sheet:
+The buckets sheet is an input sheet in 
+SIC_surpac.xlsx
+ where required additional draw point attributes is defined. You must enter data in a specific format in the spreadsheet. Each draw point must be in the correct row position.
+TonsMin is the minimum tons (to the nearest scoop factor) for each draw point (per period). The values are zero in many cases, but you may set a non-zero minimum for some specific draw points.
+TonsMax is the maximum tons (to the nearest scoop factor) for each draw point (per period).
+ScoopFactor is the tons per load from the LHD.
+TonsSpecial is the preset tonnage to assign to a draw point if the draw point is selected when a draw order is generated.
+Alias is a name for each draw point. 
+TonsTarget is the monthly tonnage target for each draw point which is typically read from the PCBC forecast schedules.
+The 
+Shifts
+ sheet:
+Field
+Typical value
+Description
+Period
+1,2,3
+A value that usually starts from one and gets incremented by one for the next value. 
+Start
+01.01.15
+The date for the current order or the current date. 
+SIC bucket
+D20150101
+The SIC bucket name for the current period.
+Method
+QREMAIN/QRATING/SIMULATE
+The method that is used to compute the draw order. The methods are:
+QREMAIN: the order depends on the tons remaining for each draw point to reach the monthly target tons.
+QRATING: the order depends on the rating value assigned to each draw point. The tons are set so that the draw points with a higher rating receives more tons (up to the maximum tons value set for each draw point). Rating depends on monthly progress, total tonnage order, days idle, and so on.
+SIMULATE: sets up new data when no data exists.
+OrderTons
+18000
+The tonnage target for this period.
+ExtraTons
+3000
+The required extra tons (from active draw points).
+HangupTons
+2000
+The required hang up tons from active draw points.
+StatusSheet
+StatusMap
+The name of the spreadsheet which contains the status map for each period. For example, you can have different status input sheets for day or night shifts or for weekends.
+OrderFile
+The name of an export file with draw order information.
+This depends on the FORMAT_ORDER .
+The 
+constraints
+ sheet:
+The method of constraining limits the tons for groups of draw points for each period in the schedule.
+The various types of constraints that you can apply:
+Total tons must not exceed the tons target (from the table sheet). If the number of draw points is limited and the maximum tons for each draw point is not enough, a tonnage below the target can be achieved.
+The minimum tons for each draw point can be set. You can specify if the active draw points are idle (zero tons) or not.
+Maximum tons per draw point can be set which is the equivalent of the PRC limited tons. However, for a simulation using multiple periods of different period duration, you cannot modify the minimum and maximum tons for a period length.
+Grouped tonnage constraints. For example, limiting the tons for each sector or tunnel.
+Wet and dry constraints. 
+XY curves
+ The following XY curves are required for SIC:
+Days idle (IDLE1)
+Rating (RATING1)
+Tons (TONS1)
+OVER1 for adjusting maximum tons
+The IDLE1 curve here allocates one point of priority for each idle day, up to a maximum of 20.
+The RATING1 curve allocates two points of priority if a draw point is 10% behind for the month and up to -2 points if a draw point is up to 20% overpull.
+The TONS1 curve allocates up to five points extra priority for draw points with a higher monthly target up to a maximum of five points.
+The OVER1 curve reduces maximum tons (from the buckets sheet) once the monthly target has been reached and per_draw=1. In this example, once the MTD tons is twice the monthly target tons, the X value is 2 and the Y value is 0.2 and this would multiply the maximum tons in the bucket sheet by 0.2 for an 80% reduction in the maximum tons.
+Note
+: To display the selected curves in the widget, the curves must be located in the 
+products/share/caving/xycurves
+ folder.
+To run this function
+: Choose 
+Caving
+ > 
+Operations Scheduler
+ > 
+Short interval control
+ or...
+In the 
+Function Chooser
+, type SIC OPEN, and press ENTER.
+Fields on the 
+Caving short interval control
+ form
+Field
+Description
+SC project input
+Project name
+The name of the input project file to use for the short interval control tool.
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Block model
+The input block model that spatially represents the location of the mineralization.
+ [Refresh button]
+Loads the form values for any changes in the block model file.
+Slice file
+The .
+dsf
+ slice file that you want to load and display.
+Draw points
+The name of the input draw points .
+sdm
+ file to use for opening the slice file.
+Daily tons file
+The tons are enabled and stored daily in the file. 
+Description
+The description of the project (useful if using various scenarios).
+Block model grade attributes
+Grade attributes
+The attribute name of the component grade of a block model that needs to be mined.
+ [Refresh button]
+Loads the form values for any changes in the block model grade attributes.
+Start [button]
+Initializes the tool and loads the attributes and available profile data from the 
+.dtf
+ file.
+Note
+: You cannot modify any data after you have clicked this button.
+Excel file
+The spreadsheet that contains the following information:
+Shifts sheet with shift details.
+Buckets with draw point-specific input.
+Status map with the latest draw point status (map format).
+Constraints (operational) with string buckets to identify special order draw point groupings for constraints.
+Assay import with latest assay information per draw point.
+Detail with optional extra inputs and controls.
+Usually, the 
+SIC_surpac.xlsx
+ spreadsheet is selected.
+ [Refresh button]
+Loads the form values for any changes in the spreadsheet .
+csv
+ file.
+Shift
+The working shift or the current period from the shifts sheet is displayed.
+Generate order [button]
+Runs the draw order tool for one period. The period is selected in the 
+Shift
+ list.
+ The following actions are performed on clicking the button:
+Inputs for the tool are validated.
+Import files are processed.
+Draw point ratings are generated.
+A draw order is generated. (If over-constrained, no order is generated).
+The SIC attributes in the 
+.sdm
+ files are updated.
+ A progress window is updated showing progress or warnings.
+The export files are generated.
+Various sheets in the 
+SIC_surpac.xlsx
+ spreadsheet are updated.
+Automate [button]
+Puts the Short interval control tool in the wait mode for an external trigger to generate multiple orders.
+SIC actions
+Summary report [button]
+Generates the summary reports for assays, tunnel, group, and sector. The report displays the summary of the assay data available for analysis or used in the order calculations.
+Next order report [button]
+Generates a report (by draw point) for the next order to the 
+next
+ sheet in 
+SIC_surpac.xlsx
+. The report has supporting information for the order generated including assay estimates, past tons, order, buckets, extra, and so on.
+Show status [button]
+Reads and displays the current draw point status.
+Plot text [button]
+Adds text at the given locations using the spreadsheet 
+text.csv
+.
+Check list [button]
+Displays the check list for new users.
+Monthly summary report [button]
+Generates a report (
+sic_monthly.csv
+) that is useful for plotting the monthly grade and tons, to compare to mill grades.
+Fields for map report
+Various map reporting options are displayed. You can select the check boxes for the fields that you want to report.
+Map reporting options:
+TONS_MTD
+DATE_MTD
+TONS_PAST
+DATE_PAST
+ORDER
+ACTUAL
+STATUS
+USERSTATUS
+DATESTATUS
+TONSTARGET
+TONS_EXTRA
+DATEACTIVE
+RATING
+AVAIL
+COMPLIANCE
+GRADE 1
+ACHIEVEMENT
+ACHIEVEMENT_MTD
+COMMENT
+SEQUENCE
+WET_DRY
+TONS_ATD
+Select all [button]
+Selects all the map reporting check boxes.
+Map report [button]
+Generates the map report for the selected fields.
+Close SIC [button]
+Ends the current SIC session. If you want to change the input files and attributes, and restart the tool, click 
+Start
+ again.
+SIC utilities
+Validate constraints [button]
+Evaluates the minimum and maximum tons for a grouping according to the constraint set up for active draw points. Ensure that valid constraints are defined. The constraints are validated in the 
+con_val
+ sheet.
+Daily interpolation report [button]
+Generates the assay daily interpolation report (
+assay_interp.csv
+). The report displays the tons history for the draw points (from the DTF input) and the latest grade estimates for that draw point.
+Tons between assays report [button]
+Generates the tons between assays report (
+assay_tons.csv
+). You can use the report to view the graphs for:
+sampling frequency and date
+sampling frequency and tons extracted for each draw point
+Monthly grade summary report [button]
+Generates the monthly grade summary report (
+sic_monthly.csv
+). You can use the report to plot the graphs for the monthly grade and tons to compare to mill grades.
+Create simulated DTF Excel sheet [button]
+Generates simulated data to the 
+DTF
+ sheet in 
+SIC_surpac.xlsx
+.
+DTF
+Save [button]
+Saves the new DTF data to the 
+.dtf
+ file.
+Revert [button]
+Loads the last saved data in the 
+.dtf
+ file. 
+Note
+: You can use the button when there is an issue while importing data.
+Send to Excel [button]
+Exports the DTF data to the 
+SIC_surpac.xlsx
+ spreadsheet.
+Get from Excel [button]
+Loads new data from the DTF sheet in 
+SIC_surpac.xlsx
+ to the daily tons file.
+Daily report [button]
+Generates a daily report in the 
+SIC_surpac.xlsx
+ spreadsheet.
+Total summary report [button]
+Generates a total summary report in the 
+SIC_surpac.xlsx
+ spreadsheet.
+Validate [button]
+Performs integrity checks of the DTF data and displays a suitable text in the 
+Message
+ window.
+Excel files
+The spreadsheet that contains the 
+.dtf
+ data.
+ [Refresh button]
+Loads the form values for any changes in the spreadsheet file.
+Excel sheet
+The sheet that contains the 
+.dtf
+ data.
+Import [button]
+Imports the daily tons data from the selected sheet in the 
+Excel files
+ spreadsheet.
+Project output
+Project name
+The path of the output project file name, generated by the SIC function.
+Draw points
+The name of the output draw points .
+sdm
+ file.
+ Buttons on the 
+Caving short interval control
+ form
+Field
+Description
+Save
+Saves the values in the 
+.xml
+ file.
+Key profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the short interval control key profile.
+User profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to define a reference list between user status codes and system status codes.
+Daily assays profile
+Opens the 
+Caving advanced profile
+ form. You can use the form for the analysis of daily assays data.
+Economic profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the economic parameters for draw points, depending upon the materials collected by each draw cone.
+Close tab
+Closes this form.
+Columns on the 
+Caving short interval control
+ form
+Column
+Description
+Active
+Selected: The advanced profile setting is applied.
+Cleared: The advanced profile setting is not applied.
+Name
+The name of the attribute imported from the profile that is already defined for the playback tool.
+Value
+The value for the attribute.
+Comment
+The description of the attribute that is defined for a profile.
+Note
+: You can also add, delete, or insert values for one or more rows for generating a different output.
+ Fields on the 
+Caving advanced profile
+ form
+using the Key profile button
+Field
+Description
+XY_RATING
+The rating from percentage draw (XY Curve).
+XY_IDLE
+The rating from idle days.
+XY_TONS
+The rating from the monthly tons target.
+XY_OVER
+The maximum tons to be adjusted by the percentage draw.
+USE_GRADES
+ The grades are fetched from a location according to the given value. The values that you can enter are: 1 to get from buckets, 2 to get from DSF.
+NUM_GRADES
+The number of grades. The maximum value is 5.
+FORMAT_STATUS
+The status format option. 
+FORMAT_ACTUAL
+ The actual format option.
+FORMAT_ORDER
+The values that you can enter are: greater than 1 for the export format and 0 to not use the format order.
+FORMAT_ASSAYS
+The import assays (name, g1, g2) . You can enter 0 to switch off.
+NSIM
+The number of periods to simulate.
+PLOT_SAVE
+The screen image is plotted to the file.
+MANUAL_SEQUENCE
+The bucket with a manual sequence.
+SOLVE_EXTRA
+The option to solve for extra tons.
+PATH_WAIT
+The path for 
+wait.dat
+ if using the AUTO option.
+SAMPLING_REQUEST
+The tons before requesting sample with DDF.
+SAVE_BUCKETS
+The buckets are automatically saved at the end.
+EXPORT_DATE_OFFSET
+The client specific option for export dates.
+USE_SORT_ORDER
+The option to use the Sort in Order spreadsheet. The values that you can enter are: 1 to use the spreadsheet and 0 to not use the spreadsheet.
+GRADE1
+The name for grade 1 in the SIC bucket workspace.
+GRADE2
+The name for grade 2 in the SIC bucket workspace. 
+GRADE3
+The name for grade 3 in the SIC bucket workspace.
+GRADE4
+The name for grade 4 in SIC bucket workspace.
+GRADE5
+The name for grade 5 in SIC bucket workspace.
+SIC_WORKSPACE
+The workspace with the SIC bucket data (SIC).
+ Fields on the 
+Caving advanced profile
+ form
+using the User profile button
+Field
+Description
+Active
+User to system status codes.
+Hangup
+HangUp (an exact match is required).
+Planned
+Planned (Do not use blanks).
+Closed
+Closed.
+Tempclosed
+Closed temporarily.
+Drawbell
+Drawbell. 
+ Fields on the 
+Caving advanced profile
+ form
+using the Daily assays profile button
+Field
+Description
+NSAMPLES
+The value of the number of samples for the trend divided by the average.
+MIN_RATIO
+The minimum trend ratio multiplied by the assay average. The default value is 0.5.
+MAX_RATIO
+The maximum trend ratio multiplied by the assay average. The default value is 2.
+HICUT_CU
+The maximum Cu assay grade. The default value is 5.
+HICUT_AU
+The maximum Au assay grade. The default value is 5.
+EXCEL_SUMMARY
+The summary sheet is enabled.
+TRACE
+The draw point record for trace. The default value 200.
+DATE_TRACE
+The trace date. 
+METHOD
+The values that you can enter are: 1 for Last, 2 for Average, and 3 for trend.
+OVERWRITE
+The overwrite assays with trend values.
+RIGHT_CLICK
+The values that you can enter are: 1 for Dpt trace, 2 for Trend, and 3 for Info.
+DATE_TREND1
+The start date for interpolation.
+DATE_TREND2
+The stop date for interpolation.
+DATE_SAVE1
+The start date to save buckets.
+DATE_SAVE2
+The stop date to save buckets.
+TEXT_ANGLE
+The angle of plotted text.
+TEXT_XOFF
+The X-offset for text.
+TEXT_YOFF
+The Y-offset for text.
+TEXT_SIZE
+The text size (world units). The default value is 5.
+TEXT_NDEC
+The decimal places for the text. The default value is 5.
+ASSAYS_IN
+The name of the input assays workspace.
+ASSAYS_OUT
+The name of the output assays workspace.
+G1
+The grade 1 field name in workspace.
+G2
+The grade 2 field name in workspace.
+Fields on the 
+Caving advanced profile
+ form using the 
+Economic profile
+ button
+ Fields
+ Description
+MCOST 
+ Defines the mining cost per ton if not already defined in the dollar value block model (keyword DOLLAR).
+CUTDOL
+The cutoff value for the height of the column of material above the draw point which you want to extract.
+Add grade elements below
+The grade elements are entered in the rows below and their revenue factors are entered in the 
+Description
+ field.
+Cu
+Enter the revenue factor for Cu element (here) or any other grade element you define in the field. The revenue factor is calculated as dollar per ton. You include the metallurgy recoveries such as mining, processing, and so on when calculating the revenue factor for an element. 
+Note
+: When you define NSR grade element in the field, enter a revenue factor value 1 in the 
+Description
+ field. NSR models contain the Net Smelter Return (NSR) values which is the net revenue that the owner of a mining property receives from the sale of the mines metal or non-metal products leaving the transportation and refining costs.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

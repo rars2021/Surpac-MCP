@@ -1,0 +1,60 @@
+StringLineStyles
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+GUIDO
+ > 
+StringLineStyles
+GEOVIA Surpac
+StringLineStyles
+Overview
+A StringLineStyles is a complex Guido UI object that you can use to enter and display values. It displays a rendered drawing of a line in the styles defined by the object, and a menu that you can choose to interactively modify the features of the lines. You should have an idea of how to manipulate the objects using the StringLineStyles before using the Guido UI object.
+StringLineStyles may have many attributes applied to modify their behaviour. The full list of attributes and methods are given below.
+Synopsis
+StringLineStyles Name Body
+Description
+The StringLineStyles command when processed defines a text box 
+ input region on the form with a small triangle icon next to it. It accepts 
+ any of the standard Guido switches and the behaviour of the file chooser 
+ can be further refined using a number of specialised switches.
+Parameters: 
+Name
+ is the name of the StringLineStyles.It must be unique in the current context, as an object handle of the same name is created in the current program scope. 
+Body
+ represents other commands that will be processed as part of the StringLineStyles definition. It may contain any valid TCL or Guido command. It may only contain Guido attribute commands that are relevant to StringLineStyles.
+Attributes:
+label
+action
+default
+dependency
+help
+tip
+validation
+StringLineStyles s {
+-label Line
+-tip "This object represents the current string line styles"
+} 
+Arguments
+Name
+ Name is a unique identifier that you assign and is used to differentiate this object from other Guido objects in the form definition. 
+ The name you assign will become the name of a variable in the Tcl interpreter that will contain the value as entered into the field on the form. The name must be unique in the current context as a object handle of the same name is created in the current program scope.
+Body
+ The body of the field may contain a number of switches to modify the default behaviour of the field. 
+ The body begins with an opening curly brace and ends with a closing curly brace. 
+ If there is no required body the curly braces {} are required as a place holder for this argument. The body may contain any valid Tcl or Guido command. It may only contain Guido attribute commands that are relevent to MarkerSymbols.
+Common Guido switches reference
+See Also
+Guido
+GuidoField
+GuidoForm
+GuidoFileBrowserField
+Common guido switches
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

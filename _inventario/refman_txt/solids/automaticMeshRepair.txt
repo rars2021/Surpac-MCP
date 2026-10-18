@@ -1,0 +1,70 @@
+Automatic mesh repair
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Validation
+ > 
+Automatic mesh repair
+GEOVIA Surpac
+Automatic mesh repair
+You can use this function to automatically repair a defective trisolation (solid or surface).
+Surpac
+ attempts to repair the defective trisolation. When it cannot repair the trisolation in the number of iterations specified in the 
+Automatic mesh repair
+ form, a warning message is displayed.
+Prerequisites:
+ A DTM file is available in 
+Graphics
+.
+To run this function:
+ Select 
+Surfaces > Validation > Auto surface repair
+, or 
+Solids > Validation > Auto solid repair
+, or
+In the 
+Function Chooser
+, type AUTOMATIC MESH REPAIR (AMR), and press ENTER.
+Fields on the 
+Automatic mesh repair
+ form
+Field
+Description
+Selected DTM
+Active layer
+The active layer in which the DTM file is available.
+Note
+: This field is read-only.
+Object ID
+The object that you want to repair.
+Trisolation ID
+The trisolation that you want to repair.
+Settings
+Max number of iterations
+The maximum number of times the 
+Automatic mesh repair
+ function attempts to repair the trisolation.
+Make a closed solid
+Selected: Makes the selected trisolation a closed solid.
+Cleared: Does not make the selected trisolation a closed solid.
+Split connected trisolations
+Selected: Splits the selected trisolation into its constituent trisolations before repairing it.
+Cleared: Does not split the selected trisolation before repairing it.
+Note
+: When the 
+Split connected trisolations
+ check box is cleared, the repairing process still results in multiple trisolations, when it cannot repair the trisolation without splitting it.
+Output
+The repaired solid or surface is displayed in the active layer.
+Messages
+Message
+Description
+Object <x> Trisolation <x> could not be repaired completely.
+The defective trisolation could not be repaired in the specified number of iterations.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

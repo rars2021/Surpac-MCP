@@ -1,0 +1,479 @@
+Python
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+Python
+ > 
+Python
+GEOVIA Surpac
+Python
+There is a new Scl command, SclPythonExecutor , designed to bridge Tcl and Python within 
+Surpac
+.
+This command provides two distinct ways to execute Python code:
+ SclPythonExecutor file <filename> [<arg1> <arg2> ...]: Executes an external Python script file (.py). You can optionally pass arguments from your Tcl script to the Python script.
+ SclPythonExecutor script "<python_code_string>": Executes a string containing Python code directly.
+This is a powerful addition, allowing you to leverage Python's extensive libraries and capabilities directly from your Tcl automation scripts.
+ How to use each variant effectively.
+Using SclPythonExecutor file
+This variant is ideal for running more complex or reusable Python scripts.
+Tcl Syntax:
+Tcl
+# Define the path to the Python script
+set python_file "/path/to/your/script/helloworld.py"
+# Or relative path if applicable:
+# set python_file "scripts/helloworld.py"
+# Define arguments to pass (optional)
+set arg1 "Surpac User"
+set arg2 "Automation Task"
+# Execute the Python script with arguments
+# Note: Arguments are passed as separate words after the filename
+SclPythonExecutor file $python_file $arg1 $arg2
+# Execute without arguments
+# SclPythonExecutor file $python_file
+Corresponding Python Script (helloworld.py):
+The Python script receives the arguments via the standard sys.argv list. Remember that sys.argv[0] is the script name itself, and subsequent elements are the arguments passed from Tcl.
+Python
+# helloworld.py
+import sys
+import os # Example of using a Python module
+print("Hello from Python!")
+print(f"Current working directory in Python: {os.getcwd()}") # Useful for relative paths
+# Check if arguments were passed
+if len(sys.argv) > 1:
+print(f"Received {len(sys.argv) - 1} arguments from Tcl:")
+# sys.argv[0] is the script name, arguments start from index 1
+for i, arg in enumerate(sys.argv[1:]):
+print(f" Argument {i+1}: {arg}")
+else:
+print("No arguments received from Tcl.")
+# Example: Using arguments in the script
+if len(sys.argv) > 2:
+user = sys.argv[1]
+task = sys.argv[2]
+print(f"\nRunning task '{task}' for user '{user}'...")
+# Add specific Python logic here
+Key Points for file variant:
+ File Path: Ensure the path to the .py file is correct relative to where the Tcl script is being executed, or use an absolute path.
+Argument Handling: Use the sys module in Python to access arguments passed from Tcl.
+ Modularity: Best for longer, reusable Python code or when leveraging multiple Python libraries.
+ Dependencies: The Python environment executing the script needs access to any required Python libraries (pip install <library>).
+Using SclPythonExecutor script
+This variant is useful for executing short, dynamic snippets of Python code directly within your Tcl script.
+Tcl Syntax:
+Tcl
+# Simple single-line Python script
+set python_snippet "print('Hello directly from a Python string!')"
+SclPythonExecutor script $python_snippet
+# Multi-line Python script using Tcl's list/string formatting
+# Using braces {} is often safest for multi-line strings with special characters
+set python_multiline_script {
+import math
+radius = 5.0
+area = math.pi * radius**2
+print(f"Calculated area in Python: {area}")
+# Note: This print goes to wherever SclPythonExecutor directs Python's stdout
+}
+SclPythonExecutor script $python_multiline_script
+# Embedding Tcl variables into the Python script string
+set tcl_var "some value from Tcl"
+set python_dynamic_script "import os; print(f'Python received: \"{tcl_var}\" from Tcl. CWD: {os.getcwd()}')"
+# Be careful with quotes! Using Tcl's list command can sometimes help manage quoting:
+# set python_dynamic_script [list import os; print(f'Python received: "{tcl_var}" from Tcl. CWD: {os.getcwd()}')]
+SclPythonExecutor script $python_dynamic_script
+Key Points for script variant:
+Quoting: Pay close attention to Tcl's quoting rules ("" vs {}) especially if your Python code contains special characters like $, [, ], ", or spans multiple lines. Using {} is generally recommended for literal strings containing code.
+Readability: Can become hard to read and debug for complex Python code embedded within Tcl.
+Dynamic Code: Useful when you need to construct the Python code on-the-fly based on Tcl variables or logic.
+No Arguments: This variant doesn't have a direct mechanism to pass arguments like the file variant. You achieve a similar effect by embedding Tcl variable values directly into the Python code string before execution, but this requires careful string construction and quoting.
+Integration with Surpac Automation and UI
+This SclPythonExecutor command significantly enhances Surpac Tcl scripting:
+ Access Python Libraries: Use powerful Python libraries for data analysis (Pandas, NumPy), file manipulation, API interaction (Requests), scientific computing (SciPy), machine learning, etc., directly within your Surpac workflow.
+Complex Logic: Implement complex algorithms or data processing steps in Python, which might be cumbersome in Tcl.
+Interfacing: Use Python to interact with external databases, web services, or other software that might have better Python support.
+Data Exchange: You'll need mechanisms to pass data between Tcl and Python.
+Tcl -> Python: Arguments (file variant) or embedding values in the script string (script variant). Could also involve writing data to a temporary file in Tcl and reading it in Python.
+Python -> Tcl: How does SclPythonExecutor handle Python's stdout or return values? Does it print to the Surpac message window? Can it capture the output into a Tcl variable? This behaviour is crucial and needs clarification/testing. Often, Python might write results to a file that Tcl then reads.
+UI Interaction: While SclPythonExecutor itself likely doesn't create UI, the Python script it runs could potentially interact with Surpac's own API (if accessible from the Python environment) to display messages or perhaps even trigger existing Surpac forms, though direct Tcl commands (scl_cmd, scl_form) are usually used for native Surpac UI from Tcl.
+Workflow and environment details are:
+Standard Output (stdout): Python's print() output executed via SclPythonExecutor behaves like Tcl's puts, appearing directly in the 
+Surpac
+ message window. This is great for status updates, debugging messages, or simple text results directly from the Python script.
+Primary Workflow:
+ Use Surpac's native UI capabilities (forms, etc.) to gather user input.
+Pass this input as Tcl variables.
+Use Tcl to orchestrate the process, potentially calling SclPythonExecutor to hand off complex processing or tasks requiring Python libraries.
+ Pass necessary data/variables from Tcl to the Python script (using file arguments or embedding in the script string).
+Data Return (Python -> Tcl/Surpac): The standard method for getting structured data back from the Python script into the Tcl/Surpac environment will be via intermediate files, with CSV being a common and practical format.
+JSON Limitation: Direct use of JSON for data exchange between the Python script and the controlling Tcl script is generally not feasible due to the lack of native JSON support in the Tcl 8.5 environment embedded within Surpac.
+Leveraging Python for its strengths (powerful libraries, complex computation) while using Tcl for scripting Surpac functions and handling UI interaction, and using simple, robust file formats like CSV for data exchange is a solid and practical approach.
+Implications & Strategies:
+Use print() in Python for Feedback: Since stdout goes to the message window, use Python print() statements strategically within your scripts called by SclPythonExecutor to provide user feedback on progress or simple outcomes.
+ Design for File Exchange (CSV): When designing your Python scripts, plan to output significant results (data tables, lists of coordinates, processing summaries) to CSV files. Python's built-in csv module or libraries like pandas (df.to_csv()) make this very easy.
+Tcl File Handling: Your Tcl scripts will need robust code to:
+Generate unique temporary filenames if needed.
+Pass filenames to the Python script (e.g., as an argument).
+Wait for the Python script to complete (assuming SclPythonExecutor blocks until the Python process finishes).
+Open and parse the resulting CSV file using Tcl's file I/O and string manipulation commands (open, read, gets, close, split).
+Python JSON Capability (Internal Use): While you can't easily pass JSON back to Tcl 8.5, your Python script itself can still fully utilize JSON. For example, it could read a configuration file in JSON format or interact with a web API that returns JSON, process the data, and then write the final results needed by Surpac/Tcl to a CSV file.
+Examples based on this workflow:
+1. A Tcl script setting up parameters and calling a Python script via SclPythonExecutor file ...?
+2. A Python script receiving arguments and writing results to a CSV file?
+3. The Tcl script reading the resulting CSV file?
+SclPythonExecutor blocks Tcl execution until the Python process finishes is a crucial detail and actually simplifies things significantly.
+This synchronous behaviour means:
+Predictable Execution Flow: When your Tcl script reaches the SclPythonExecutor line, it will pause and wait. The Tcl script will only continue to the next line after the Python script has fully completed its execution.
+No Need for Manual Waiting: You don't need to implement any complex Tcl logic (like loops checking for file existence or process status) to wait for the Python part to be done.
+Simplified File Handling: You can place the Tcl code that reads the output file (e.g., the CSV) immediately after the SclPythonExecutor command, confident that Python has finished running and has had the chance to create the file.
+The workflow with this blocking behaviour:
+Tcl
+# --- Tcl Script Example ---
+# 1. Get parameters from Surpac form/user
+set input_data "ValueFromUser"
+set temp_dir "/path/to/temp" ; # Or use Surpac function to get temp path
+set output_csv_file "[file join $temp_dir "python_results.csv"]"
+set python_script_path "/path/to/your/python_script.py"
+# Ensure output file doesn't exist from a previous run (optional)
+if {[file exists $output_csv_file]} {
+file delete $output_csv_file
+}
+# 2. Define arguments for Python script
+set arg1 $input_data
+set arg2 $output_csv_file ; # Tell Python where to write the results
+# 3. Execute Python script - Tcl will PAUSE here until Python finishes
+puts "INFO: Calling Python script: $python_script_path"
+# Use 'catch' to trap errors from SclPythonExecutor itself (e.g., file not found)
+if {[catch { SclPythonExecutor file $python_script_path $arg1 $arg2 } result]} {
+# Error occurred trying to *run* the command/script
+puts stderr "ERROR: Failed to execute Python script. Tcl Error: $result"
+# Exit or handle error - no point proceeding
+return -code error "Python execution failed"
+} else {
+# 4. Python script finished successfully (SclPythonExecutor command returned ok)
+# Tcl execution RESUMES here.
+puts "INFO: Python script execution finished."
+# 5. Check if Python created the expected output file and process it
+if {[file exists $output_csv_file]} {
+puts "INFO: Reading results from $output_csv_file"
+set fh [open $output_csv_file r]
+try {
+# Read and process the CSV file line by line or all at once
+while {[gets $fh line] >= 0} {
+# Example: Split line by comma and process columns
+set columns [split $line ","]
+puts "DEBUG: Read columns: $columns"
+# ... Add logic to use the data in Surpac ...
+}
+} finally {
+close $fh
+# Optional: delete the temp file after processing
+# file delete $output_csv_file
+}
+} else {
+# The SclPythonExecutor command itself worked, but Python didn't produce the file.
+# Check the message window for Python errors (print/stderr).
+puts stderr "WARNING: Python script completed, but the expected output file '$output_csv_file' was not found. Check message window for Python errors."
+# Handle situation where results are missing
+}
+}
+# 6. Continue with the rest of the Tcl script...
+puts "INFO: Tcl script finished processing Python results."
+Important Note on Errors:
+As mentioned before, Tcl's catch traps error related to the SclPythonExecutor command itself (e.g., invalid syntax, Python interpreter not found, .py file not found). Errors inside the Python script during its runtime might just print a Python traceback to the Surpac message window (since stdout/stderr are echoed) but may not cause the Tcl catch block to trigger. Therefore, checking for the existence and perhaps the content validity of the expected output file ($output_csv_file in the example) remains a good practice for robust error handling in the Tcl script.
+This blocking behaviour makes SclPythonExecutor a very straightforward tool for integrating Python processing steps into your sequential Tcl automation workflows in Surpac.
+Communicating between Tcl and Python
+set form {
+GuidoForm sampleForm {
+-label "Atomic number vs Melting point"
+-default_buttons
+-layout BoxLayout Y_AXIS
+GuidoScrollPane scroller {
+-border etched true
+-height 20
+GuidoTable table_1 {
+-instances 15 15 15
+-interactive false
+-row_header_width 10
+GuidoField metal_name {
+-label "Metal name"
+-width 10
+-null false
+}
+GuidoField metal_atomic_number {
+-label "Metal atomic number"
+-width 10
+-null false
+}
+GuidoField metal_melting_point {
+-label "Metal melting point"
+-width 10
+-null false
+}
+}
+}
+}
+}
+SclCreateGuidoForm form_handle $form {
+set metal_name(0) "Li"
+set metal_name(1) "Na"
+set metal_name(2) "Mg"
+set metal_name(3) "Al"
+set metal_name(4) "K"
+set metal_name(5) "Ca"
+set metal_name(6) "Fe"
+set metal_name(7) "Ni"
+set metal_name(8) "Cu"
+set metal_name(9) "Zn"
+set metal_name(10) "Ag"
+set metal_name(11) "Sn"
+set metal_name(12) "W"
+set metal_name(13) "Pb"
+set metal_name(14) "U"
+set metal_atomic_number(0) 3
+set metal_atomic_number(1) 11
+set metal_atomic_number(2) 12
+set metal_atomic_number(3) 13
+set metal_atomic_number(4) 19
+set metal_atomic_number(5) 20
+set metal_atomic_number(6) 26
+set metal_atomic_number(7) 28
+set metal_atomic_number(8) 29
+set metal_atomic_number(9) 30
+set metal_atomic_number(10) 47
+set metal_atomic_number(11) 50
+set metal_atomic_number(12) 74
+set metal_atomic_number(13) 82
+set metal_atomic_number(14) 92
+set metal_melting_point(0) 180
+set metal_melting_point(1) 98
+set metal_melting_point(2) 650
+set metal_melting_point(3) 660
+set metal_melting_point(4) 63
+set metal_melting_point(5) 842
+set metal_melting_point(6) 1538
+set metal_melting_point(7) 1455
+set metal_melting_point(8) 1085
+set metal_melting_point(9) 420
+set metal_melting_point(10) 962
+set metal_melting_point(11) 232
+set metal_melting_point(12) 3422
+set metal_melting_point(13) 327
+set metal_melting_point(14) 1132
+}
+$form_handle SclRun {
+if {"$_status" == "apply"} {
+set PlotAtomicNumberVsMeltingPointScript [subst {
+import sys
+import matplotlib.pyplot as plt
+from matplotlib.widgets import Button
+# Sample data: Metals' atomic numbers and melting points (°C)
+metals = \[
+("$metal_name(0)", $metal_atomic_number(0), $metal_melting_point(0)),
+("$metal_name(1)", $metal_atomic_number(1), $metal_melting_point(1)),
+("$metal_name(2)", $metal_atomic_number(2), $metal_melting_point(2)),
+("$metal_name(3)", $metal_atomic_number(3), $metal_melting_point(3)),
+("$metal_name(4)", $metal_atomic_number(4), $metal_melting_point(4)),
+("$metal_name(5)", $metal_atomic_number(5), $metal_melting_point(5)),
+("$metal_name(6)", $metal_atomic_number(6), $metal_melting_point(6)),
+("$metal_name(7)", $metal_atomic_number(7), $metal_melting_point(7)),
+("$metal_name(8)", $metal_atomic_number(8), $metal_melting_point(8)),
+("$metal_name(9)", $metal_atomic_number(9), $metal_melting_point(9)),
+("$metal_name(10)", $metal_atomic_number(10), $metal_melting_point(10)),
+("$metal_name(11)", $metal_atomic_number(11), $metal_melting_point(11)),
+("$metal_name(12)", $metal_atomic_number(12), $metal_melting_point(12)),
+("$metal_name(13)", $metal_atomic_number(13), $metal_melting_point(13)),
+("$metal_name(14)", $metal_atomic_number(14), $metal_melting_point(14))
+\]
+# Split into separate lists
+elements, atomic_numbers, melting_points = zip(*metals)
+# Create the plot
+fig, ax = plt.subplots(figsize=(14, 8)) # Width=14 inches, Height=8 inches
+fig.canvas.manager.set_window_title("Melting Points Plot")
+plt.subplots_adjust(bottom=0.2) # Leave room for button
+# First plot the line connecting the points
+plt.plot(atomic_numbers, melting_points, linestyle='-', color='gray', linewidth=2, marker='o', markersize=8, markerfacecolor='darkred', markeredgecolor='black')
+# Annotate each metal
+for element, x, y in zip(elements, atomic_numbers, melting_points):
+plt.text(x + 0.8, y + 30, element, fontsize=9, ha='center')
+# Title and axis labels
+plt.title("Melting Points of Selected Metals vs. Atomic Number", fontsize=18, fontweight='bold')
+plt.xlabel("Atomic Number", fontsize=14)
+plt.ylabel("Melting Point (°C)", fontsize=14)
+# Grid and axis styling
+plt.grid(True, linestyle='--', linewidth=0.5, alpha=0.7)
+plt.xticks(fontsize=12)
+plt.yticks(fontsize=12)
+# Add a button
+button_ax = plt.axes(\[0.7, 0.05, 0.2, 0.075\]) # x, y, width, height
+button = Button(button_ax, 'Export to Surpac graphics canvas')
+exportToSurpac = False
+def on_button_click(event):
+global exportToSurpac
+exportToSurpac = True
+# Visual feedback: Change button label and color
+button.label.set_text("Exported!")
+button.ax.set_facecolor('lightgreen') # Change button color to green
+# Disable the button
+button.set_active(False) # Disable the button after click
+# Redraw the figure to update the button color and label
+fig.canvas.draw()
+button.on_clicked(on_button_click)
+plt.show()
+if exportToSurpac:
+#Prepare data to be written to a temporary file
+metal_name_0 = "$metal_name(0)"
+metal_name_1 = "$metal_name(1)"
+metal_name_2 = "$metal_name(2)"
+metal_name_3 = "$metal_name(3)"
+metal_name_4 = "$metal_name(4)"
+metal_name_5 = "$metal_name(5)"
+metal_name_6 = "$metal_name(6)"
+metal_name_7 = "$metal_name(7)"
+metal_name_8 = "$metal_name(8)"
+metal_name_9 = "$metal_name(9)"
+metal_name_10 = "$metal_name(10)"
+metal_name_11 = "$metal_name(11)"
+metal_name_12 = "$metal_name(12)"
+metal_name_13 = "$metal_name(13)"
+metal_name_14 = "$metal_name(14)"
+metal_atomic_number_0 = $metal_atomic_number(0)
+metal_atomic_number_1 = $metal_atomic_number(1)
+metal_atomic_number_2 = $metal_atomic_number(2)
+metal_atomic_number_3 = $metal_atomic_number(3)
+metal_atomic_number_4 = $metal_atomic_number(4)
+metal_atomic_number_5 = $metal_atomic_number(5)
+metal_atomic_number_6 = $metal_atomic_number(6)
+metal_atomic_number_7 = $metal_atomic_number(7)
+metal_atomic_number_8 = $metal_atomic_number(8)
+metal_atomic_number_9 = $metal_atomic_number(9)
+metal_atomic_number_10 = $metal_atomic_number(10)
+metal_atomic_number_11 = $metal_atomic_number(11)
+metal_atomic_number_12 = $metal_atomic_number(12)
+metal_atomic_number_13 = $metal_atomic_number(13)
+metal_atomic_number_14 = $metal_atomic_number(14)
+metal_melting_point_0 = $metal_melting_point(0)
+metal_melting_point_1 = $metal_melting_point(1)
+metal_melting_point_2 = $metal_melting_point(2)
+metal_melting_point_3 = $metal_melting_point(3)
+metal_melting_point_4 = $metal_melting_point(4)
+metal_melting_point_5 = $metal_melting_point(5)
+metal_melting_point_6 = $metal_melting_point(6)
+metal_melting_point_7 = $metal_melting_point(7)
+metal_melting_point_8 = $metal_melting_point(8)
+metal_melting_point_9 = $metal_melting_point(9)
+metal_melting_point_10 = $metal_melting_point(10)
+metal_melting_point_11 = $metal_melting_point(11)
+metal_melting_point_12 = $metal_melting_point(12)
+metal_melting_point_13 = $metal_melting_point(13)
+metal_melting_point_14 = $metal_melting_point(14)
+#Multiply atomic number by 15 in Python script
+metal_atomic_number_0 *= 15
+metal_atomic_number_1 *= 15
+metal_atomic_number_2 *= 15
+metal_atomic_number_3 *= 15
+metal_atomic_number_4 *= 15
+metal_atomic_number_5 *= 15
+metal_atomic_number_6 *= 15
+metal_atomic_number_7 *= 15
+metal_atomic_number_8 *= 15
+metal_atomic_number_9 *= 15
+metal_atomic_number_10 *= 15
+metal_atomic_number_11 *= 15
+metal_atomic_number_12 *= 15
+metal_atomic_number_13 *= 15
+metal_atomic_number_14 *= 15
+#Increment melting point by 100 in Python script
+metal_melting_point_0 += 100
+metal_melting_point_1 += 100
+metal_melting_point_2 += 100
+metal_melting_point_3 += 100
+metal_melting_point_4 += 100
+metal_melting_point_5 += 100
+metal_melting_point_6 += 100
+metal_melting_point_7 += 100
+metal_melting_point_8 += 100
+metal_melting_point_9 += 100
+metal_melting_point_10 += 100
+metal_melting_point_11 += 100
+metal_melting_point_12 += 100
+metal_melting_point_13 += 100
+metal_melting_point_14 += 100
+#Write the data to a text file and later visualize in Surpac graphics
+with open("##data##.txt", "w") as f:
+f.write(f"{metal_name_0},{metal_atomic_number_0},{metal_melting_point_0}\\n")
+f.write(f"{metal_name_1},{metal_atomic_number_1},{metal_melting_point_1}\\n")
+f.write(f"{metal_name_2},{metal_atomic_number_2},{metal_melting_point_2}\\n")
+f.write(f"{metal_name_3},{metal_atomic_number_3},{metal_melting_point_3}\\n")
+f.write(f"{metal_name_4},{metal_atomic_number_4},{metal_melting_point_4}\\n")
+f.write(f"{metal_name_5},{metal_atomic_number_5},{metal_melting_point_5}\\n")
+f.write(f"{metal_name_6},{metal_atomic_number_6},{metal_melting_point_6}\\n")
+f.write(f"{metal_name_7},{metal_atomic_number_7},{metal_melting_point_7}\\n")
+f.write(f"{metal_name_8},{metal_atomic_number_8},{metal_melting_point_8}\\n")
+f.write(f"{metal_name_9},{metal_atomic_number_9},{metal_melting_point_9}\\n")
+f.write(f"{metal_name_10},{metal_atomic_number_10},{metal_melting_point_10}\\n")
+f.write(f"{metal_name_11},{metal_atomic_number_11},{metal_melting_point_11}\\n")
+f.write(f"{metal_name_12},{metal_atomic_number_12},{metal_melting_point_12}\\n")
+f.write(f"{metal_name_13},{metal_atomic_number_13},{metal_melting_point_13}\\n")
+f.write(f"{metal_name_14},{metal_atomic_number_14},{metal_melting_point_14}\\n")
+}]
+#Execute the Python script
+SclPythonExecutor script $PlotAtomicNumberVsMeltingPointScript
+# Read the data
+set filename "##data##.txt"
+if {![file exists $filename]} {
+return
+}
+# Open the file for reading
+set fh [open $filename r]
+# Create a new swa "Atomic number v/s melting point swa".
+# Test if it already exists.
+set status [SclSwaExists "Atomic number v/s melting point swa"]
+SclCreateSwa SwaHandle "Atomic number v/s melting point swa"
+if {$status == $SCL_TRUE} {
+SclDestroy SwaHandle
+SclCreateSwa SwaHandle "Atomic number v/s melting point swa"
+}
+# set the active layer for the active viewport
+SclGetActiveViewport ViewportHandle
+sclGraphicsLayers SclAdd $SwaHandle $ViewportHandle
+$ViewportHandle SclSetActiveLayer $SwaHandle
+$SwaHandle SclCreateString StringHandle 1
+$StringHandle SclCreateSegment SegmentHandle 0
+# Read all lines
+while {[gets $fh line] >= 0} {
+# Split line into fields based on comma
+set fields [split $line ","]
+# Assign to variables
+set name [lindex $fields 0]
+set atomicNumber [lindex $fields 1]
+set meltingPoint [lindex $fields 2]
+$SegmentHandle SclCreatePoint PointHandle [$SegmentHandle SclCountItems]
+$PointHandle SclSetValueByName x $atomicNumber
+$PointHandle SclSetValueByName y $meltingPoint
+$PointHandle SclSetValueByName z 0.0
+$PointHandle SclSetValueByName D1 $name
+}
+# Close the file
+close $fh
+# Draw the graph
+$SwaHandle SclGetStrings StringsHandle
+$StringsHandle SclDraw "style=ssi_method=line|marker|d1,HGS_color=line=green,HGS_color=marker=red,HGS_marker_symbol=@,HGS_marker_size=0.5"
+# Do a zoom all to ensure we can see everything
+SclFunction "ZOOM ALL" {}
+} else {
+puts "Dialog cancelled."
+}
+# Delete the temporary file
+if {[file exists "##data##.txt"]} {
+file delete "##data##.txt"
+}
+}
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

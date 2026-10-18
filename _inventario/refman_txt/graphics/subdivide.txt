@@ -1,0 +1,71 @@
+Subdivide
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Create
+ > 
+Points
+ > 
+Multiple points by subdividing
+GEOVIA Surpac
+Subdivide
+This function allows you to subdivide the line along "horizontal", "slope" "X-axis" "Y-axis" "Z-axis" between two selected points. 
+ The new points which are created are always a specified distance apart regardless of the number of intervening points which already exist along the string path which they must follow.
+To run this function:
+ Choose 
+Create > Points > Multiple points by subdividing
+, or...
+In the 
+Function Chooser
+, type SUBDIVIDE STRING, and press ENTER.
+You are prompted to select a start point and end point between which to create new points.
+When you select the 'baseline' start and end points, the 
+Subdivide a Line
+ form is displayed.
+Fields on the 
+Subdivide a line
+ form
+Field
+Description
+Distance type
+Horizontal
+When the subdivision occurs, all new points are separated by the specified distance in plan view.
+Slope
+When the subdivision occurs, all new points are separated by the specified distance in three dimensions.
+There are three possible results for this function.
+The likely result is determined by:
+the current point mode,
+whether the points selected are on the same segment of the same string, and
+if so, the order of selection of the points relative to the segment direction.
+If the point mode is 
+MODE Insert
+, the two points you selected are on the same segment, they are in ascending order along that segment and the selected segment is in the active layer, then result A) will occur.
+If the point mode is 
+MODE Insert
+, the two points you selected are on different segments, or they are in descending order along a segment and the first selected point is in the active layer, then result B) will occur.
+If the point mode is not 
+MODE Insert
+, or the first selected point is not in the active layer, then result C) will occur.
+Result A)
+ The new points are inserted into the selected segment between the selected points so that the shape of the segment is unchanged but the distance along the segment between any adjacent pair of the ''new'' points is equal to the distance entered above.
+Result B)
+ The new points are added to the first selected segment, after the first selected point. 
+ The new points are on the direct line between the first and second selected points and they are the specified distance apart. 
+ The gradient between the new points is the gradient of a line joining the two selected points.
+Result C)
+ The new points are added to the end of the design string and they are on the direct line between the first and second selected points. The points are the specified distance apart.
+X-axis
+When the subdivision occurs, all new points are separated by the specified distance along the X-axis.
+Y-axis
+When the subdivision occurs, all new points are separated by the specified distance along the Y-axis.
+Z-axis
+When the subdivision occurs, all new points are separated by the specified distance along the Z-axis.
+Distance between new points
+The distance required between the new points.
+Output
+The new points are created on the line.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

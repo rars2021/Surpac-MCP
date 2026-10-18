@@ -1,0 +1,59 @@
+Sample Neighbourhood Analysis - Run Selected Block Analysis
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Interpolator
+ > 
+Sample neighbourhood analysis
+ > 
+Run selected block analysis
+GEOVIA Surpac
+Run Selected Block Analysis
+To run this function:
+ Choose 
+Block model > Interpolator > Sample neighborhood analysis > Run selected block analysis
+Enter the name of the input and output parameter files and click 
+Apply
+ to display the Interpolator form. 
+ This gives you the opportunity to review and modify the estimation parameters before applying the form to commence the neighbour analysis process.
+It is important that the block model in which the blocks were selected and in which the values were assigned to the 
+1_interpolator
+ attribute is still in memory when this function was invoked. 
+ This function will run the neighbourhood analysis for each of the selected blocks.
+On completion of the neighbourhood analysis function a number of result files are created. 
+ These include:
+A number of string files named interpolator_axis_*.str, interpolator_ellipse_*.str, interpolator_neighbours_*.str, interpolator_neighstats_*.str. 
+ Collectively these files are used to display the search ellipse, ellipse axes and the set of sample points that informed the grade estimate of the block.
+A number of block model files named interpolator_test*.mdl each of which contains only a single block, the block for which the neighbourhood analysis has been run. 
+ This is so the block of interest can be easily displayed.
+A number of spreadsheet files named interpolator_run*.xls which contain the estimation parameters for each block and the list of samples selected to inform the grade estimate for a block. 
+ Examples of these files are shown below.
+To display the results of the 
+Run selected block analysis
+ function use choose
+ Interpolator->Display selected block analysis
+ from the 
+Interpolator
+ menu.
+NOTE: Block Dispersion Variance (within block variance):
+The kriging results file from which some of the statistics are derived is expresses the Block Variance in terms of covariance rather than variogram values.
+Block Dispersion Variance (also referred to as “Within Block Variance”) of the block is the average 
+covariance
+ of each point in the block with every other point in the block and is used to give an indication of the variance due to the support provided by the block which is used to calculate the kriging variance. 
+ Descretisation points are used to approximate 'every point in the block'.
+Block dispersion variance can also be referred to as – “bar gamma V V” 
+ has the same meaning as for block dispersion variance described above except that the value is the average of the 
+variogram (variogram variance)
+ of each point in the block with every other point in the block.
+This is an important distinction as shown by the following example: 
+ For a 100% nugget variogram model:
+ Block Dispersion Variance in terms of covariance = 0
+ Block Dispersion Variance in terms of 
+variogram = (cumulative variogram sill value or data variance).
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

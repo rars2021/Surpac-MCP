@@ -1,0 +1,43 @@
+Create trend outlines from DTM triangles
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Surfaces
+ > 
+DTM file functions
+ > 
+Create trend outlines from DTM triangles
+GEOVIA Surpac
+Create trend outlines from DTM triangles
+You can use this function to create a string file in which each triangle that is form a valid DTM surface trisolation results in a closed segment. The closed segment contains the dip and dip direction in the D1 and D2 fields.
+The dip is the maximum slope of the triangle and the dip direction is the direction of the maximum slope.
+A trend surface is created to represent the local orientation of the maximum continuity of an ore body. The different ore bodies have different directions of continuity. This function is useful when the maximum slope of the triangle is the direction of maximum continuity (that is, the bearing of the ore body) and the magnitude of that dip equates to the plunge of the ore body.
+To run this function:
+ Choose 
+Surfaces > DTM file functions > Create trend outlines from DTM triangles
+, or...
+ In the 
+Function Chooser
+, type DTM TREND OUTLINES, and press ENTER.
+Fields on the 
+Create outlines from DTM triangles
+ form
+Field
+Description
+Define the DTM
+Location
+The location and name of the DTM file you want use as a trend surface.
+Object ID
+The object number of the DTM.
+Trisolation ID
+The trisolation number of the DTM.
+Define file to create
+Location
+The name and location of the string file that contains a closed segment with the dip and dip direction in the D1 and D2 fields respectively.
+Output
+A string file that contains a closed segment with the dip and dip direction in the D1 and D2 fields.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

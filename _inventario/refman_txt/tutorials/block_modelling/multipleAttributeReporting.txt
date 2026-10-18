@@ -1,0 +1,71 @@
+Multiple attribute reporting
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Block Modelling
+ > 
+Block modelling tutorial
+ > 
+Task: Report on grade, grouped by rock type
+GEOVIA Surpac
+Multiple percentage reporting
+When you create the block model report, you can create another type of report called a 'multiple percent report'. A multiple percent report is useful when you have fractional attributes stored in each block. For example, you could store fractional attributes for rock type (such as sandstone_frac, or mudstone_frac).
+The output of the report is grouped by all of the attributes you chose.
+Note
+: To assign values to a fractional attribute, run 
+Estimation > Partial Percentage
+ and, for the intersecting solid, use a solid that represents the specific rock type you are working with.
+Task: Report on grade, grouped by rock type
+Connect to 
+training.mdl
+.
+Open 
+bif1.dtm
+, 
+qpy.dtm
+, and 
+sand1.dtm
+.
+These solids represent three rock zones: banded iron formation, quartz pyrite, and sandstone respectively.
+Choose 
+Block Model > Report
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: You must define the attribute as 
+Gold
+ in the 
+Column and attributes
+ table for each of the fraction/percentage attributes. To do this, select the 
+Banded fraction
+ row, and then select 
+Gold
+ in the 
+Attribute
+ cell. Then select the 
+Quartz pyrite fraction
+ row and select 
+Gold
+ in the 
+Attribute
+ cell.
+Enter the information as shown, and click 
+Apply
+.
+The report opens with volume, tonnes, and grade grouped by rock type, and then grouped by elevation.
+Note
+: To see all of the steps performed in this task, run 
+_08c_multiple_attribute.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

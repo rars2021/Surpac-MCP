@@ -1,0 +1,61 @@
+How to use lexicographic meshing 
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+Solids
+ > 
+How to use lexicographic meshing
+GEOVIA Surpac
+How to use lexicographic meshing 
+Creating a solid mesh from point cloud data using spheres:
+Open a point cloud file in 
+Graphics
+.
+Choose a viewing direction in which you can view the inside of the point cloud.
+Tip
+: You can use the VIEWING PLANES (VP) function to visualize the interior of the point cloud.
+Choose 
+Solids > Mesh tools > Point cloud lexicographic mesh
+.
+Click and drag to define the centre and radius of the inside and outside spheres, which describe whether the data is inside or outside the point cloud file.
+Select 
+Esc
+.
+The 
+Point cloud lexicographic mesher
+ form appears.
+On this form, adjust the spherical constraints for each sphere, specifying whether the sphere is located inside or outside.
+Select the 
+Reduce cloud density
+ check box to exclude points from meshing according to the 
+Maximum deviation
+ and 
+Maximum distance
+ values that you have specified.
+Select 
+New layer
+, and enter a name in the 
+Layer name
+ field.
+Select the 
+Mesh auto repair
+ check box to repair the generated solid mesh.
+In the 
+Constraint file name
+ field, enter a name to save the preparation parameters for later use.
+Move, add, resize, or delete spheres, if required.
+Click 
+Apply
+.
+A solid mesh of point cloud data is created in the output layer. The result appears in 
+Graphics
+ based on the spheres you have defined. 
+See also 
+Point cloud lexicographic mesh
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

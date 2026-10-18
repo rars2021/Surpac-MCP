@@ -1,0 +1,53 @@
+SclGetAttributeDetails
+Open topic with navigation
+GEOVIA Surpac
+SclGetAttributeDetails
+Overview
+You can use SclGetAttributedetails to view the details of the attribute values that are added using SclAddAttributeValuesAndDetails in the 
+Message
+ window. 
+Synopsis
+To fetch the attribute values that are added:
+set value11 [$TrisolationHandle SclGetAttributeDetails rocktype1]
+set value12 [$TrisolationHandle SclGetAttributeDetails rocktype2] 
+Description
+You can use this command to get the data type of the specified attribute in the queried triobject.
+Arguments
+$TrisolationHandle
+The handle to the trisolation for which you want to get the data type. Passed by value.
+rocktype
+ The name of the rock type for which you want to get the attribute value details. Passed by value. 
+Returns
+Returns the data type of the attribute for example 
+real
+, 
+integer
+, or, 
+text
+, when the command is executed successfully.
+Examples
+#
+ # #
+ # This example returns the data type for user specified attribute in sdm displayed in 
+the active layer in Graphics.
+ # For each trisolation in each triobject displayed in the active layer in Graphics,
+ # Get value, datatype and number of decimals of an attribute named Ore
+ # after running the macro you will get message including details of attributes Ore
+ SclGetActiveViewport ViewportHandle
+ $ViewportHandle SclGetActiveLayer SwaHandle
+ $SwaHandle SclGetTriobjects TriobjectsHandle
+ $TriobjectsHandle SclIterateFirst TriobjectsIterator
+ while {[$TriobjectsIterator SclIterateNext TriobjectHandle] == $SCL_TRUE} {
+ $TriobjectHandle SclIterateFirst TrisolationIterator
+ while {[$TrisolationIterator SclIterateNext TrisolationHandle] == $SCL_TRUE} { 
+ set value1 [$TrisolationHandle SclGetAttributeDetails Ore ]
+ set value2 [$TrisolationHandle SclGetValueByName Ore ]
+ }
+ }
+ puts $value1
+ puts $value2
+ #
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,42 @@
+GuidoGetParamBufferValue
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+GUIDO
+ > 
+GuidoGetParamBufferValue
+GEOVIA Surpac
+GuidoGetParamBufferValue
+Overview
+The GuidoGetParamBufferValue is a command wrapper for the TCL function that takes a buffer name and a variable name, and returns the variable value. 
+Synopsis
+GuidoGetParamBufferValue Name Body
+Description
+The GuidoGetParamBufferValue command, when processed, gets the variable name from a Guido buffer.
+The returned value of the GuidoGetParamBufferValue command is a TCL string containing the variable value (if it is scalar), or a TCL list containing the TCL string values (if it is aggregate). The command is similar to the following:
+set loc [GuidoGetParamBufferValue $buffer Location]
+set str_list [GuidoGetParamBufferValue $buffer String] 
+Arguments
+Name
+The name is a unique identifier that you assign to differentiate this object from other Guido objects in the form definition. 
+ The name you assign becomes the name of a variable in the TCL interpreter that contains the value entered into the field on the form.
+Body
+The body of the field can contain a number of switches to modify the default behavior of the field. 
+ The body begins with an opening curly brace { and ends with a closing curly brace }. 
+ If there is no required body, the curly braces {} are required as a placeholder for this argument.
+Common Guido switches reference
+See Also
+Guido
+GuidoField
+GuidoForm
+GuidoFileBrowserField
+Common guido switches
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,256 @@
+Update Licence
+Open topic with navigation
+You are here: 
+System Configuration
+ > 
+Licensing
+ > 
+Change / Inspect Licence
+GEOVIA Surpac
+Change / Inspect License
+To run this function:
+ Choose 
+File > Licensing > Change /Inspect License
+, or...
+In the 
+Function Chooser
+, type UPDATE LICENCE, and press ENTER.
+Dassault Systèmes
+ Licensing
+Fields on the 
+Dassault Systèmes
+ Licensing
+ form
+Field
+Description
+Available Licenses
+Icons in the Available Licenses pane
+Icon
+Description
+ Refresh
+Refreshes the available licenses list.
+Enroll license from file
+ Opens the 
+Choose Node Lock License Files
+ form which you can use to browse and select the nodelock license file. The available license appears in the 
+Available Licenses
+ pane.
+To get the nodelock license file, you need to request and acquire a nodelock license (
+.lic
+) file.
+The 
+Source
+ column in the 
+Available Licenses
+ pane is 
+Local
+ for this license.
+Nodelock or extracted offline licenses cannot be granted to client applications (for example, when running in remote mode and on a virtual machine). For more information, see 
+Troubleshooting
+ in the 
+3D
+EXPERIENCE User Assistance
+ website (Home > Installation and Setup > Install > 
+3D
+EXPERIENCE Platform > License Control > DS License Server > Reference).
+Tip
+: To request a nodelocked license, contact your 
+Dassault Systèmes
+ sales contact, distributor, or key management center.
+Open server configuration
+Opens the 
+Surpac
+ Licensing Servers
+ form in which you can perform the following functions for license servers:
+add
+edit
+modify
+view
+The 
+Surpac
+ Licensing Servers
+ pane displays the available license servers list. If the network administrator has set up a 
+Dassault Systèmes
+ License Server for use, the server appears in the pane. The 
+Refresh
+ icon is used to refresh the list of available license servers and their status in the 
+Running
+ column.
+Note
+: If you click the 
+Refresh
+ button on the DSLS form when the server connection is lost, the license is lost instantly. A warning message is displayed in the 
+Message
+ window which prompts you to save your work before the license is revoked. You can you click 
+Yes
+ to continue the process, or 
+No
+ to stop the process.
+Fields on the 
+Surpac
+ Licensing Servers
+ pane
+Field
+Description
+Type
+The type of the DS License Server that is available.
+Note
+: When this field is selected, the Licensing Server form appears when you press Enter.
+Servers
+The name of the DS License Server that is available.
+Note
+: When this field is selected, the Licensing Server form appears when you press Enter.
+Running
+The status of the DS License Server.
+Note
+: When this field is selected, the Licensing Server form appears when you press Enter.
+Settings
+Note
+: When this field is selected, the Licensing Server form appears when you press Enter.
+Delete
+Deletes the DS License Server name from the list. When you click this icon, the 
+License Warning
+ form appears to let you delete the selected DS License Server name from the list or cancel the process.
+Note
+: You cannot delete the DS license server name if it is read from the file in 
+C:\ProgramData\DassaultSystemes\Licenses\DSLicSrv.txt
+ (the DS License Servers can be configured from the 
+DSLicSrv.txt
+ file).
+Add
+Opens the 
+Surpac
+ Licensing Server
+ form that you can use to add a DS license server. The new configured license will appear in the list of servers in the 
+Surpac
+ Licensing Servers
+ pane.
+Fields on the 
+Surpac
+ Licensing Server
+ form
+Field
+Description
+Server Type
+The type of the server. The options are:
+Standalone: A single DS License Server.
+Failover Cluster: A group of three servers.
+Sequenced Failover Cluster: A group of three servers with defined priorities.
+Server Name
+The name of the server.
+Note
+: If the server name is invalid, 
+Surpac
+ cannot connect to the server.
+Port Number
+The port number of the server.
+If the port number is invalid, 
+Surpac
+ cannot connect to the server.
+Surpac
+ saves your previous DSLS licenses. If any of the previously used licenses cannot be acquired a red cross mark appears in the 
+Running
+ column on the 
+Surpac
+ Licensing Servers
+ form. When you lose internet connectivity or you cannot acquire a license, an error message appears. A time period of 15 minutes is given in which you can save your scenario before 
+Surpac
+ becomes unlicensed.
+ If you do not select a license, 
+Surpac
+ works in read-only mode only. The title bar displays that 
+Surpac
+ is unlicensed.
+Fields in the 
+Available Licenses
+ pane
+Field
+Description
+Active
+Selected: The license is acquired. If the attempt to acquire the license is successful, a green check mark appears in the 
+Granted
+ column for the selected role in the 
+Granted Roles
+ pane.
+Cleared: The license is not acquired.
+Roles
+The name of the available role for the license.
+Note
+: This column is read-only.
+Source
+The source of the license. There are three types of sources:
+Local: A nodelock license
+Network: A DSLS license
+Offline: An offline license
+If there are multiple sources for the license, which have the same role, the priority for the sources are:
+Local
+Offline
+Network
+Expires
+The expiry date for a license.
+Information
+An error message appears if a license is not successfully acquired.
+Take Offline
+Takes the license offline until the time specified in the field next to this button. The network administrator can restrict which license can be taken offline. You can take the license offline during the same time period. 
+When the licenses are taken offline, you can still use the licenses in 
+Surpac
+ without an internet connection.
+You can take the license offline for a specific period of time. At the end of the period of time, the offline licenses are returned to the network. The maximum time period is 30 days. This time period is defined by the network administrator.
+You must specify the date that licenses will be taken offline. If you update the start date, the expiry date is updated using the offline period you specified. The expiry date is listed in the 
+Expires
+ column in the 
+Available Licenses
+ pane.
+After you click this button, the 
+Available Licenses
+ pane is read-only. You cannot select the 
+Active
+ check box for the available licenses.
+If the selected licenses cannot be taken offline, an error message appears.
+Nodelock or extracted offline licenses cannot be granted to client applications (for example, when running in remote mode and on a virtual machine). For more information, see 
+Troubleshooting
+ in the 
+3D
+EXPERIENCE User Assistance
+ website (Home > Installation and Setup > Install > 
+3D
+EXPERIENCE Platform > License Control > DS License Server > Reference).
+Return Online
+Returns the licenses online.
+When you click this button, the 
+Available Licenses
+ pane is available.
+Computer ID
+The ID of your computer. A nodelock license is created for a unique computer ID. The nodelock license can be used only in your computer.
+Note
+: This field is read-only.
+Granted Roles
+The available roles and licenses.
+Fields in the 
+Granted Roles
+ pane
+Field
+Description
+Granted
+The status of the role that has been granted. If the role has been granted, a green check mark appears in this column, for the role.
+When you select or clear an 
+Active
+ check box for a role of a license, for the corresponding role a green check mark appears or disappears, respectively, in this column.
+Feature
+The feature code for the role.
+Roles
+The name of the role.
+Output
+If the licence is valid, the 
+Message window
+ displays a message to show that you are using the licence, and you can now use the features of 
+GEOVIA Surpac
+ you are licenced to use. 
+Tip
+: To see a list of functions that you can run for each module, type FUNCTION LIST in the function chooser, and press ENTER. Then open the file 
+surpac2.txt
+ which is created in the working directory.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,93 @@
+Sample Trend Estimation by LSQ
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Operations Scheduler
+ > 
+Sample trend estimation by LSQ
+GEOVIA Surpac
+Sample Trend Estimation by LSQ
+The Least Squares (LSQ) method uses past assay values to accurately predict the grade for selected draw points in the short term. The method predicts up to five grade elements within a set of user defined constraints, for example, the maximum or minimum limits, number of past assay composites to be used, and the number of new grade composites to forecast, and so on.
+LSQ is a tool that helps you to integrate actual draw point samples in the estimation of a slice file. This process is useful for short term planning.
+The short term planning model is an arrangement of draw columns using the original mixed slice file. The draw columns that have been estimated, are based on the actual draw point samples.
+LSQ computes the dispersion between the slice file and composited actual samples for a given period of time, depending on this dispersion. The draw column maintains the slice file as the short term grade estimator, else the grade estimator is computed using the latest composited samples.
+The grade estimator mechanism consists of computing a grade trend based on the last composited samples. This trend is later used to compute the slices overlying the actual HOD.
+Prerequisites:
+The draw points 
+.sdm
+ file with the ring order information and specified attributes 
+ Input spreadsheet with 
+Control
+ and 
+Periods
+ sheets
+The 
+Control
+ sheet contains keywords that changes default values
+The 
+Period
+ sheet contains:
+past tons per draw point 
+past (monthly average) grades per draw point (for example, average grades for Cu and Au)
+The slice file with current information
+For each draw point, the slice file provides data to get tonnages for new intervals
+To run this function
+: Choose 
+Caving
+ > 
+Operations Scheduler
+ > 
+Sample trend estimation by LSQ
+ or...
+In the 
+Function Chooser
+, type LSQ, and press ENTER.
+Fields on the 
+Sample trend estimation by LSQ
+ form
+Field
+Description
+Project input
+Project name
+The name of the input project file to use for the Sample Trend Estimation by LSQ tool.
+ [Refresh button]
+Loads the form values for any changes in the project file.
+Excel sheet
+The name of the control spreadsheet that contains the current data.
+Draw points
+The name of the input draw points .
+sdm
+ file to use for opening the slice file.
+Slice file
+The .
+dsf
+ slice file that you want to load and display.
+Project Output
+Depleted slice file
+The name of the updated slice file.
+Project name
+The path of the output project file name, opened by the LSQ function.
+ Buttons on the 
+Sample trend estimation by LSQ
+ form
+Field
+Description
+Validate
+Validates the mandatory inputs that you have provided on this form.
+Save
+Saves the values in the 
+.xml
+ file.
+Run
+Initializes and runs the LSQ function. Also, validates and saves the values on the 
+Sample trend estimation by LSQ
+ form.
+Close tab
+Closes this form.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

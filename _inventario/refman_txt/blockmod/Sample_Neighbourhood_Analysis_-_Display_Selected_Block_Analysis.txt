@@ -1,0 +1,42 @@
+Sample Neighbourhood Analysis - Display Selected Block Analysis
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Interpolator
+ > 
+Sample neighbourhood analysis
+ > 
+Display selected block analysis
+GEOVIA Surpac
+Display Selected Block Analysis
+To run this function:
+ Choose 
+Block model > Interpolator > Sample neighborhood analysis > Display selected block analysis
+Enter the block number and run number, and click 
+Apply
+ to define the block for you wish to display the neighbourhood analysis.
+Three special graphics layers are created to contain:
+Ellipse layer
+ - Major, Semi-Major and Minor search ellipse planes 
+Axis Layer
+ – X, Y and Z axes
+Sample Layer
+ – Informing samples where:
+D1
+ = sample grade
+D2
+ = sample distance from block centroid
+D3
+ = sample weight or kriging weight (initially displayed)
+D4
+ = linear slope of regression: Z(v) to Z*(v)
+The linear slope of regression is calculated as follows:
+(blockdispersionvariance – krigingvariance - LaGrangeMultiplier) / (blockdispersionvariance – krigingvariance – 2 x ( LaGrangeMultiplier)
+An example of the image created by the selected block neighbourhood analysis is shown below showing the search ellipse in blue, sample (composite) data in red with interpolation weights shown, block and cardinal axis shown at the centre of the search ellipse.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

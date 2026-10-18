@@ -1,0 +1,436 @@
+Triangulated Surfaces
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Introduction
+ > 
+Introduction tutorial
+ > 
+Triangulated surfaces
+ > 
+Calculating a volume using a solid model
+ > 
+Naming conventions
+GEOVIA Surpac
+Triangulated surfaces
+Surpac supports two types of triangulated surfaces: 
+digital terrain model surfaces (DTMs): A DTM surface is a set of triangles which represent a surface, such as topography or a pit design. 
+ three-dimensional solid models (3DMs): A solid model is a set of triangles which represents a three-dimensional shape, such as an ore zone or an underground mine design.
+Naming conventions
+The objects you create in Surpac are numbered by a system similar to that of string and string segment numbers. The hierarchy of triangles, trisolations, and objects of a 
+.dtm
+ file is analogous to the points, segments, and strings of a string file.
+String
+=>
+Object
+Segment
+=>
+Trisolation
+Point
+=>
+Triangle
+When you define an object, you explicitly assign it both an object number and a trisolation number. Surpac refers to the object by the object and trisolation number that you assigned. The object number must be an integer within the range of 1 to 32000. The trisolation number must be a positive integer.
+Breaklines and spot heights
+Breakline strings are those which represent linear physical features that you can see in the real world e.g. crest of a pit, a fault in a geological model, a contour in a pit.
+Spot height strings contain points which represent non-linear or point features, such as hill peaks, surface low points, gridded points, borehole collars etc. The lines connecting the points in the spot height string in graphics do not infer a physical line.
+DTM conventions
+DTMs cannot model overhangs or vertical surfaces.
+When creating a DTM, strings identified as spot heights are interpreted differently to strings identified as breaklines.
+This chapter describes how to using use strings to act as break lines. A 
+breakline string
+ is a string that represents physical features you can see in the real world, such as a crest of a pit, a fault in a geological model, or a contour in a pit. 
+Spot height strings
+ contain random points that, when connected by a string line, do not represent any physical feature. For example, randomly surveyed points or borehole collars.
+Viewing a DTM surface
+Task: View a DTM in Graphics
+Click 
+Reset graphics
+.
+Open 
+waste_dump.dtm
+ in 
+Graphics
+.
+The waste dump is displayed.
+Click and drag the mouse to rotate the data and view it from different angles.
+Creating a DTM surface
+It is important to understand how a string file relates to a DTM. In order for a DTM file to remain valid, the string file from which it was created 
+must
+ remain unchanged from the time when you created the DTM. Therefore, if you modify the string data, you must also recreate the DTM.
+Task: Create a DTM — graphics-based method
+Click 
+Reset graphics
+.
+Open 
+topo1.str
+ in 
+Graphics
+.
+Choose 
+Surface > Create DTM from layer
+.
+Enter the information as shown, and click 
+Apply
+.
+The string file contours and the DTM of the topography are displayed.
+Choose 
+File > Save 
+ > string/DTM file
+.
+Enter the information as shown, and click
+ Apply
+.
+On the 
+Verify creation of multiple files
+ form, click 
+Yes
+ to overwrite the files.
+Note
+: To see all of the steps 
+ performed in this task, run 
+03a_create_dtm_graphics.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Task: Create a DTM — file-based method
+You will now create a DTM from the string file 
+pit_design1.str
+ using the file-based DTM creation option. This task demonstrates the impact of using strings as breaklines.
+Click 
+Reset graphics
+.
+Choose 
+Surfaces > DTM File functions 
+ > Create DTM from string file
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: This time the 
+Strings to act as break lines
+ check box is 
+not
+ selected.
+Progress is reported in the 
+message window
+. When the DTM is created, a log file opens in the default text editor. The log file is a report containing information about the DTM.
+Open 
+pit_design1.dtm
+ in 
+Graphics
+.
+Several triangles in the DTM do not reflect the desired results. Next, you repeat the procedure, but using the 
+Strings to act as breaklines
+ option.
+Click 
+Reset graphics
+.
+Choose 
+Surfaces > DTM File functions > Create DTM from string file
+.
+This time ensure that the 
+Strings to act as break lines
+ check box is selected.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: This time the 
+Strings to act as break lines
+ check box is selected. 
+ Progress is reported in the 
+message window
+. When the DTM is created, a log file opens in the default text editor. The log file is a report containing information about the DTM.
+Close the log file window.
+The DTM file is saved automatically as 
+pit_design1.dtm
+.
+Open 
+pit_design1.dtm
+ in 
+Graphics
+.
+The pit is displayed.
+Note
+: To see all of the steps 
+ performed in this task, run 
+03b_create_dtm_file_based.tcl
+. You 
+ need to click 
+Apply
+ on 
+ any forms presented.
+Creating a boundary string between two DTM surfaces
+You will now create a boundary string at the location where a pit intersects the topography.
+A boundary string file is used for:
+delineating cut and fill material for calculating volumes
+finding the intersection of a fault plane with a surface
+finding where a pit design breaks the natural surface
+There are two methods of creating the boundary string in Surpac: 
+file-based method: In this method, you do not need to display the DTMs. Surpac automatically saves the boundary string to the nominated file. 
+graphics-based method: In this method, you 
+must
+ display the DTMs in 
+Graphics
+. Surpac does not automatically save the boundary string. The boundary string is displayed in its own 
+Graphics
+ layer. If you use the graphics-based method you must save the boundary string to a file after it is generated.
+Task: Create a boundary string – file-based method
+Note
+: To help you understand the purpose, and result, of this task, you will open the DTMs in 
+Graphics
+. However, for the file-based method to work, you do not need to open any files in 
+Graphics
+.
+Click 
+Reset graphics
+.
+Open 
+pit_design1.dtm
+ and 
+topo1.dtm
+ in 
+Graphics
+.
+The pit extends past the natural topography. To determine the volume of the pit, you need to define the boundary where the topography cuts the pit design. You do this by creating a boundary string of the intersection between both DTMs.
+Choose 
+Surfaces > DTM File functions > Line of intersection between two DTMs
+.
+Enter the information as shown, and click 
+Apply
+.
+Open 
+intersection1.str
+ in 
+Graphics
+. 
+The boundary string is displayed.
+Task: Create a boundary string – graphics-based method
+Note
+: When using the graphics-based method you must open the DTMs in 
+Graphics
+. This is because the function uses graphics layers to determine inputs and outputs.
+Click 
+Reset graphics
+.
+Open 
+topo1.dtm
+ and 
+pit_design1.dtm
+ in 
+Graphics
+.
+Choose 
+Surfaces > Clip or intersect DTMs > Line of intersection between DTMs
+.
+Enter the information as shown, and click 
+Apply
+.
+The output is the same result as the file-based function, but it does not automatically save the new string file. To save the line of intersection, use 
+File > Save> string/DTM
+. 
+Calculating cut and fill volume using DTM surfaces
+Task: Calculate cut and fill volumes between two DTMs
+One of the most common uses of DTMs is to calculate volumes. You can use DTM VOLUMES to compute the volume between two DTM surfaces, contained within a boundary string.
+Click 
+Reset graphics
+.
+Choose 
+Surfaces > Volumes > Cut and fill between DTMs
+.
+Enter the information as shown, and click 
+Apply
+.
+Open 
+cfill_volume.not
+.
+The report opens in the default text editor.
+Viewing a solid model
+A 3DM, or solid, is a closed shape that represents a closed structure.
+Task: View a solid model
+Open 
+solid_model.dtm
+ in 
+Graphics
+.
+The solid is displayed.
+Click and drag your mouse to rotate the solid and view the ore body from different angles.
+Creating and validating a solid model
+Task: Create and validate a solid model
+Click
+ Reset graphics
+.
+Open 
+ore1.str
+ in 
+Graphics
+.
+Choose 
+Display > Strings > With string and segment numbers
+.
+Enter the information as shown, and click 
+Apply
+.
+The segments are displayed.
+Note
+: Triangulation uses segment numbers. This means that segment 1 will join to segment 2, segment 2 will join to segment 3, and so on.
+Choose 
+View > Zoom > Out
+.
+On the 
+Tools 
+toolbar, click 
+Box Select Points 
+ .
+Click and drag to create a box around all of the segments.
+Right-click in 
+Graphics
+, and select 
+Select segments
+.
+Right-click in 
+Graphics
+, and select 
+Triangulate
+.
+The 3DM orebody is displayed.
+Next, you will close the two ends of 
+ore1.str
+.
+On the 
+Tools
+ toolbar, select the Orbit tool 
+, and rotate and zoom in 
+Graphics
+ so that you have a clear view of segment 1.1.
+Choose 
+Solids > Triangulate > Extrude and triangulate a segment
+.
+In 
+Graphics
+, select segment 1.1.
+Fill in the 
+Extrude and triangulate a segment
+ form as shown, and click 
+Apply
+.
+When 
+Triangulate end segment
+ is selected, the end of the new trisolation is closed. When 
+Triangulate start segment
+ is cleared, the side of the trisolation facing the main ore body is open. Segment 1.1 is the 'start' segment because it is the segment you selected in 
+Graphics
+.
+Press ESC.
+Rotate and zoom so that you can clearly see segment 1.13.
+Choose 
+Solids > Triangulate > Extrude and triangulate a segment
+.
+In 
+Graphics
+, select segment 1.13.
+In the 
+Extrude and triangulate a segment
+ form, set 
+Distance to interpolation plane
+ to 
+-14
+, and click 
+Apply
+.
+Press ESC.
+When you extruded the solid, two new trisolations were created. To make it a single valid trisolation, you must renumber the new trisolations.
+Choose 
+Solids > Edit trisolation > Renumber
+.
+At the top of the object, click a triangle of the new extruded trisolation.
+Fill in the 
+Renumber an object trisolation
+ form as shown, and click 
+Apply
+.
+At the bottom of the object, click a triangle of the new extruded trisolation.
+Fill in the 
+Renumber an object trisolation
+ form as shown, and click 
+Apply
+.
+Press ESC.
+To validate the solid, choose 
+Solids > Validation > Validate object/trisolation
+.
+Enter the information as shown, and click 
+Apply
+.
+The validation status is written to the 
+message window
+.
+The results are also written to the 
+valid1.not
+ file.
+If you had allowed the solids to remain as three different trisolations, or if the solid was not a single hollow object, the report would show validation errors.
+Choose 
+File > Save > string/DTM
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: To see all of the steps performed in this task, run 
+04a_create_and_validate_solid.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Tip
+: You can also validate your solid using the solids repair functions (
+Solids > Validation > Solids repair
+).
+The 
+Solids Repair
+ panel is displayed. The green check mark 
+ at the top of the panel means that the solid is valid.
+Calculating a volume using a solid model
+Task: Calculate a volume for a solid model
+Click 
+Reset graphics
+.
+Open 
+ore_solid1.dtm
+ in 
+Graphics
+.
+The solid is displayed.
+Choose 
+View > Data view options 
+ > Long section view
+.
+Choose 
+Display > 2D Grid
+.
+Enter the information as shown, and click
+Apply
+.
+Choose
+ View > Zoom > Out
+.
+Choose 
+Solids > Solids tools > Report volume of solids
+.
+Enter the information as shown below, and 
+ then click 
+Apply.
+The report is displayed.
+Note
+: To see all of the steps 
+ performed in this task, run 
+04b_solid_volume.tcl
+. You need to click 
+Apply
+ on 
+ any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

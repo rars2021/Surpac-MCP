@@ -1,0 +1,53 @@
+Intersect horizontal
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Create
+ > 
+Points
+ > 
+At intersection with horizontal plane
+GEOVIA Surpac
+Intersect horizontal
+This function allows you to create points at the intersection of a range of strings with a horizontal plane. You could use this to mark the locations where an ore body or ramp intersects benches.
+The INTERSECT HORIZONTAL function adds the new points to the end of the last segment of the design string. 
+ If the design string number does not exist it is created. 
+ The state of the point mode has no effect on the output of this function. Only strings from the active layer which intersect the plane are selected. 
+To run this function:
+ Choose 
+Create > Points > At intersection with horizontal plane
+, or...
+In the 
+Function Chooser
+, type INTERSECT HORIZONTAL, and press ENTER.
+Fields on the 
+Intersect strings with horizontal plane
+ form
+Field
+Description
+String range
+The range of strings to be intersected with the horizontal plane.
+If you include the design string number in the range of strings to be intersected, an error message is displayed. 
+ You cannot apply the form until the problem is fixed.
+Tip
+: Run DIGITISER NEXT STRING to set the design string to the next available string number.
+Z values of planes
+The elevation (Z values) of the planes with which the strings are to be intersected. You can enter a range. For example, when 
+Z values of planes
+ is set to 
+40;60
+, points are created where the string intersects the elevaltions 40 and 60.
+The 
+Intersect Horizontal
+ function continues until you click 
+Cancel
+.
+Output
+Points are created on the string where it intersects the Z values you specified. Each intersection point is created as the last point on the last segment of the design string. The new points are displayed in 
+Graphics
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

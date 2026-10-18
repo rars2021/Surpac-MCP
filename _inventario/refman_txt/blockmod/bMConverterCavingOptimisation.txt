@@ -1,0 +1,99 @@
+BM Converter: Performance and Optimisation
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Block model
+ > 
+User Defined Reblocking
+ > 
+BM Converter Optimisation
+GEOVIA Surpac
+BM Converter: Performance and Optimisation
+The 
+BM CONVERTER
+ function reblocks the block models and is optimised to handle large datasets efficiently, and can run on the host. A compatible NVIDIA GPU significantly accelerates the function. 
+Handling large models: Out-of-Core (OOC) processing
+For block models that are too large to fit into system memory, the 
+BM CONVERTER
+ uses an Out-of-Core (OOC) technique. This allows for the processing of exceptionally large models by reducing peak memory usage.
+How OOC works?
+The block model is divided into smaller, more manageable units, with each unit corresponding to a model attribute.
+These units are temporarily stored on disk in a compressed format.
+The reblocking engine processes only one unit (attribute) at a time.
+Although the OOC technique involves disk input and output, the process uses smart buffering and compression to minimize performance impact, preventing memory overflows and ensuring smooth execution on either a multi-threaded CPU or a GPU.
+Configuration and settings
+ You can control how the 
+BM CONVERTER
+ function processes data and manages resources using the following options:
+Processing modes
+You can choose between two distinct processing modes depending on your hardware capabilities and the size of your block model.
+Single-pass processing (parallel)
+What it does
+: Reblocks all attributes in a single, simultaneous operation.
+Best for
+: Maximising computational throughput and speed.
+Considerations
+: Requires significantly more memory and CPU/GPU resources. It is best suited for powerful workstations and smaller-scale block models.
+Sequential processing
+What it does
+: Reblocks each attribute one after the other.
+Best for
+: Systems with limited memory or when working with extremely large block models with many attributes.
+Considerations
+: Reduces peak resource usage but increases the total processing time.
+Advanced CUDA (Compute Unified Device Architecture) settings
+Threads per block
+: Tunes GPU performance. Choosing an optimal value is critical; a value that is too high can reduce GPU occupancy or cause register pressure degrading performance.
+Default value: 256
+Valid values: 
+32
+, 
+64
+, 
+128
+, 
+256
+, 
+512
+, 
+1024
+.
+GPU memory management (NVIDIA RELINQUISH MEMORY)
+: Destroys the 
+NVIDIA CUDA (Compute Unified Device Architecture) context, that releases all memory allocated by CUDA on both the GPU (device) and the CPU (host). The EXIT GRAPHICS function also automatically triggers this command.
+Supported NVIDIA GPUs
+You can use the following NVIDIA GPUs for reblocking a block model.
+GeForce
+®
+ Series
+GTX 750 Ti, GTX 750, GTX 950, GTX 960, GTX 970, GTX 980, GTX 980 Ti, GTX 1050, GTX 1050 Ti, GTX 1060, GTX 1070, GTX 1070 Ti, GTX 1080, GTX 1080 Ti, GTX 1650 Ti
+Quadro
+®
+/Professional Series
+K620, K1200, K2200
+M4000, M5000, M6000
+P400, P600, P1000, P2000, P4000, P5000, P6000
+GV100
+RTX 3000, RTX 4000, RTX 5000, RTX 6000, RTX 8000
+RTX 4000 Ada, RTX 4000 SFF Ada, RTX 4500 Ada, RTX 5000 Ada, RTX 6000 Ada
+RTX 4000 Blackwell, RTX 4000 SFF Blackwell, RTX 4500 Blackwell, RTX 5000 Blackwell, RTX 6000 Blackwell
+RTX 5000 Blackwell Max-Q, RTX 6000 Blackwell Max-Q
+RTX Pro 4000 Blackwell, RTX Pro 4500 Blackwell, RTX Pro 5000 Blackwell, RTX Pro 6000 Blackwell
+TITAN
+®
+ Series:
+TITAN V, TITAN RTX
+NVIDIA Data Center
+®
+/AI Series:
+V100, T4, A2, A10, A16, A30, A40, A100
+L4, L40, L40s
+H100, H200, GH200
+GB200, B100, B2002
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

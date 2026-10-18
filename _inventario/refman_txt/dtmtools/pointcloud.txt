@@ -1,0 +1,76 @@
+Point cloud
+Open topic with navigation
+You are here: 
+Modules
+ > 
+Surfaces
+ > 
+Point cloud
+GEOVIA Surpac
+Point cloud
+A point cloud is a collection of coordinates, which defines points in a 3D or 2D space and represents the surface of an object. A point cloud contains spatial data, colour information, and metadata such as elevation or other user defined data. A point cloud is used to generate solids and surfaces.
+Surpac
+ supports various file formats, some of them are text files. Currently, 
+Surpac
+ can read 
+LAZ
+, 
+LAS
+, 
+ASC
+, 
+XYZ
+, and 
+XYZRGB
+ file formats. When these files are loaded for the first time, they are processed into a 
+<filename>_dschache
+ folder with a matching 
+*.DSPC
+ (Surpac Point Cloud) file. After the initial processing has been completed, 
+Surpac
+ loads the point cloud data significantly faster.
+Notes
+:
+After a point cloud is processed, you can work on the point cloud using only the 
+DSPC
+ file and the cache folder. All the point cloud data is imported into this file and folder which enables faster load and render times.
+The various point cloud formats support different properties. For example, if an 
+XYZ
+ file does not contain colour information, it will be rendered in the default colour.
+The point cloud, like other data types such as 
+DTM
+ or 
+STR
+ files, is displayed in the same layer and can be hidden, displayed, removed, and marked as the active layer. 
+ A point cloud can contain tens of millions of points. However, only a subset of points is rendered in 
+Graphics
+ at any one time. This subset represents an appropriate resolution of detail based on the camera position and dimensions of the graphics canvas. As you zoom in and out, more detail (points) is rendered in 
+Graphics
+. You can modify the number of points in 
+Default preferences
+.
+You can select a point cloud using the 
+String/Object/Cloud
+ select tool. When a point cloud is selected, you can view the following properties in the 
+Properties
+ pane:
+Name
+Number of points
+Number of points currently displayed
+Dimensions
+You can use these functions with point clouds for surfaces only in 
+Surpac
+ 64-bit:
+Point cloud mesh
+Point cloud deviation
+Point cloud clean
+Point cloud edit
+Point cloud layers merge
+Point cloud files merge
+Point cloud to a DTM file
+DTM to a point cloud file
+File function point cloud clean
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

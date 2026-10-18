@@ -1,0 +1,118 @@
+VULCAN PLUGINS
+Open topic with navigation
+You are here: 
+Modules
+ > 
+Plugins
+ > 
+Vulcan Plugins
+GEOVIA Surpac
+Vulcan plugins
+Overview
+These plugins support data formats used by Maptek Vulcan™.
+Supported File Types
+The file types that are supported by these plugins are described in the following table.
+FILE TYPE
+EXTENSION
+DATA TYPE
+Design String Database file
+.dgd
+String data
+Triangulation file
+.00t
+3D Object data
+Model files
+.bmf
+Database
+Notes
+:
+Surpac can now open version 8 
+.00t
+ files
+Surpac can now open 'classic' 
+.bmf
+ block models as well as 'extended' 
+.bmf
+ block models
+Method
+The following information describes the method used for reading and saving different file types using the Vulcan plugins.
+Reading
+String Data
+Design databases are loaded in as string data.
+ Layers specified in a design database are not used in Surpac. As a result, all string data is placed in a single Surpac layer.
+ Text objects specified in a design database are displayed as a point in a string with a text style applied. The text associated with the text object is placed in the D1 field of the point. 
+Graphics objects specified in a design database is created in separate strings. If the lines composing a graphics object are not connected, multiple segments are created. 
+String IDs are assigned based on the order in which objects appear in the file.
+3D Object Data
+All triangulation data is loaded in as 3D Object Data. The plug-in reads each Vulcan triangle in as a triangle into one trisolation of triobject 1.
+Models
+You can drag-and-drop Vulcan block models into Surpac. 
+Saving
+String Data
+String data is saved to design database files using the Vulcan plugins.
+Design database objects are saved to a single layer in the file with the name of "Lyr(0)". 
+A text object is created from a point with a text style applied to it. Text objects are named "TObj(
+index
+)", where 
+index
+ corresponds to the index of the text object in the file. 
+A graphics object is created from a segment containing multiple points. Graphics objects are named "GObj(
+index
+)", where 
+index
+ corresponds to the index of the graphics object in the file. 
+Note
+: If a string has multiple points, and a text style applied to it, then a graphics object will be created for every segment in the string and a text object will be created for every point.
+3D Object Data
+All 3D object data is saved to triangulation files. Every triangle is written as a Vulcan triangle in the file.
+Models
+You can save a Vulcan block model in Datamine Block Model format (
+.dm
+), or as a Free Block Model (
+.fbm
+) file. If the Vulcan block model is marked as 'regularized', you can save it as a Surpac block model.
+Block Model Rotation
+Rotation is defined differently for Maptek Vulcan block models and Surpac block models.
+ Vulcan block models:
+Use the rotation of the block model X axis around the origin point. 
+Use a bearing that is 0° towards East (the direction of the X axis). 
+With no rotation have a bearing of 90°. 
+Surpac block models:
+Use the rotation of the block model Y axis around the origin point. 
+Use a bearing that is 0° towards North (the direction of the Y axis).
+With no rotation have a bearing of 0°. 
+Attribute
+Vulcan Block Model
+Surpac Block Model
+Bearing
+The absolute bearing of the X axis around the Z axis.
+The absolute bearing of the Y axis around the Z axis.
+Plunge
+The relative rotation of the X axis around the Y axis.
+ The relative rotation of the X axis around the Y axis.
+Dip
+The relative rotation of the Y axis around the X axis.
+The relative rotation of the Y axis around the X axis.
+Rotation
+Clockwise.
+Clockwise.
+Configuration
+There is no specific configuration for the Vulcan plugins.
+Vulcan plugins have an associated default styles file named 
+vulcan.ssi/mst
+, saved in SSI_STYLES. You can use Surpac's style editing tools to configure this file.
+Messages
+The Vulcan plugins do not provide messages to the message window.
+Limitations
+3D object data created in Surpac can contain objects with multiple object and trisolation numbers. However, when this is saved to a Vulcan file, the data is combined into one Vulcan triangulation 
+without 
+specific object and trisolation IDs. As a result, when Vulcan triangulation data is read back into Surpac, all data will have the same object and trisolation number (that is, one). This applies to both data created in Surpac and data created in Vulcan.
+Tip
+: To create Vulcan Triangulation data that contains multiple object numbers, you must create each 3D object in a different layer in Surpac and save each object to a different Vulcan file.
+Free Block Models can have attribute names that use up to eight characters. If the name of an attribute in a Vulcan file is more than eight characters long, it will be truncated when it is saved as an 
+.fbm
+ file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

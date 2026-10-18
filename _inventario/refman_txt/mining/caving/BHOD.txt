@@ -1,0 +1,253 @@
+Best Height Of Draw
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Block Caving
+ > 
+Best Height Of Draw
+GEOVIA Surpac
+Best Height Of Draw
+You can use this command to create the best height of drawing the materials from the draw points, in the block caving area. Also, you can view the output BHOD file in the 
+Graphics
+ window for the specific draw point attributes that you define in the form.
+To run this function
+: Choose 
+Caving
+ > 
+Block Caving
+ > 
+Best height of draw BHOD
+ , or...
+In the 
+Function Chooser
+, type BHOD OPEN, and press ENTER.
+Fields on the 
+Best height of draw
+ form
+Field
+Description
+Project input
+Project name
+The name of the input project file to use for generating the BHOD file.
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Slice file
+The input block model that represents the location of mineralization.
+Draw points
+The name of the input draw points 
+.sdm
+ file to use for generating the BHOD file.
+Description
+The description of the project that contains various scenarios.
+Start
+Start
+Click the button to start creating the BHOD 
+.sdm
+ file using the inputs you enter in the 
+Project input
+ section and the 
+Caving advanced profile
+ form using the 
+Advanced profile
+ button.
+Advanced profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the default values for the BHOD profile.
+Selection toolbar
+You can select one or more draw points with this function by clicking and dragging a box to encompass the data. You can then delete the data with the Delete key on your keyboard, or right-click, and choose an option from a pop-up menu. 
+Grade list
+Opens the 
+Caving grade list
+ form. You can add or select grades when you switch between projects. 
+Excel maps
+Click the button to export the BHOD results to the 
+.xlsx
+ file. The excel file displays information related to the best height of draw for each draw point, in the form of a map. 
+Excel reports
+Click the button to export the BHOD results to the 
+.xlsx
+ file. The excel file displays the best height of draw related information for each draw point in the block model, in the form of columns and rows with headers for each attribute.
+Display
+Surfaces
+Click to display the surface layer, representing the footprint area, along with draw points.
+Column
+Click to display the columns, representing the best height of draw, from each draw points.
+Total information
+Click to display the attribute information about all the grade elements in the 
+Message window
+.
+Draw points
+Click to view the draw points in the caving footprint area.
+Other information
+Click to view the information for the grade elements, available for the best height of draw, in the 
+Message window
+.
+Sizes
+Displays the size of each draw points. The size represents the amount of material that can be drawn through the draw points. The greater the size of the draw point, the greater is the best height of draw and the smaller the size of the draw point, the lesser the best height of draw.
+Others
+Refresh
+Use the button to refresh any changes to the data in the 
+Graphics
+ window.
+Use these draw points
+Use the list to select the criteria of draw points that you want to retain in the output file. Only the draw points that match the criteria in the options below are generated in the output file:
+Displayed: Select the option to retain all the draw points displayed in the 
+Graphics
+ window.
+Selected: Select the option to retain only the draw points that you select in the 
+Graphics
+ window using the 
+data-centric tools
+ such as 
+Box selection tool
+ and 
+Polygon selection tool
+.
+Tip
+: : When you have not selected any draw points, you can select the 
+Selected
+ option, select draw points using the data-centric tools and then use the 
+Refresh
+ button to update the draw points selection in the 
+Graphics
+ window.
+Positive dollar: Select the option to retain only the draw points that have positive dollar values.
+Positive HOD: Select the option to retain only the draw points that have positive height of draw values.
+Displayed but not selected: Select the option to retain only the draw points that you do not select in the 
+Graphics
+ window using the data-centric tools.
+Economic profile model
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the economic parameters for best height of draw depending upon the materials collected by each draw cone. 
+Update dollar model
+Updates the slice file dollar values using the information in the economic profile.
+Risk analysis
+You can use the button to analyze the optimal BHOD results to reflect geotechnical and other risk realities which often prevent draw points from being mined to 100% maturity. 
+Settings
+Displays the general settings information for the best height of draw.
+Buttons on the 
+BHOD
+ form
+Button
+Description
+Validate
+Validates the mandatory inputs that you have provided on this form.
+Save
+Saves the values in the 
+.xml
+ file.
+Run
+Initializes and runs the BHOD OPEN function. Also, validates and saves the values in the 
+Best height of draw
+ form.
+Cancel
+Closes this form.
+Columns on the 
+Caving advanced profile
+ form
+Column
+Description
+Active
+Selected: The advanced profile setting is applied.
+Cleared: The advanced profile setting is not applied.
+Name
+The name of the attribute imported from the profile that is already defined for the BHOD function.
+Value
+The value for the attribute.
+Comment
+The description of the attribute that is defined for a profile.
+Fields on the 
+Caving advanced profile
+ form using the 
+Economic profile
+ button
+ Fields
+ Description
+MCOST 
+ Defines the mining cost per ton if not already defined in the dollar value block model (keyword DOLLAR).
+CUTDOL
+The cutoff value for the height of the column of material above the draw point which you want to extract.
+Add grade elements below
+The grade elements are entered in the rows below and their revenue factors are entered in the 
+Description
+ field.
+Cu
+Enter the revenue factor for Cu element (here) or any other grade element you define in the field. The revenue factor is calculated as dollar per ton. You include the metallurgy recoveries such as mining, processing, and so on when calculating the revenue factor for an element. 
+Note
+: When you define NSR grade element in the field, enter a revenue factor value 1 in the 
+Description
+ field. NSR models contain the Net Smelter Return (NSR) values which is the net revenue that the owner of a mining property receives from the sale of the mines metal or non-metal products leaving the transportation and refining costs.
+ Fields on the 
+Caving advanced profile
+ form using the 
+Advanced profile
+ button
+ Fields
+ Description
+WORK_MFB
+ The working directory for creating the output BHOD file.
+NAME_MFB
+The name for the bucket which, when registered provides the link between BHOD and the production scheduler. The bucket is a reference to the description fields in the input 
+.sdm
+ draw points file.
+HOD_MAX
+Defines the maximum Height Of Draw (HOD). HMAX is the maximum height of the column of material above the draw point which you want to extract.
+HOD_MIN
+ Defines the minimum height of draw (HOD). HOD_MIN is the minimum height of the column of material above the draw point which you want to extract.
+!LOADH
+LIMIT
+The name of the bucket which contains the maximum limit of values for the best height of draw, for each draw point.
+!LOADH
+MIN
+The name of the bucket which contains the minimum limit of values for the best height of draw, for each draw point.
+!TIN_TRIM
+The value for trimming any long edges, from the surface triangulation. If the value is too small, the surface might break up. If the value is too large, the surface may not look good for non-convex shaped footprints.
+DELH
+The difference between the HOD of a draw point and the average HOD of the neighboring draw points. 
+!RISK_CYCLES
+The number of risk cycles to analyze the optimal BHOD results to reflect geotechnical and other risk realities which often prevent draw points from being mined to 100% maturity. The value is generally between one to 200.
+!RISK_INPUT
+This is the name of the excel input sheet for risk analysis. The excel sheet contains a list of polygons and related attributes.
+!RISK_PLOT_SAVE
+The value for the PLOTS folder where you save the draw point information after every risk analysis cycle. Draw points display is updated after every risk analysis cycle and you can save the related draw point file in the PLOTS folder. The four values of PLOTS folder are 0, 1, 2, and 3 which refer to saving the draw points file in format 
+.off
+, 
+.jpg
+, 
+.png
+, and 
+.bmp
+ respectively.
+!RISK_NAME_MFB
+The name of the excel sheet where you want to save the risk analysis results.
+!TONS_MAX
+The maximum tonnes of materials that can be produced per year following the schedule.
+!DIL_COST
+The cost of dilution of the grade elements in the mixing horizon.
+!DIL_SHUT
+The shut off-value for incremental dilution of the grade elements, in the mixing horizon.
+!DIL_GRADE
+The grade element value which references the dilution attribute of the grade elements, in the mixing horizon.
+!VAL_SHUT
+Enter 0 to shut off the dilution of the grade elements when the DIL_GRADE value gets very high. 
+!VAL_CUM
+Enter 0 to shut off the dilution of the grade elements, when dilution reaches the cumulative value for the BHOD column. The entire draw point material does not contribute towards the dilution material but only a certain fraction of the draw point material.
+VAL_GRADE
+Enter 0 to shut off the dilution of the grade elements, when it mixes a specific grade element.
+!VMINING
+The vertical mining rate for the block model.
+!RATE
+Rate applied to the total cost of mining in order to discount the value of future benefits and costs to the present mining cost.
+!DEV_COST
+The cost per square meter for developing new draw points.
+!LABEL_MAP
+Activates the LABEL_MAP option which is useful if you have many grade elements and rock types and wish to work with local tons and grades per rock type.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

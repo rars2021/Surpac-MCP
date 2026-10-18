@@ -1,0 +1,136 @@
+SclGetType
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+Object Manipulation
+ > 
+SclGetType
+GEOVIA Surpac
+SclGetType
+Overview
+Each Scl object handle refers to an object of a specific type. For programming using Scl may require the script author to be able to determine what type 
+ of object an Scl handle refers to. 
+This command returns a text string to describe the type of Scl object that the scl handle variable refers to.
+Synopsis
+$ObjectHandle SclGetType 
+Description
+Return the type of Scl object, as a character string, that the Scl object handle variable points to. 
+Arguments
+ObjectHandle
+The variable ObjectHandle must contain an Scl object handle. The table below shows the character strings that are returned to describe the Scl object type for each of the Scl objects that exist. 
+Scl object type
+Value returned by SclGetType
+Description
+Point
+point
+A point in a segment
+Segment
+segment
+A segment in a string
+String
+string
+A string in a Swa
+Swa
+swa
+A Swa
+Triangle
+triangle
+A triangle in a trisolation
+Trisolation
+trisolation
+A trisolation in a triobject
+Triobject
+triobject
+A triobject in a Swa
+Viewport
+viewport
+A viewport
+Range
+range
+A range created using 
+SclRangeExpand
+Iterator
+iterator
+An iterator created using 
+SclIterateFirst
+Guido
+guido
+A Guido form created using 
+SclCreateGuidoForm
+Database
+database
+A database
+Table
+table
+A table in a database
+Column
+column
+A column in a database table
+Delete
+delete
+A database table delete operation
+Insert
+insert
+A database table insert operation
+InsertUpdate
+insertupdate
+A database table insert/update operation
+Query
+query
+A database table query operation
+Row
+row
+A row handle for a database table query operation
+Update
+update
+A database table update operation
+Returns
+A character string to describe the type of Scl object handle is stored in the ObjectHandle variable. 
+Examples
+#
+# This example selects a point and then climbs the hierarchy all the
+# way to the SWA object level displaying the scl type for each successive
+# object
+#
+# Execute this script after a string file has been loaded into a
+# graphics layer
+set status [SclSelectPoint PointHandle "Select a point" layer string_id segment_no point_no x y z desc ]
+if {$status == $SCL_OK} {
+ puts "Selected point ID = [$PointHandle SclGetId], Scl object type = [$PointHandle SclGetType]"
+ $PointHandle SclGetParent SegmentHandle
+ puts "Selected segment ID = [$SegmentHandle SclGetId], Scl object type = [$SegmentHandle SclGetType]"
+ $SegmentHandle SclGetParent StringHandle
+ puts "Selected string Id = [$StringHandle SclGetId], Scl object type = [$StringHandle SclGetType]"
+ $StringHandle SclGetParent SwaHandle
+ puts "Selected Swa Id = [$SwaHandle SclGetId], Scl object type = [$PointHandle SclGetType]"
+} else {
+ puts "Cancel was pressed"
+}
+#
+# This example selects a triangle and then climbs the hierarchy all the
+# way to the SWA object level displaying scl type for each successive object
+#
+# Execute this script after a DTM file has been loaded into a
+# graphics layer
+#
+set status [SclSelectTriangle TriangleHandle "Select a triangle" layer triobject_no trisolation_no triangle_no]
+if {$status == $SCL_OK} {
+ puts "Selected triangle Id = [$TriangleHandle SclGetId], Scl object type = [$TriangleHandle SclGetType]"
+ $TriangleHandle SclGetParent TrisolationHandle
+ puts "Selected trisolation Id = [$TrisolationHandle SclGetId], Scl object type = [$TrisolationHandle SclGetType]"
+ $TrisolationHandle SclGetParent TriobjectHandle
+ puts "Selected triobject Id = [$TriobjectHandle SclGetId], Scl object type = [$TriobjectHandle SclGetType]"
+ $TriobjectHandle SclGetParent SwaHandle
+ puts "Selected Swa Id = [$SwaHandle SclGetId], Scl object type = [$SwaHandle SclGetType]"
+} else {
+ puts "Cancel was pressed"
+}
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

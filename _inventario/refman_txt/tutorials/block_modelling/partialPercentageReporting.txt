@@ -1,0 +1,160 @@
+Partial Percentage Reporting
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Block Modelling
+ > 
+Block modelling tutorial
+ > 
+Task: Report partial percent using geometric grouping in the block model report
+GEOVIA Surpac
+Partial percentage reporting
+The traditional constraints functions test all blocks to check whether they are inside or outside the constraint using the position of the centroid. This test is done on the minimum size blocks in the model (sub-blocks).
+Occasionally, the centroid is outside the constraint, yet a significant part of the block is still inside the constraint (as shown in figure A). Usually, this is not a significant issue - the blocks in question are at the minimum block size, some blocks are inside and some are outside, and so the model evens itself up. However, for some reporting, such as volume reconciliation, this is not accurate enough.
+The partial percentage function tests these inconclusive blocks and determines a fractional value between 0 and 1 that is proportion of the block that is inside the constraint. For example, 0 means that the block is totally out of the constraint, 1 is totally in and 0.2 is 20% inside (figure B). These values are stored in a specified attribute. 
+How the percentage is calculated is very simple. With traditional constraints, the model is sub-blocked down to the minimum block size, and then the inside/outside test is performed on the block centroid. The partial percentage calculation takes it further. Rather than stopping at the minimum block size, this function will sub-block further, depending on the precision factor that you enter. The higher the precision factor, the more times the block is sub-blocked beyond the minimum block size.
+The function then performs the standard constraint on these smaller blocks, and counts the ones that are inside and outside the constraint. This count becomes the percentage. The percentage is always stored in the block at minimum block size. So it becomes a trade-off. 
+The higher the precision factor, the more precise the partial percentage calculation. However, many more blocks are created for the higher precision factors, and so the function will be slower. For example, a percentage calculation with a precision factor of 5 will create 4096 times the number of blocks than a calculation at precision 1. 
+Performing partial percentage calculations on underground models can be very time consuming because you need to create an attribute and run the partial percentage function for each stope in the model. An alternative way to determine partial percentage volume is to use the geometric grouping function in the block model report. The partial percentage volumes, for each location, are then generated in the report. However, the percentage value for each block is not stored as an attribute in the blocks of your model.
+Partial percent reporting from the block model report
+Task: Report partial percent using geometric grouping in the block model report
+Connect to 
+training2.mdl
+.
+Choose 
+Block model > Report
+.
+The 
+Block model report format file
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+The 
+Block model report
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+The report opens.
+Note
+: Because you specified a new attribute for partial percentage (
+pp_bmr
+), that attribute is automatically created and filled with values throughout the block model.
+Choose 
+Block model > Save
+.
+Choose 
+Block model > Close
+.
+Note
+: To see all of the steps performed in this task, run 
+_08a_partial_percentages_report.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Simple partial percent reporting
+Task: Create partial percentage report
+First you will create a solid of an ore body.
+Open 
+training2.mdl
+.
+Append 
+bif1.dtm
+, 
+qpy1.dtm
+, 
+sand1.dtm
+ into 
+Graphics
+.
+Note
+: You append DTMs to a layer by holding down the CTRL key while dragging and dropping the DTMs into 
+Graphics
+.
+The DTMs are displayed.
+Choose 
+File > Save > string/DTM
+.
+Enter the information as shown, and click 
+Apply
+ to save the results to 
+orebody1.dtm
+.
+If you are prompted to overwrite an existing 
+orebody1.dtm
+, choose 
+Yes
+.
+Choose 
+Attributes > New
+ to create a new attribute to store the partial percentage value.
+Enter the information as shown, and click 
+Apply
+.
+You will now give the new block attribute a value based on its position relative to the ore body.
+Choose 
+Estimation > Partial Percentage
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: It is possible to use a string, DTM surface, 3D model or several other options for 
+Constraint to apply
+.
+The results are a partial percentage volume calculation for the blocks along the edge of the ore body.
+The precision option determines how many times the block will be split into smaller blocks for testing, to see if it is in or out of the constraint. As an example, a precision of 2 splits the block into two parts in each direction, almost as if it were sub-blocking, and then tests these smaller blocks against the DTM surface. A precision of 3 splits the blocks 3 times in each direction. The larger the precision value the longer the process will take.
+Saving a partial percentage result to a file allows it to be used again without the need to run the estimation function. It also allows for several variables to be filled at one time.
+Once completed, a report can be generated to give the volume in the ore body. This is done by using the partial attribute as a weighting attribute.
+You will now generate two reports to see the difference, once without making use of the partial attribute, and then a second time using the partial attribute as a weighting field.
+Select 
+Block model > Report
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+This generates a report for the volume without making use of the partially-filled blocks.
+Enter the information as shown, and click 
+Apply
+.
+Surpac generates the report, and displays it.
+Choose 
+Block model > Report
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: Make sure that this time you select the 
+Keep blocks partially in the constraint
+ check box.
+The report is displayed.
+You should see that the difference between the two reports in terms of volume is about 1.1%, and in terms of the gold content, 8% of the grade. If the blocks were larger (for example 20x20x20) partial percentages would show 
+a greater effect on the result.
+Choose 
+Block model > Save
+.
+Choose 
+Block model > Close
+.
+Note
+: To see all of the steps performed in this task, run 
+_08b_partial_percentages.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

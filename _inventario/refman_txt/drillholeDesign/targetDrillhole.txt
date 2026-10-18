@@ -1,0 +1,212 @@
+Target Drillhole
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Drillhole Design
+ > 
+Target Drillhole
+GEOVIA Surpac
+Target Drillhole
+You can use this form to:
+clip drillholes
+ above or below the specified elevation value
+where the drillhole intersects the surface or solid
+extend the toe point of drillholes
+up to the selected surface
+up to the entry or exit point of a solid
+You can clip drillholes where drillholes intersect the surface or solid. For intersecting solids, you can clip drillholes where drillholes enter into or exits from a solid.
+You can extend drillholes from the last point of the drillhole segment, that is, the toe point of the drillhole, to the selected surface or up to the entry or exit from a solid. Drillholes with single survey or multiple survey information contain two or more points in drillhole segments or one or more intervals, respectively. For extension, the last drillhole segment survey is the most likely direction of intersection with a solid or surface.
+Note
+: You cannot extend drillholes to a solid or surface, infinitely. The maximum length of extension is twice the length of a drillhole.
+You can only extend drillholes that have not been intersected by a solid or surface or when the drillholes have already intersected the solid at the entry point. You can extend drillholes 
+that have already intersected the solid at the entry point to where the drillholes exit the solid.
+You can choose the triobject or trisolation id option for clipping and extending of a drillhole by triangulation on the selected solid geometry.
+Prerequisites:
+A single or multiple drillholes are created and available in the drillhole layer.
+To run this function:
+ Choose 
+Design
+ > 
+Drillhole Design
+ > 
+Target Drillhole
+ or 
+In the 
+Function Chooser
+, type TARGET DRILLHOLE, and press ENTER.
+Fields on the 
+Target drill hole parameters
+ form
+Field
+Description
+ Clipping/Extending 
+Clip holes
+: The drillholes are clipped at the intersection to the surface or solid, or according to the selected elevation.
+Extend holes
+: The toe point of drillholes are extended up to the selected surface, or the entry or exit point of the solid.
+Clip holes
+Clip holes to
+Elevation
+: The drillholes are clipped above or below the specified elevation.
+Triangulation
+: The drillholes are clipped at the intersection to the surface or solid.
+Note
+: This section is available only when you select 
+Clip holes
+.
+Elevation
+Elevation
+The elevation value where you want to clip drillholes above or below the specified elevation.
+Note
+: This section is available only when you select 
+Clip holes
+ and then 
+Elevation
+.
+Clip
+Above
+: The drillhole is clipped above the specified 
+elevation
+.
+Below
+: The drillhole is clipped below the specified 
+elevation
+.
+Note
+: This section is available only when you select 
+Clip holes
+ and then 
+Elevation
+.
+Triangulation
+Clip holes with
+The target solid or surface to clip the drillholes. Options are:
+Solid
+Surface
+Note
+: This list is available only when you select 
+Clip holes
+ and then 
+Triangulation
+.
+Triangulation file
+ The triangulation file that contains the target.
+The clipping is done on the selected geometry.
+Note
+: This field is available only when you select 
+Clip holes
+ and then 
+Triangulation
+.
+Clip where holes`
+The triangulation target for clipping drillholes, where drillholes enter into or exit from solid. Options are:
+Enter the solid
+Exit the solid
+Enter the solid
+ is the intersection point where the drillhole enters the solid. If the collar (entry point) of the drillhole is inside the solid and the target for clipping is 
+Enter the solid
+, the drillhole is not clipped.
+Exit the solid
+ is the intersection point where the drillhole exits the solid. If the toe (last point) of the drillhole is inside the solid and the target for clipping is 
+Exit the solid
+, the drillhole is not clipped.
+Note
+: This list is available only when you select:
+Clip holes
+ and then 
+Triangulation
+Solid
+ for 
+Clip holes with
+.
+Note
+: This field is available only when you select 
+Clip holes
+ and then 
+Triangulation
+.
+Object ID
+The object number for processing.
+Note
+: This field is available only when you select 
+Clip holes
+ and then 
+Triangulation
+.
+Trisolation ID
+The trisolation number for processing.
+Note
+: This field is available only when you select 
+Clip holes
+ and then 
+Triangulation
+.
+Extend holes
+Extend holes with
+The target solid or surface for extending the drillholes. Options are:
+Solid
+Surface
+For extension, the last drillhole segment survey is used as the direction of intersection with the solid or surface. The maximum length of the extension is twice the length of the drillhole.
+Only drillholes that are not intersected by a solid or surface are extended.
+Note
+: This field is available only when you select 
+Extend holes
+.
+Location
+The path to the triangulation file.
+The extending is done on the selected geometry.
+Note
+: This field is available only when you select 
+Extend holes
+.
+Extend where holes
+The target for extending drillholes, where drillholes enter into or exit from the solid or surface. Options are:
+Enter the solid
+Exit the solid
+Note
+: This list is available only when you select:
+Extend holes
+Solid
+ for 
+Extend holes with
+.
+Object ID
+ The object number for processing.
+Note
+: This field is available only when you select 
+Extend holes
+.
+Trisolation ID
+The trisolation number for processing.
+Note
+: This field is available only when you select 
+Extend holes
+.
+Rescale display
+Selected: The current view in 
+Graphics
+ is rescaled to fit all of the data after a drillhole is created.
+Cleared: The current view in 
+Graphics
+ remains unchanged.
+Note
+: By default, the check box is cleared.
+Output
+One or more drillholes are clipped or extended in the drillhole layer.
+Messages
+Message
+Description
+Invalid solid file
+The file selected is invalid. Select a valid solid file.
+Invalid surface file
+The file selected is invalid. Select a valid surface file.
+See also
+Create drillholes
+Upload drillholes to database
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

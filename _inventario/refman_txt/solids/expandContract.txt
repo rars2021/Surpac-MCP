@@ -1,0 +1,90 @@
+Expand/Contract solid
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Mesh tools
+ > 
+Expand/Contract
+GEOVIA Surpac
+Expand/Contract Object
+You can use this function to expand or contract an object by a set distance. You can use this function to create a dilution skin around an ore solid. You can also use the slight smoothing effect of this function to remove small geometric irregularities in Cavity Monitoring System (CMS) solids.
+To run this function:
+ Choose 
+Solids > Mesh tools > Expand/Contract
+, or...
+In the 
+Function Chooser
+, type MESH SOLIDS EXPAND, and press ENTER.
+To run this function:
+ Choose 
+Solids > Mesh tools > Expand/Contract
+.
+Fields in the 
+Expand/Contract Object
+ form
+Field
+Description
+Selected objects
+Active layer
+Display only. The current active layer that contains the solid.
+Object Range
+The objects that you want to expand. If you leave this field blank, all objects in the active layer are expanded or contracted.
+Trisolation Range
+The trisolations of the object that you want to expand. If you leave this field blank, all trisolations in the active layer are expanded or contracted.
+Select button
+Allows you to select the objects and trisolations that you want to expand or contract in 
+Graphics
+.
+Settings
+Expansion distance
+The value by which you want to expand or contract the solid. Positive values expand the solid. Negative values contract the solid.
+Voxel calculation method
+The methods to calculate the degree of accuracy between the shape of the solid being expanded or contracted and the new solid. Choose the calculation method from the following:
+Automatic
+: Lets you specify an accuracy value within a predefined range from one to ten using the 
+Precision
+ slider. A warning message is displayed if precision is higher than seven. The warning message is: 
+Choosing a precision higher than 7 to expand solids results in a longer processing time and consumes more memory.
+ The voxel size calculated for the chosen precision value, for a specific data in 
+Graphics
+, is displayed in the 
+Message window
+.
+Manual
+: Lets you manually enter the voxel size in the 
+Voxel size
+ field. The default voxel size value corresponds to the value on the 
+Precision
+ slider, for a specific data in the 
+Graphics
+.
+Precision
+The degree of accuracy between the shape of the solid being expanded or contracted and the new solid. The more precise the expansion or contraction, the greater the number of triangles in the new solid.
+Note
+: The higher the precision, the more time and memory is used for the expansion.
+Voxel size
+Lets you define the voxel size of a solid. A voxel is the 3-D analogue of a pixel. Voxel size affects the precision value of a solid. The higher the voxel size, the lower the precision and vice versa.
+Output
+Overwrite existing objects
+The expanded or contracted solid replaces the original solid in the layer.
+New layer
+The expanded or contracted solid is created in a new layer. If you select this option, you must type a name for the new layer.
+Simplify results
+Selected: The number of triangles in the new solid is reduced. The position of the slider determines the degree to which the triangle number is reduced. 
+Min 
+removes the least triangles, 
+Max 
+removes the most triangles.
+Cleared: The number of triangles in the solid is not reduced.
+Output
+The expanded, or contracted, solid is displayed either in the current layer, or in a new layer.
+Troubleshooting
+Solids with triangles that face inwards can cause undesirable results when they are expanded or contracted. To avoid this problem, use valid solids, in which all of the triangles face outward.
+The precision value that best suits an expansion or contraction depends on the nature of the solid you are modifying. For example, thick solids give a better result with a different precision value to thin solids. To get a good result, start with the default precision value. If the solid created is too blocky, contains holes, or you are not happy with its shape, increase the precision value. If you are satisfied with the shape but the new solid contains too many triangles, decrease the precision value.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

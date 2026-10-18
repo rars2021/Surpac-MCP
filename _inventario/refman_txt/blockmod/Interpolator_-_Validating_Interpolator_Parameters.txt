@@ -1,0 +1,47 @@
+Interpolator - Validating Interpolator Parameters
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Interpolator
+ > 
+Validate
+GEOVIA Surpac
+Validating Interpolator Parameters
+To run this function:
+ Choose 
+Block model > Interpolator > Validate
+Input File
+Enter the name of the 
+.ipar
+ file that was created during setup
+Click 
+Apply
+ to commence the Interpolator validation process. 
+ Interpolator performs a range of checks to ensure that the various files used in the estimation process all exist. 
+ A spreadsheet file is created to summarise the results of the validation process. 
+An example is shown below:
+The validation report list the names of the various input string files, block model constraint files, block models fields and whether the first, second and third estimation passes are being performed. 
+ The validation results for each run are represented by 2 rows in the spreadsheet. 
+ The first row, labelled 
+DATA
+ lists the names of the various files and fields. 
+ The second row labelled 
+EXIST
+ includes values to indicate the validation status of the various data items.
+Validation status values that may be found are:
+Y
+ – Indicates the data file or attribute exists
+N
+ – Indicates the data file or attribute doesn’t exist
+NA
+ – Indicates the data file or attribute is not applicable.
+For the 
+Description Field
+ validation the number of Non Zero sample points are reported.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

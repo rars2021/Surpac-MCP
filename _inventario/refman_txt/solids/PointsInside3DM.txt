@@ -1,0 +1,76 @@
+Points inside / outside 3DM file
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Solids tools
+ > 
+Points inside / outside a solid
+GEOVIA Surpac
+Points inside / outside 3DM file
+This function allows you to select or tag the points of a string file that are inside or outside a 3DM.
+To run this function:
+ Choose 
+Solids > Solids tools > Points inside / outside a solid
+, or...
+In the 
+Function Chooser
+, type POINTS INSIDE / OUTSIDE 3DM FILE, and press ENTER.
+ Fields on the 
+Select / tag points inside / outside an object
+ form.
+The 3DM file
+File name
+Enter the name of the 3DM file to use to select or tag the points in a string file. You can select a 
+.dtm
+ or 
+.sdm
+ file in this field.
+Object range
+Enter the range of objects to process. To process all objects in the file, leave the range blank. The objects must be validated & closed.
+Trisolation range
+Enter the range of trisolations to process. 
+ To process all trisolations, leave the range blank. 
+ The trisolations must be valid.
+The string files to be processed
+File name
+Enter the name of the string file that contains the points to be selected or tagged.
+String range
+Enter the range of strings to process. 
+ To process all strings in the file, leave the range blank.
+Define the output file to be created
+File name
+Enter the name of the string file to be created from the results of this function. You can specify the output file extension in this field, if you do not specify the output data type, the output is generated as per the default extension defined in the 
+Customise
+ > 
+Plugin preferences
+ > 
+Plugin Defaults
+ form.
+Select data
+Inside
+ - The points that are inside or on the surface of the objects/trisolations used are selected or tagged in the result file.
+Outside
+ - The points that are outside the objects/trisolations used are selected or tagged in the result file.
+Operation
+Select
+ - The result file contains only those points inside, or outside, the selected objects defined by the 
+Select data
+ option described above.
+Tag
+ - The result file contains all the points, but only those points that satisfy the inside/outside test will have the specified value written to the designated description field.
+Description field
+The description field where the tag value is writen.
+Value to assign
+The tag value that is written to the designated description field.
+Flush the D-field
+Selected
+ - The existing values in the specified D-field are removed.
+Cleared
+ - The existing values in the specified D-field remain.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,93 @@
+Point cloud classification
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Classification
+GEOVIA Surpac
+Point cloud classification
+You can use this function to add or update classification to a selected group of points in a 
+ cached point cloud. These classifications can then be used to selectively display or mesh the cloud.
+Prerequisites:
+In 
+Graphics
+, you must load point cloud data that you want to classify.
+Note
+: The point cloud file must be in the active layer.
+To run this function:
+ Choose 
+Surfaces > Mesh tools > Point cloud classification
+, or 
+Solids > Mesh tools > Point cloud classification
+Point cloud > Classification
+In the 
+Function Chooser
+, type CLOUD CLASSIFICATION, and press ENTER
+Fields on the 
+Point cloud classification
+ form:
+Field
+Description
+Input
+Cloud layer
+The active layer in which the point cloud file is available.
+Classification settings
+Projection plane
+The plane on which the surface will be created by classifying the selected points of the point cloud. The available options are:
+XY
+YZ
+ZX
+Selection region
+The area of data on your screen that you want to constrain. Use this option to manually constrain the selected region by applying the classification type to the layer. You can select a region by defining a window and either digitizing a closed polygon, or selecting an existing closed segment.
+The available regions you can classify are:
+Screen extents
+: The points (in a point cloud) within the current screen extents which will be classified.
+Selection window
+: The selected subset (area) of a point cloud will be classified. You can use this option in 
+Plan
+, 
+Section
+, or 
+Long section
+ view.
+Layer
+: The point cloud in the current layer will be classified.
+Digitise a polygon
+: The points (in a point cloud) within a closed polygon, which is digitised in the selected area will be classified.
+Select an existing segment
+: The points (in a point cloud) within an existing closed segment, which is defined in the area of interest will be classified.
+Select an existing string
+: The points (in a point cloud) within an existing closed string, which is defined in the area of interest will be classified.
+Note
+: The 
+Digitise a polygon
+, 
+Select an existing segment
+, and 
+Select an existing string
+ options are available only when the 
+XY
+ option is selected in the 
+Projection plane
+ list.
+Classification types
+Select to apply the classification type to the selected group of points.
+Note
+: When you display point cloud data, you can use classification type to customise the type of data displayed. However, the functionality slows performance, so the default setting is off.
+Output
+A group of classified points from the point cloud data is created in the output layer. The following details are displayed in the message window:
+Messages
+Message
+Description
+No point cloud in the active layer to process
+A point cloud file was not in the active layer.
+The selected string is not closed
+The selected string was not closed.
+Classification meta data with the type <classification type> has been successfully updated in the cache folder.
+File successfully classified in selected classification type.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

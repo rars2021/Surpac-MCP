@@ -1,0 +1,260 @@
+Designing a Blast Pattern Using RMC Polygons
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Drill and Blast
+ > 
+Drill and Blast Tutorial
+ > 
+Task: Design a blast pattern using manual spacing and burden
+GEOVIA Surpac
+Designing blast patterns using manual spacing and burden
+Task: Design a blast pattern using manual spacing and burden
+Open 
+bench960_950.str
+ in 
+Graphics
+.
+You will design a blast pattern for the upper bench in the pit pickup, and align it with one section of the “free face”.
+Choose 
+Blast Design > Create blast pattern
+.
+You are prompted to 
+"Select area for blasting holes"
+. In this case, you will select an area larger than you wish to blast and then trim the blast.
+Click and drag an area similar to that shown.
+Hold CTRL and left-click and drag to rotate the selected area as shown.
+Click and drag to move the selected area as shown. 
+The blast pattern is aligned with the longest section of the free face.
+Press F2.
+The 
+Blast pattern design
+ form is displayed.
+On the 
+Pattern settings
+ tab, enter the information as shown.
+Note
+: The coordinates of the Blasting Grid 
+Origin
+, 
+Grid height
+, 
+Grid width
+, and 
+Grid angle
+ will be different for you, but should be of similar magnitude.
+Click the 
+Hole Settings
+ tab.
+Enter the information as shown, and click 
+Apply
+.
+A prompt is displayed stating 
+Select 
+ a closed segment
+.
+Click any point on the top bench outline.
+The blast pattern is displayed.
+Choose 
+File > Save > string/DTM
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: Saving the string file before loading the blast pattern to the database can be useful if you want to maintain the pattern as a string file. When the blast pattern is loaded to the database the string layer is deleted and holes from the database are displayed. This occurs to prevent two copies of the blast pattern being open in graphics at the same time, which can cause errors. Alternatively, you can load the blast pattern to the database without saving the blast pattern as a string file and then download the pattern from a blast database into string file format.
+Choose 
+Database > Upload blast holes into database
+.
+Note
+: Make sure you are using the 
+blastdesign
+Database
+ menu as shown, and 
+not
+ the one from the 
+Geological Database
+ menu.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: There are two panels at the top of this form, 
+Duplicate holes in database
+ and 
+Extra holes in database
+. These two panels warn you when a blast pattern with the same identification already exists in the blast database, and gives you the option to overwrite the holes that exist in the pattern in the database and the pattern you are loading and to delete the holes that exist in the database but do not exist in the current blast pattern. When you first run this tutorial, you will not see any duplicate or extra holes in the lists because no pattern exists in the database. The form above is set up to show duplicate and extra holes so that you can see the relevant check boxes.
+There are two situations where you would have a duplicate blast pattern.
+When you mistakenly type in a duplicate 
+Pattern Identifier
+ on the 
+Blast Pattern Design
+ form. In this case, you should cancel the 
+Load Blast Holes to Database
+ form and edit the 
+Pattern Identifier
+ before continuing the 
+Load Blast Holes to Database 
+operation. 
+When you have modified an existing pattern and now want to overwrite the original pattern stored in the blast database with new information. 
+Enter the information as shown, and click 
+Apply
+.
+The drillholes are displayed.
+(missing or bad snippet). 
+Task: Design a blast pattern with east/west orientation 
+Click 
+Reset graphics
+.
+Open 
+bench960_950.str
+ in 
+Graphics
+.
+Choose 
+Blast design > Create blast pattern
+.
+A prompt is displayed stating 
+Select 
+ area for blasting holes
+.
+Create an area similar to that shown.
+Press F2.
+On the 
+Pattern settings
+ tab, enter the information as shown.
+Note
+: The coordinates of the Blasting Grid 
+Origin
+, 
+Grid height
+, 
+Grid width
+, and 
+Grid angle
+ will be different for you, but should be of similar magnitude.
+Click the 
+Hole settings
+ tab.
+Enter the information as shown, and click 
+Apply
+.
+The blast pattern is displayed.
+Choose 
+Database > Upload blast holes into database
+.
+Note
+: Make sure you are using the blastdesign Database menu as shown, and 
+not
+ the one from the Geological Database menu.
+Click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Click 
+Apply
+ on the 
+Draw Holes
+ form.
+The drillholes are displayed.
+(missing or bad snippet)
+Note
+: Because you did not apply any constraints, all holes in the database are displayed, including bp1.
+Task: Design a blast pattern with more than one burden and spacing using automatic spacing and burden
+Click 
+Reset graphics
+.
+Open 
+bench960_950.str
+ in 
+Graphics
+.
+Open 
+multiple_rmc_zones.str
+ in 
+Graphics
+.
+Note
+: The polygon file must be in the active layer for you to be able to create a blast pattern with automatic spacing and burden defined by polygons.
+Choose 
+Blast design > Create blast pattern
+.
+A prompt is displayed stating 
+Select 
+ area for blasting holes
+.
+Create an area similar to that shown.
+Press F2.
+On the 
+Pattern settings
+ tab, enter the information as shown.
+Note
+: The coordinates of the Blasting Grid
+ Origin
+, 
+Grid height
+, 
+Grid width
+, and 
+Grid angle 
+ will be different, but should be of similar magnitude.
+Click the 
+Hole settings
+ tab.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Delete > Outside boundary
+.
+A prompt is displayed stating 
+Select 
+ a closed segment
+.
+Click any point on the top bench outline.
+The blast zones are displayed:
+Note
+: You will need to edit some holes at the contact zone between different RMC areas, because the burden and spacing conditions cannot be met in all cases at these locations.
+Press ESC.
+Choose 
+Blast Design > Renumber holes.
+Enter the information as shown, and then click 
+Apply
+.
+Choose 
+Database > Upload blast holes into database
+.
+Note
+: Make sure you are using the blastdesign Database menu as shown, and 
+not
+ the one from the Geological Database menu.
+Click 
+Apply.
+Enter the information as shown, and click 
+Apply
+.
+Click 
+Apply
+ on the 
+Draw Holes
+ form.
+(missing or bad snippet)
+Enter the information as shown, and click 
+Apply.
+The drillholes are displayed.
+Note
+: To see all of the steps performed in this section, run 
+01_blast_patterns.tcl 
+. You need to click 
+Apply
+ on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

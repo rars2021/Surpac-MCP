@@ -1,0 +1,78 @@
+Point cloud deviation
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud deviation
+GEOVIA Surpac
+Point cloud deviation
+You can use this function to calculate the deviation of a point cloud from a mesh.
+The deviation data is saved in the 
+Deviation.dat
+ file in the point cloud cache folder. You can store the deviation of a point cloud with only one mesh in the 
+Deviation.dat
+ file.
+Prerequisites:
+ A DTM file and a point cloud file are available in 
+Graphics
+.
+Note
+: The point cloud file must be in the active layer.
+To run this function:
+ Choose 
+Surfaces > Mesh tools > Point cloud deviation
+, or 
+Solids > Mesh tools > Point cloud deviation
+, or
+In the 
+Function Chooser
+, type CLOUD DEVIATION (PCD), and press ENTER.
+Fields on the 
+Point Cloud Deviation Analysis
+ form
+Field
+Description
+Input
+Cloud layer
+The active layer in which the point cloud file is available.
+Note
+: This field is read-only.
+Define the base object
+Recalculate cloud deviation
+Selected: Recalculates the deviation of a point cloud and overwrites the 
+Deviation.dat
+ file.
+Cleared: Retains the calculated deviation.
+Note
+: This field is available only for a point cloud for which deviation is already calculated.
+Graphics Layer
+The layer in which a DTM file is loaded. This file will be a base DTM file with respect to which the deviation of the point cloud will be computed.
+Object ID
+The object number of the base object in the DTM file.
+Trisolation ID
+The trisolation number of the base trisolation in the base DTM file. This trisolation will be the base trisolation with respect to which the deviation of the point cloud will be computed. 
+Define deviation limits
+Minimum deviation to report
+The smallest value that is recognised as a difference. The values below this difference are treated as if the distance between the base object and cloud is exactly this minimum distance.
+Maximum deviation to report
+The largest value that is recognised as a difference. The values above this difference are treated as if the distance between the base object and cloud is exactly this maximum distance.
+Rendering Options
+Colour for smallest deviation
+The colour of the smallest difference in distance. The colour range starts with this colour.
+Colour for largest deviation
+The colour of the largest difference in distance. The colour range ends with this colour.
+Output
+The deviation of a point cloud appears in 
+Graphics
+ based on the selected colour and deviation values.
+Messages
+Message
+Description
+No point cloud in the active layer to process
+A point cloud file was not in the active layer.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

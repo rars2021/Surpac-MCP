@@ -1,0 +1,48 @@
+SclAddAttributeValuesAndDetails 
+Open topic with navigation
+GEOVIA Surpac
+SclAddAttributeValuesAndDetails 
+Overview
+You can use this command to add an attribute to a trisolation.
+Synopsis
+$TrisolationHandle SclAddAttributeValuesAndDetails attributeName attributeValue attributeDetails
+Description
+This Scl command adds specified attribute values and details for triobjects.
+Arguments
+$TrisolationHandle
+Handle to the trisolation for which you want to add the named attribute. Passed by value.
+attributeName
+ Passed by value. The name of the attribute that you want to add. 
+attributeValue
+ Passed by value. The value of the attribute that you want to add. 
+attributeDetails
+ Passed by value. The details of the attribute that you want to add. 
+Examples
+#
+ # #
+ # # For each trisolation in each triobject displayed in the active layer in Graphics,
+ # Add an attribute called Ore and set its value to 39.56, type to real and number of decimals to 3
+ # Add an attribute called Quartz and set its value to 50, type to integer
+ # Add an attribute called rocktype and set its value to sedimentary, type to text
+ # after running the macro you can use the Select Segment/Trisolation icon 
+ # on the Tools toolbar to see the properties of each trisolation
+ # including the new attributes Ore, Quartz, rocktype along with its value and type
+ SclGetActiveViewport ViewportHandle
+ $ViewportHandle SclGetActiveLayer SwaHandle
+ $SwaHandle SclGetTriobjects TriobjectsHandle
+ $TriobjectsHandle SclIterateFirst TriobjectsIterator
+ while {[$TriobjectsIterator SclIterateNext TriobjectHandle] == $SCL_TRUE} {
+ $TriobjectHandle SclIterateFirst TrisolationIterator
+ while {[$TrisolationIterator SclIterateNext TrisolationHandle] == $SCL_TRUE} { 
+ $TrisolationHandle SclAddAttributeValuesAndDetails Ore 39.56 real 3 
+ $TrisolationHandle SclAddAttributeValuesAndDetails Quartz 50 integer
+ $TrisolationHandle SclAddAttributeValuesAndDetails rocktype sedimentary text
+ }
+ }
+puts "Attribute(s) has been added to each trisolation in the active layer"
+puts "To confirm this, on the Tools toolbar, click Select Segment/Trisolation, \
+select a trisolation in Graphics, and look in the Properties pane." 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

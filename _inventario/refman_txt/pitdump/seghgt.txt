@@ -1,0 +1,88 @@
+EXPAND SEG Bench Height
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Expand segment
+ > 
+By bench height
+GEOVIA Surpac
+Expand segment by bench height
+You use this function to make a copy of a selected segment and expand or contract the segment. 
+ Specifically, this function projects the segment up or down by a fixed bench height. 
+ You can use a limiting elevation as an additional control to ensure that the expanded segment does not exceed a design elevation.
+Note
+: This function works with both open and closed segments.
+Prerequisites:
+ A segment is open in 
+Graphics
+.
+To run this function:
+ Choose 
+Design > Expand segment > By bench height
+, or...
+In the 
+Function Chooser
+, type EXPAND SEGMENT BY BENCH HEIGHT, and press ENTER.
+When you run this function the following message is displayed:
+Select the segment to be expanded
+In 
+Graphics 
+select the string to expand.
+Fields on the 
+Expand segment by bench height
+ form
+Field
+Description
+String
+Display only. The string number of the selected string.
+Segment
+Display only. The segment number of the selected string.
+Minimum Z value
+Display only. The minimum Z value of the selected string.
+Maximum Z value
+Display only. The maximum Z value of the selected string.
+Define the method of expansion
+Bench Height
+The desired difference in elevation between benches. 
+ The bench height modifies the position of the points on the selected segment. 
+ If the 
+Z direction
+ is up, the bench height is added to the Z value of the points on the selected segment to give the new elevations. If the 
+Z direction
+ is down, the bench height is subtracted from the Z value of the points to give the new elevations.
+Note
+: The bench height is always a positive value.
+Limiting elevation
+The limiting elevation restricts the elevations of the points on the new segment. 
+ If, when the bench height is added to (or subtracted from) the elevations of the points, the limiting elevation is exceeded (in the defined Z direction), the new bench height is restricted so that the limiting elevation is not exceeded.
+Z direction
+up
+: The direction of expansion for the selected string is up.
+down
+: The direction of expansion for the selected string is down.
+Horizontal direction
+expand
+: The selected segment is expanded to create the new segment.
+contract
+: The selected segment is contracted to create the new segment.
+Output
+The selected segment is copied and modified according the controlling variables described above. 
+ Any loops that form as a result of contracting portions of the segment are removed.
+The string number of the new segment is the next number after the string number of the selected segment.
+Troubleshooting
+Message
+Description
+String xxx, segment xxx, point xxx is a spike
+When spikes or foldbacks are found in the segment being expanded, the new segment is not created. 
+ A marker is displayed at the point where the spike was found.
+Slope angle xxx is invalid
+The slope angle is between 0 and 0.1 or 89.9 and 90. 
+ These slope angles are not allowed because they are considered unrealistic. 
+ Change the slope angle before trying to expand the segment again.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,41 @@
+Explosive Mass
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Ring design
+ > 
+Reports
+ > 
+Explosive mass
+GEOVIA Surpac
+Explosive mass
+To run this function:
+ Choose 
+Design > Ring design > Reports > Explosive mass
+, or...
+In the 
+Function Chooser
+, type EXPLOSIVE MASS, and press ENTER.
+For each hole, the explosive mass is calculated as:
+mass
+= volume of charge * sg
+= PI * hole radius * hole radius * charge length * sg
+The specific gravity of the explosive in the hole is stored in a description field of the first point of each charge segment. 
+ The hole radius is stored in a description field of the segment representing the hole trace.
+Holes belonging to a ring other than the current ring are not reported by this function.
+Explosive mass for hole aaa: bbb (kg)
+ The calculated explosive mass for hole aaa is bbb kg.
+If there is more than one charge segment in the hole, the masses of the individual charges are reported, followed by a total for the hole. 
+ For example:
+Explosive mass for hole 1: 1 = 44.577, 2 = 78.591, 3 = 78.591, 4 = 14.468, total = 216.227
+After the individual holes are reported, a total for the ring is given:
+Explosive mass for ring: ccc (kg)
+The calculated explosive mass for the ring is ccc kg. 
+ This is the sum of the masses reported for individual holes.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

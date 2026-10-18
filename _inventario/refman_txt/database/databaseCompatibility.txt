@@ -1,0 +1,111 @@
+Database format and compatibility
+Open topic with navigation
+You are here: 
+Modules
+ > 
+Database
+ > 
+Database format and compatibility
+GEOVIA Surpac
+Database format and compatibility
+The purpose of this help topic is to explain the database compatibility issues that might prevent you from working with your database, especially a Microsoft Access database, in 
+Surpac
+, and to prevent information or link to information that can help you resolve the issue. 
+.ddb file
+To connect to a database in 
+Surpac
+, you open a 
+.ddb
+ file. The 
+.ddb
+ file is a data source that specifies the name and format of the database and specifies what names to use for fields in 
+Surpac
+ and how those fields map to fields in the database.
+Formats
+Surpac
+ allows you to connect to several different database formats but the two most commonly-used formats are Microsoft Access databases (
+.accdb
+) and SQL Server databases connected using ODBC.
+Note
+: You can use ODBC to connect to many other database formats.
+Microsoft Access 
+Surpac
+ uses Microsoft OLEDB/ODBC drivers to access 
+.mdb
+ and 
+.accdb
+ databases. These drivers are installed with Microsoft Office. If you are running 
+Surpac
+ 64-bit, you can use Microsoft Office 64-bit or Microsoft Office 32-bit, but not both versions together. As a result, a system with 32-bit Office installed does not have the 64-bit version of the OLEDB/ODBC drivers available. A 64-bit version of 
+Surpac
+ running on this system would be unable to access to access 
+.mdb
+ and 
+.accdb
+ databases. Microsoft Office x86/x64 Bridge is a small application that enables a 64-bit process to communicate with the Office 32-bit drivers and is used when the 64-bit version of 
+Surpac
+ is installed with 32-bit Microsoft Office components.
+.mdb format
+Microsoft is phasing out support for the Jet driver, the driver used to connect to 
+.mdb
+ files. 
+ This means that it is becoming common for 
+Surpac
+ users to find that they can no 
+ longer use a database that connects to an 
+.mdb
+ file.
+.accdb format
+You can use 
+Surpac
+ with an 
+.accdb
+ database. 
+ When you install Microsoft Access, the necessary database drivers are installed.
+Notes
+:
+Microsoft Office 2013 cannot open 
+.mdb
+ files, so if you want to convert an 
+.mdb
+ file to 
+.accdb
+ you must use Microsoft Access 2010. 
+For 
+Surpac
+ to connect to the 
+.accdb
+ file, the 
+.ddb
+ file must be set to TYPE "access".
+SQL Server
+You can connect to a SQL Server database using ODBC or ADO SQL.
+Note
+: When you are working with a SQL Server database using ODBC drivers, the Microsoft Office x86/x64 Bridge is not used, irrespective of the versions of 
+Surpac
+ and Microsoft Office that are installed.
+The help topic 
+Migrating a database from Access to SQL Server
+ explains how you can migrate data to SQL Server and set up a connection to it.
+Mapping
+Some database problems occur because the 
+.ddb
+ file is incorrectly mapped to the tables and fields in the database. You can try using lower case table names or field names, and using the DB MAPPER function to make sure all mandatory fields are mapped. Sometimes the data type for a field that is stated in the 
+.ddb
+ file is different from the data type specified in the database.
+Note
+: If both the 
+.mdb
+ and 
+.accdb
+ files of the same name exist in the same location as the 
+.ddb
+ file, 
+Surpac
+ attempts to load the 
+.accdb
+ file first.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

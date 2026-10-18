@@ -1,0 +1,64 @@
+TRISOLATION Name
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Edit trisolation
+ > 
+Name
+GEOVIA Surpac
+Trisolation name
+This function allows you to assign a name to the selected trisolation. 
+ The trisolation name is for reference purposes only. 
+ It gives you a way to permanently reference individual trisolations with a text description.
+To run this function:
+ Choose 
+Solids > Edit trisolation > Name
+, or...
+In the 
+Function Chooser
+, type TRISOLATION NAME, and press ENTER.
+Select a triangle on the TRISOLATION to be named
+Position the pointer and select a triangle on the trisolation which is to be named.
+Selection of the object displays the 
+NAME AN OBJECT TRISOLATION
+ form.
+Layer name
+Display only. 
+ The name of the active layer is displayed. 
+ The active layer is the only layer you are able to modify.
+Object
+Display only. 
+ The object number of the selected trisolation which is to be named.
+Trisolation
+Display only. 
+ The trisolation number of the selected trisolation which is to be named.
+Name
+Enter the name you wish to store for the selected trisolation.
+Result
+The entered name is stored in the `.dtm' file alongside the trisolation number.
+Example of name stored in the `.dtm' file.
+. 
+. 
+1, 9664.448, 10646.828, 1501.307, 
+0, 0.000, 0.000, 0.000, 
+0, 0.000, 0.000, 0.000, END 
+OBJECT, 1, 
+TRISOLATION, 1, name = Underground stope 3A on the NW320 level 
+1, 8, 9, 27, 0, 0, 0, 
+2, 9, 28, 27, 0, 0, 0, 
+. 
+.
+In the above example, trisolation number one of object number one was given the name `Underground stope 3A on the NW320 level'. 
+ This is now a permanent record which is stored in the `.dtm' file as a reference to trisolation number one of object number one.
+Note:Trisolation names and object names may be different.
+Warning
+The point selected is not in the working layer and cannot be edited
+Only objects which are in the active layer can be edited. 
+ You have selected an object which is not in the active layer.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,192 @@
+How to create a firing sequence (graphically)
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+Drill and blast
+ > 
+How to create a firing sequence (graphically)
+GEOVIA Surpac
+How to create a firing sequence (graphically)
+You can use the 
+FIRING SEQUENCE DESIGNER OPEN
+ function to graphically create, edit, save, load, and validate a firing sequence. The firing sequence determines the direction and order of the detonation.
+Prerequisites
+You have one of the following:
+A 
+.str
+ file that contains a blast pattern.
+A blast pattern open.
+Creating a firing sequence manually
+You can manually design a firing sequence by drawing the pattern in the 
+Graphics
+ window.
+Open a 
+.str
+ file that contains a blast pattern:
+In the 
+Navigator
+, locate the .
+str
+ file and 
+set its parent directory as the working directory
+.
+Select the file in the 
+Navigator
+ and drag it into the 
+Graphics
+ window.
+Open the 
+Advanced firing sequence designer
+ panel by selecting 
+Design > Blast design > Firing sequence > Advanced firing sequence designer
+.
+Click 
+Reinitialise
+ to apply the changes.
+Draw the firing pattern:
+In the 
+Advanced firing sequence designer
+ panel, click 
+Tie Holes
+.
+Click a blast hole to specify the start point of the firing path.
+This point determines which blast hole is detonated first.
+Click another blast hole to specify the end point.
+Note
+: You can specify inflection points by clicking subsequent points after the first blast hole. Inflection points are points between the start and end points, and they control the direction of the firing path.
+Press 
+ESC
+ to apply.
+All blast holes that fall in line with the firing path are tied together.
+Continue to draw segments of firing paths as necessary, and when you have finished with the defining the firing paths, press 
+ESC
+ to apply.
+Click 
+Reinitialise
+ to apply the changes.
+Creating a firing sequence from a template
+You can generate a firing sequence from a pre-defined template.
+Open a 
+.str
+ file that contains a blast pattern:
+In the 
+Navigator
+, locate the .
+str
+ file and 
+set its parent directory as the working directory
+.
+Select the file in the 
+Navigator
+ and drag it into the 
+Graphics
+ window.
+Open the 
+Advanced firing sequence designer
+ panel by selecting 
+Design > Blast design > Firing sequence > Advanced firing sequence designer
+.
+Click 
+Reinitialise
+ to apply the changes.
+Click 
+Firing sequence generation template
+ and select a template from the following options:
+Diagonal pattern
+V pattern
+Centrelift pattern
+Tip
+: For more information about firing patterns, see 
+Generate automatic firing sequence
+.
+Follow the prompts at the bottom of the 
+Graphics
+ window to set the initiation point.
+The firing pattern is generated and the blast holes are tied together.
+Click 
+Reinitialise
+ to apply the changes.
+Saving a firing sequence
+You can save a firing sequence and its parameters to a 
+.seq
+ file. 
+On the 
+Advanced firing sequence designer
+ panel, click 
+Save firing sequence
+.
+The 
+Save sequence file
+ form appears.
+In the 
+Sequence file name
+ field:
+Click the arrow to navigate to the directory where the 
+.seq
+ file is located
+Select the file.
+Click 
+Open
+.
+Click 
+Apply
+.
+The 
+.seq
+ file is saved to the specified directory.
+Loading a firing sequence
+You can load a 
+.seq
+ file onto a blast pattern. 
+On the 
+Advanced firing sequence designer
+ panel, click 
+Load firing sequence
+.
+The 
+Load sequence file
+ form appears.
+In the 
+Sequence file name
+ field:
+Click the arrow to navigate to the directory where the 
+.seq
+ file is located
+Select the file.
+Click 
+Open
+.
+Click 
+Apply
+.
+The 
+.seq
+ file is loaded onto the blast pattern.
+Tip
+: If the firing sequence is not displayed in the 
+Graphics
+ window, click 
+Display firing sequence
+.
+Validating a firing sequence
+You can validate a firing sequence to check for dangling holes and holes that are not tied.
+On the 
+Advanced firing sequence designer
+ panel, click 
+Load firing sequence
+.
+Click 
+Validate firing sequence
+.
+If the firing sequence is valid, a message appears in the message window 
+Blast firing sequence validation passed
+.
+See also
+Create blast pattern (graphically)
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

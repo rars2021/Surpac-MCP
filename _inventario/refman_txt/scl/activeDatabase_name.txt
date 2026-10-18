@@ -1,0 +1,38 @@
+SclGetActiveDatabase
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+Database Commands
+ > 
+SclGetActiveDatabase
+GEOVIA Surpac
+SclGetActiveDatabase
+Overview
+This command gets name of active database.
+Synopsis
+SclGetActiveDatabase 
+Description
+Gets the name of active database amongst the connected databases.
+This command will only fail, throwing a TCL error, if there is not more than one database connected.
+Returns
+Returns $SCL_TRUE on successful execution. Throws a TCL error if there is not more than one database connected.
+Examples
+# This example will get name of active database if it is connected.
+# Before executing this script, database should be connected.
+set activeDatabaseName [SclGetActiveDatabase]
+if { "$activeDatabaseName " != ""} {
+# name of active database fetched successful
+puts "active database name fetched"
+} else {
+# error getting name of active database
+puts "error getting active database name"
+}
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

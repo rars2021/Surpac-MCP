@@ -1,0 +1,146 @@
+Point cloud lexicographic mesh
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud lexicographic mesh
+GEOVIA Surpac
+Point cloud lexicographic mesh
+You can use this function to create an optimal closed solid mesh from point cloud data. 
+The lexicographic sorting method uses spheres to create a solid mesh from point cloud data. The spheres indicate the points to be included (inside) or excluded (outside) for meshing. The lexicographic meshing uses the Delaunay triangulation and Connected Graph algorithms, which are best suited for creating tunnels and similar geometry. This triangulation method can remove noise such as people, vehicles, and internal infrastructure from scanned point cloud data.
+Prerequisites:
+ A point cloud file must be available in 
+Graphics
+.
+To run this function:
+ Choose 
+Solids
+ > 
+Mesh tools
+ > 
+Point cloud lexicographic mesh
+, or 
+Point cloud
+ > 
+Point cloud lexicographic mesh
+, or
+In the 
+Function Chooser
+, type 
+CLOUD LEXICOGRAPHIC MESH, and press ENTER.
+Fields on the 
+Point cloud lexicographic mesher
+ form
+Field
+Description
+Input
+Cloud layer
+The active layer in which the point cloud file is available.
+Note
+: This field is read-only.
+Lexicographic spherical constraints
+X
+The X coordinate of the sphere.
+Y
+The Y coordinate of the sphere.
+Z
+The Z coordinate of the sphere.
+Radius
+The radius of the sphere.
+Inside/Outside
+ The position of the sphere. The available options are:
+Inside
+: The sphere is inside the point cloud, and determines a path for meshing. Larger spheres fill larger holes in the mesh. The points inside the sphere are not meshed. The sphere is yellow in colour.
+Outside
+: The sphere is outside the point cloud, and determines a path for meshing. The sphere is green in colour.
+An active sphere is cyan in colour.
+Reduce cloud density
+Selected: The cloud density is reduced before meshing according to the maximum deviation and the maximum distance tolerance values you have specified.
+Cleared: The cloud density is not reduced and all the points are meshed.
+Maximum deviation
+The maximum deviation to a reference plane. If the points are close enough to a local fit plane, they are not meshed.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box is selected.
+Maximum distance
+The maximum distance between points inside the local fit plane: if the points are close enough to each other, they are not meshed. 
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box is selected
+Output
+Layer options
+Overwrite existing objects
+: The output solid mesh is written or the existing object is overwritten in the active layer.
+New layer
+: The output solid mesh is stored in a new layer.
+Layer name
+The new layer in which the output solid is stored.
+Note
+: This field is available only when the 
+New layer
+ option is selected.
+Mesh auto repair
+Selected: Repairs the generated solid mesh and displays it in 
+Graphics
+.
+Cleared: Does not repair the generated solid mesh. 
+Constraint file name
+The name and location of the file that can be used to save and recall the sphere parameters for later use. 
+Save button
+Saves the configuration of the current sphere in the selected file.
+Load button
+Loads the sphere constraint configuration and re-populates this form.
+Note
+: The existing parameters on this form are replaced with the loaded parameters.
+Sphere management
+Add button
+Hides this form so that you can add a new sphere.
+Note
+: Press ESC to return to this form.
+Move button
+Hides this form so that you can move the existing sphere in 
+Graphics
+. 
+Notes
+:
+You can manipulate the camera to adjust the proper positioning.
+Press ESC to return to this form.
+Resize button
+Hides this form so that you can modify the radius of the sphere.
+Delete button
+Hides this form so that you can delete the sphere.
+Note
+: Press ESC to return to this form.
+Manipulate the spheres as per the following messages:
+Click and drag to define the centre and radius of the sphere.
+Click and drag to define the centre of the sphere that you want to move.
+Click and drag to modify the radius of the sphere.
+Select the centre of the sphere that you want to delete.
+Complete the 
+Point cloud lexicographic mesher
+ form, and click 
+Apply
+.
+Output
+A solid mesh of point cloud data is created in the output layer.
+Messages
+Message
+Description
+No point cloud in the active layer to process
+A point cloud file was not available in the active layer.
+The Point cloud lexicographic mesh function failed to generate a mesh
+The mesh could not be generated.
+<Caching data> <Meshing> 
+Meshing is in progress.
+Lexicographic parameters successfully saved to xxx. par 
+Sphere parameters are saved and can be used later for lexicographic meshing.
+See also 
+How to use lexicographic meshing
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

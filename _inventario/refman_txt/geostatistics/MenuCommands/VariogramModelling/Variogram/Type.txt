@@ -1,0 +1,61 @@
+Variogram Type
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Indicator variogram modelling
+ > 
+Variogram
+ > 
+Type
+GEOVIA Surpac
+Variogram Type
+Overview
+You can use this function to draw the desired variogram for the current window.
+Procedure
+Choose 
+Variogram > Type.
+You will see the 
+Variogram Type
+ form. 
+Select the type of variogram to view.
+The variogram types include: Normalised, Standard, Logarithmic, General Relative, and Pairwise Relative.
+Click 
+Apply
+. 
+You can choose from five types of experimental variogram.
+The 
+Normalised variogram
+ divides each gamma(h) by the variance of the data set. This gives a gamma(h) range between 0 and 1.
+The 
+Standard variogram
+ is calculated from untransformed data and 
+ is used as the basis of modelling. 
+The 
+Logarithmic variogram
+ is calculated using the logarithms of the 
+ raw data and mitigates the effect of extreme values. While sills and nuggets 
+ cannot be derived from the logarithmic variogram, the range may be determined 
+ and it is possible that structures are more easily resolved. Note that 
+ any negative or zero values in the data are set to small positive values 
+ prior to the transformation. 
+Two robust variograms are also provided to account for any proportional 
+ effect (i.e. where the local grade is proportional to the local variance).
+The 
+General Relative variogram
+ divides each gamma(h) by the squared 
+ mean of all samples used to estimate that gamma(h).
+The 
+Pairwise Relative variogram
+ uses the square of the mean of each 
+ sample pair for each pair. As for the logarithmic variogram, units along 
+ the Y (gamma(h)) axis have no meaning but the relative variograms may 
+ serve to identify ranges and structures. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

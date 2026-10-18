@@ -1,0 +1,300 @@
+Designing a blast firing sequence graphically
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Drill and Blast
+ > 
+Drill and Blast Tutorial
+ > 
+Task: Tie blast holes
+GEOVIA Surpac
+Designing a blast firing sequence graphically
+Overview
+The 
+Advanced firing sequence designer
+ function enables you to graphically tie, untie, and edit blast holes in a given blast pattern so that the blast holes can be fired as per desired sequence.
+You will learn about:
+Tying and untying blast holes.
+Editing inter-hole delays.
+Adding a new blast pattern in the existing blast hole layer.
+Generating a firing sequence as per predefined templates.
+Saving and plotting the firing sequence.
+Requirements
+Be familiar with Surpac string files.
+Run a Surpac macro.
+Understand the concept of blast design.
+Understand the concept of firing sequence.
+Task: Tie blast holes
+You will tie blast holes on the 
+Graphics
+ window using the 
+Advanced firing sequence designer
+ tool.
+Click 
+Reset
+ graphics 
+.
+Open 
+bench960_950.str
+ in 
+Graphics
+.
+Run the macro 
+BlastDesigner_1.tcl
+.
+This macro creates two blast patterns, 
+BP3
+ and 
+BP4
+, with a rectangular grid of blast holes.
+Choose 
+Design > Blast design > Firing sequence
+, then click 
+Advanced firing sequence designer
+.
+The 
+Advanced firing sequence designer
+ panel appears.
+ You will notice that blast pattern 
+BP3
+ is automatically loaded and listed in the 
+Blast pattern
+ drop-down list, and the corresponding blast holes are highlighted in the 
+Graphics
+ window. The drop-down list in the 
+Detonator delays
+ panel is pre-populated with the detonators in 
+Blast design defaults
+ (
+Blast design > Drill and Blast Settings
+).
+ Tie two blast holes together.
+Select 
+Nonel MS DET 3 (75ms)
+ as the inter-hole delay. 
+The holes in blast pattern 
+BP3
+ are now ready to be tied. 
+Click 
+Tie holes
+.
+ You are prompted to select the initiation hole.
+ Select 
+D001
+ as the initiation hole.
+ You are now prompted to select the end hole along the direction of propagation of the shockwave.
+ Select 
+D002
+. 
+D001
+ and 
+D002
+ are tied now. You will notice the detonation timings (0 and 75 respectively) are displayed below these holes, and the inter-hole delay (75) is displayed below the line joining the two holes.
+ Press 
+ESC
+ twice.
+ Tie a range of blast holes together.
+Select 
+No delay
+ as the inter-hole delay.
+Click 
+Tie holes
+.
+ Select 
+D002
+ and then select 
+D009
+.
+Any holes between 
+D002
+ and 
+D009
+ that fall within the snap tolerance of 0.01 are tied. Notice the inter-hole delay of 0ms is applied between the tied holes. This can be changed anytime, as required.
+ Press 
+ESC
+ twice.
+ Complete tying the remaining blast holes.
+Select 
+Nonel MS DET 3 (75ms)
+ as the inter-hole delay.
+Click 
+Tie holes
+.
+ Select 
+D002
+, 
+D010
+, and 
+D021
+.
+All blast holes between 
+D010
+ and 
+D021
+ are tied
+ Press 
+ESC
+ once.
+The message changes and prompts you to select a start hole. You now have the opportunity to diverge the shockwave.
+ Select 
+D010
+ as the start hole and select 
+D022
+ and 
+D032
+ as the end holes along the direction of propagation of the shockwave.
+ This enables you to tie all the holes.
+You can run macro 
+BlastDesigner_2.tcl
+ to tie all the holes in blast pattern 
+BP3
+.
+Task: Untie blast holes
+Click 
+Untie holes
+.
+You are prompted to select a start hole.
+Select 
+D027
+. 
+You are prompted to select the hole to be untied.
+Select 
+D028
+. 
+The holes 
+D027
+and 
+D028
+ are now untied. As 
+D028
+ is no longer connected to the sequence, the other holes from 
+D029
+ to 
+D033
+ have also been automatically untied because the shockwave cannot travel to these holes.
+Continue to untie other holes as required, otherwise press 
+ESC
+.
+Task: Untie all blast holes 
+You can undefine the initiation hole and untie all the blast holes in the current blast pattern. To do so, click 
+Untie all holes
+.
+Task: Edit the inter-hole delay
+Run the macro 
+BlastDesigner_2.tcl
+.
+This macro sets 75ms as the inter-hole delay in the firing sequence. We want the inter-hole delay to be changed to 25ms (which is available with 
+enduradet DET 1
+ detonator) for the holes in the last row (
+D075
+ – 
+D089
+).
+Select 
+enduradet DET 1 (25ms)
+ as the inter-hole delay detonator.
+Click 
+Edit inter-hole delay
+.
+You are prompted to select a start hole.
+Select 
+D075
+ as the start hole. 
+Now select 
+D089
+ as the end hole along the direction of propagation of the shockwave. 
+You will notice that the inter-hole delay has been modified to 25ms.
+Continue to edit the inter-hole delay as required, otherwise press 
+ESC
+.
+Task: Add a new blast pattern in the existing blast hole layer
+You will create a new blast pattern in the existing blast hole layer.
+Click 
+Design rectangular grid of blast holes
+ .
+You are prompted to define the blast area and then set various blast holes parameters.
+After you have added a new blast pattern, click 
+.
+Note
+: This step is very important as it reinitialises the blast firing sequence manager.
+Whenever a change has been made in the current blast hole layer data, you should reinitialise the blast firing sequence manager to apply the changes made. If you don't reinitialise, Surpac still reinistialises after you invoke a functionality (for example, tie holes, untie holes, etc.), but for best practices, it is best to reinitialise the blast firing sequence manager in case a Hole ID has been edited, or the detonators details in the 
+Blast design defaults
+ have been modified. 
+You can now tie and untie holes, as desired.
+Note
+: To see all the steps in this section, run macro 
+BlastDesigner_3.tcl
+. You will need to click 
+Apply
+ on any forms presented.
+Task: Generate firing sequence from pre-defined templates
+You will generate a firing sequence from a pre-defined template.
+Select 
+BP5
+ as the blast pattern.
+Set the initiation hole delay to 
+enduradet DET 1 (25ms)
+.
+Select 
+No delay
+ as the inter-hole delay.
+Select 
+Nonel MS DET 3 (75ms)
+ as the inter-row delay detonator.
+Click 
+Firing sequence generation template
+.
+A drop-down list appears and you can select from three standard templates: 
+Diagonal pattern
+, 
+V pattern
+, or 
+Centrelift pattern
+.
+Select 
+Diagonal pattern
+.
+The 
+Diagonal firing sequence
+ form appears.
+Select 
+Zig zag
+ as the hole order and click 
+Apply
+.
+Now select 
+Q018
+ and drag to 
+Q037
+ in order to define the diagonal line.
+Release the mouse button.
+A diagonal pattern is generated.
+Note
+: To see all the steps in this section, run macro 
+BlastDesigner_4.tcl
+. You will need to click 
+Apply
+ on any forms presented.
+Task: Save the firing sequence
+After you have designed a firing sequence, you can save the blast hole sequence information to a 
+.seq
+ file and load it into 
+Graphics
+ at a later time.
+Click 
+ to save the firing sequence to a 
+.seq
+ file.
+Task: Plot the firing sequence
+You can display the firing sequence in the 
+Graphics
+ window, which can be auto-plotted or saved as a string file.
+The string file contains information about Hole ID, detonation time, and inter-hole delay (in milliseconds). String no.1 contains Hole IDs in field D1. The first point is the initiation hole. String no.1 contains respective detonation time in field D2. String no.2 contains inter-hole delays in field D1.
+Click 
+Display for auto plotting
+ to display the firing sequence.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

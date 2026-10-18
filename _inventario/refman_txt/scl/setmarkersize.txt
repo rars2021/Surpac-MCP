@@ -1,0 +1,33 @@
+SclGraphicsSetMarkerSize
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+SCL Graphics Drawing
+ > 
+SclGraphicsSetMarkerSize
+GEOVIA Surpac
+SclGraphicsSetMarkerSize
+Overview
+This command permits the size of markers to be controlled.
+Synopsis
+SclGraphicsSetMarkerSize $size
+Arguments
+size
+Pass by value. Marker sizes must be > 0.0. A marker size of 1.0 is approximately 3% of the screen height. A marker size of 2 is twice 
+ this size. A marker size of 0.5 is half this size. Extremely large values should be avoided.
+Returns
+Nothing.
+Examples
+SclGraphicsOpen mynode
+ SclGraphicsSetMarkerSize 0.5
+ SclGraphicsSetMarkerSize 2.0
+SclGraphicsClose
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

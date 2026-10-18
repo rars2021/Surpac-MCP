@@ -1,0 +1,212 @@
+Point cloud for solid
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Solids
+ > 
+Solids
+ > 
+Overview
+GEOVIA Surpac
+Point cloud for solid
+Overview
+In this chapter, you can learn to:
+Create a solid mesh from point cloud data
+Restrict solid mesh generation within an area defined by digitising a polygon
+Restrict solid mesh generation within an area defined by selecting an existing closed segment
+Calculate the deviation of a point cloud from a solid mesh
+Recalculate the deviation of a point cloud from a solid mesh
+Create a point cloud from a trisolation
+Remove outlier points from the point cloud file
+Requirements
+In order to understand this information, you should have 
+a good understanding of point cloud, DTM, and string files
+Surpac 64-bit installed
+Create a solid mesh
+Task: Create a solid mesh from point cloud data.
+Click 
+Reset graphics
+.
+Open 
+cloud_solid_mesh.xyz
+ in 
+Graphics
+. 
+Choose 
+Solids > Mesh tools > Point cloud mesh
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+A solid mesh of point cloud data is created in the output layer.
+Point cloud file
+Solid Mesh
+Classify a Point Cloud 
+Task: Classify a point cloud data.
+Click 
+Reset graphics
+.
+Open 
+pointCloudclassification.las
+ in 
+Graphics
+. 
+Choose 
+Solids > Mesh tools > Point cloud classification
+ Enter the information as shown.
+Click 
+Apply
+.
+A classified segment of point cloud data is created in the output layer.
+ Point cloud file 
+Restrict solid mesh generation within an area defined by digitising a polygon
+Task: Restrict solid mesh generation within an area defined by digitising a polygon inside a point cloud
+Click 
+Reset graphics
+.
+Open 
+cloud_solid_mesh.xyz
+ in 
+Graphics
+. 
+Choose 
+Solids > Mesh tools > Point cloud mesh
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+Start a new segment, digitise a polygon, and press ESC. 
+The area defined by the digitised polygon is meshed and presented in the output layer.
+Point cloud file
+Generated solid mesh restricted by a polygon
+Restrict solid mesh generation within an area defined by selecting an existing closed segment
+Task: Restrict solid mesh generation within an area defined by selecting an existing closed segment inside a point cloud.
+Click 
+Reset graphics
+.
+Open 
+cloud_solid_segment.str
+ in 
+Graphics
+.
+Open 
+cloud_solid_mesh.xyz
+ in 
+Graphics
+. 
+Note
+: The point cloud file must be in the active layer.
+ Choose 
+Solids > Mesh tools > Point cloud mesh
+.
+ Enter the information as shown.
+ Click 
+Apply
+.
+Choose the closed polygon in 
+Graphics
+.
+The area defined by the selected segment is meshed and presented in the output layer.
+Point cloud and string files
+Generated solid mesh restricted by a closed segment
+Calculate the deviation of a point cloud
+Task: Calculate the deviation of a point cloud from a solid mesh.
+Click 
+Reset graphics
+.
+Open 
+cloud_solid_mesh.dtm
+ in 
+Graphics
+.
+Open 
+cloud_solid_mesh.xyz
+ in 
+Graphics
+.
+Note
+: The point cloud file must be in the active layer.
+Choose 
+Solids > Mesh tools > Point cloud devation
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+The deviation of a point cloud is displayed in 
+Graphics
+ based on the selected colour and deviation values.
+DTM file and Point cloud file
+Deviation of point cloud
+The deviation data is saved in the 
+Deviation.dat
+ file in the point cloud cache folder. You can store the deviation of a point cloud with only one mesh in the 
+Deviation.dat
+ file. Once the deviation is calculated for a point cloud, you can display it without recalculating with a different minimum deviation, maximum deviation, and colours.
+Recalculate the deviation of a point cloud
+Task: Recalculate the deviation of a point cloud from a solid mesh.
+Open a 
+.dtm
+ file for which you want to recalculate deviation in 
+Graphics
+. 
+Choose 
+Solids > Mesh tools > Point cloud deviation
+.
+ Enter the required information.
+Click 
+Apply
+.
+The deviation of a point cloud is recalculated, and displayed based on the selected colour and deviation values in 
+Graphics
+.
+Create a point cloud from a trisolation
+Task: Create a point cloud from a trisolation
+Click 
+Reset graphics
+.
+Open 
+crosscut1.dtm
+ in 
+Graphics
+.
+Choose 
+Solids > Mesh tools > DTM to a point cloud file
+.
+ Enter the information as shown.
+Click 
+Apply
+. 
+The 
+Result.dspc
+ file and 
+result_dscache
+ cache folder are created in the working directory.
+DTM file
+Point cloud file
+Remove outlier points from the point cloud file
+Task: Remove outlier points that act as noise (when you generate a solid) from the point cloud file.
+Click 
+Reset graphics
+.
+Choose 
+Solids > Mesh tools > File function point cloud clean
+.
+Enter the information as shown.
+Click 
+Apply
+.
+The 
+output.dspc
+ file and 
+output_dscache
+ cache folder are created in the working directory.
+Point cloud file before clean
+Point cloud file after clean
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

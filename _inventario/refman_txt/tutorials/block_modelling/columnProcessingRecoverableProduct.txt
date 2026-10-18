@@ -1,0 +1,164 @@
+Recoverable product
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Block Modelling
+ > 
+Block modelling tutorial
+ > 
+Column processing
+ > 
+Task: Calculate recoverable product
+GEOVIA Surpac
+Recoverable product
+Task: Calculate recoverable product
+Connect to 
+blockmodel.mdl
+.
+Choose 
+Estimation > Assign value
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+This assigns those blocks above the top of the ore, and below the topography (that is, the overburden) blocks to waste.
+The
+ Verify creation of file 
+form appears.
+Click 
+Yes
+.
+Note
+: Before you run the 
+Recoverable product
+ function, you should add the attributes which will store the results of this function.
+The attributes do not have to be added ahead of time in this function. If the attributes specified to store the results do not exist, they will be created.
+However, it is a better practice to add them first for two reasons:
+If they are added by the function, they are created as real attributes and not floats and therefore will require double the storage space.
+You have control of the background values when adding them yourself. For data management reasons you will want to standardize your background values. In this tutorial you are using a background value of -99.
+Choose 
+Attributes > New
+.
+Enter the information as shown, and click 
+Apply
+.
+Unlike most other attributes, the ratio attributes are given a high background value. A high value of the ratio of volume to product denotes less economic material. You will be searching for the first value below a certain value. If you picked a low background value, when searching for the first block below a certain value using the column tops function, you would always find the top or bottom of the model because this is outside of the constraint and so remains at the background value.
+Choose 
+Column processing > Recoverable product
+.
+Enter the information as shown, and click 
+Apply
+.
+The report is displayed.
+Note
+: You would expect an ore layer with only a small amount of overlying waste to have a lower individual ratio than an ore layer with a higher thickness of overlying waste. Also, you would expect the uppermost ore layer to have the same value for the individual and cumulative ratios.
+Choose 
+Block model > Display
+.
+Choose 
+View > Data view options > View by bearing and dip
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Display > Colour model by attribute
+.
+Select 
+ore_waste_flag
+ for 
+Attribute to colour by
+, and click 
+Scan
+.
+Click
+ Apply
+.
+Choose 
+View > Data view options > View scale factors
+.
+Enter the information as shown, and click 
+Apply
+. 
+Drag and drop 
+top_bot_cutoff.con
+ into 
+Graphics
+.
+Choose 
+Display > View attributes for one block
+.
+Click an ore block.
+You will see results similar to the following.
+The final steps of the process are to extract and create surfaces representing the top and bottom of economic ore. The bottom of economic ore will be a surface created when searching up through the model, using the Column Tops function, for the first block where both individual and cumulative ratios are below a cutoff ratio. For this exercise you will use a cutoff ratio of 12.
+Choose 
+Column processing > Column tops
+.
+Enter the information as shown, and click 
+Apply
+. 
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Surfaces > DTM File functions > Create DTM from string file
+.
+Enter the information as shown, and click 
+Apply
+.
+Open 
+bot_ore12.dtm
+ in 
+Graphics
+.
+View the block model from below, as shown.
+The economic bottom of ore matches the lowest occurrence of ore in all parts of the model except for the southwest.
+The top of the ore will be the first occurrence of ore searching down through the model (that is, the ore_waste_flag =1). If this ore is not economic, as in the southwest of the model, it will be excluded by the fact that the economic bottom of ore is at an elevation of 400 here. This is a reason why the nominal values are important when using the column tops functions. 
+Choose 
+Column processing > Column tops
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Surfaces > DTM File functions > Create DTM from string file
+.
+Enter the information as shown, and click 
+Apply
+.
+You can now generate a block model report to calculate volume, tons, average grade, and recoverable product of the economic ore.
+Choose 
+Block Model > Report
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: Right-click on the first row to add another row to the table.
+Enter the information as shown, and click 
+Apply
+.
+The resulting report is shown.
+Choose 
+Block model > Close
+.
+Note
+: To see all of the steps performed in this task, run 
+_13_recoverable_product.tcl
+. You will need to click 
+Apply
+ on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

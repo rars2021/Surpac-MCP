@@ -1,0 +1,187 @@
+Waste Dump Design
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Pit Design
+ > 
+Pit Design Tutorial
+ > 
+Waste dump design
+ > 
+Task: Design a waste dump
+GEOVIA Surpac
+Waste dump design
+This section will show you how to use Surpac to create a dump design and a digital terrain model (DTM) of that design. You will then generate a volume report, and a bench volume report of material that can be stored on each bench.
+You will perform the dump design on the combined surface of the topography and the pit design. A key objective of this exercise is to show you how to set up an all-cut ramp. 
+Task: Design a waste dump
+Open 
+pit_and_topo2.str
+ in 
+Graphics
+.
+The pit and topography is displayed.
+Open 
+dcl1.str
+ in 
+Graphics
+. 
+The decline is displayed. 
+Open 
+dtop1045.str
+ in 
+Graphics
+. 
+Rescale 
+Graphics
+ using a combination of window, zoom, and pan tools until the data looks approximately like the following image: 
+The top of the dump is approximately 50 metres above the topography, at an elevation of 1045 metres. The gradient of the centre line will be set during the dump design process. 
+Choose 
+ Pit design > Select slope method
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+ Pit design > Set slope gradient
+.
+Enter the information as shown, and click 
+Apply.
+The new design gradient is shown in the status bar at the bottom of the screen. 
+Choose 
+Display > Point > Markers
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Pit design > New ramp.
+Select two points on the dump top, one on either side of the ramp centre line as shown.
+Enter the information as shown, and click 
+Apply
+. 
+Following the prompt, select the ramp centre line anywhere where there are no other strings which you may accidentally snap to. 
+After selecting the ramp centre line, the dump top outline is modified slightly as shown in the following image. This change is made to resolve geometry problems at the start of the ramp. 
+Note
+: In this design you will only have one safety berm at 1025 metres in this dump.
+Choose 
+Expand string > To elevation
+, and click on the dump outline. 
+Enter the information as shown, and click 
+Apply
+. 
+The display is updated, as shown. 
+You will now create a 10 metre berm at this elevation. 
+Choose 
+Display > Point > Numbers
+.
+Enter the information as shown, and click 
+Apply
+.
+Check the point numbers to identify overlapping and close points.
+Choose 
+Expand segment > By berm width
+.
+Select string 2.
+Enter the information as shown, and click 
+Apply
+.
+Now project the dump outline to the DTM of the topographic surface. 
+Choose 
+Pit design > Load a DTM surface
+ and load 
+top1
+, leaving the display DTM at N.
+Choose 
+Expand segment > To DTM surface
+, and click the outline of the dump.
+Enter the information as shown, and click 
+Apply
+. 
+Choose 
+Edit > Point > Delete
+.
+Delete any points that are close to each other, overlapping, or unwanted.
+The image below is displayed.
+Choose 
+Pit design > Display DTM surface offsets
+.
+This will show the DTM offsets to check that the base of the Dump has been extended to match the DTM surface. 
+Choose 
+File > Save > string/DTM
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Surfaces > DTM File functions > Create DTM from string file
+.
+Enter the information as shown, and click 
+Apply
+.
+Next you will clip a hole in the topographic surface around the dump design. For a boundary string, you will use the dump design string that lies on the topographic surface (string #4). Then you will append the clipped topographic string file and dump design strings, and create a DTM of the surface. To achieve this you will use the previously created topographic surface which has already been combined with the pit design strings. The two files to combine are 
+pit_and_topo2.str 
+and 
+dumpdesign1.str 
+.
+Click 
+Reset graphics
+.
+Open 
+pit_and_topo2.str
+.
+The pit and topograhy are displayed.
+Select 
+File tools > Apply boundary string
+, and enter the parameters as shown below.
+Open 
+dumpdesign1.str
+ to the current layer using the replace option. 
+Open 
+temp10.str
+, appending it to the current layer. 
+Choose 
+File > Save > string/DTM
+.
+Enter the information as shown, and click 
+Apply
+.
+Create a DTM of
+ pit_dump_and_topo2.str
+. 
+Open
+ pit_dump_and_topo2.dtm 
+into the same layer as the string file, replacing the string file. 
+Note
+: To see all of the steps performed in this task, run 
+_17_waste_dump_design.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Task: Calculate dump volume
+Now you will calculate the total volume of the dump. 
+Choose 
+Surfaces > Volumes > Net volume between DTMs
+.
+Enter the information as shown, and click 
+Apply
+. 
+Enter the information as shown, and click 
+Apply
+.
+The form below gives you the option of saving the DTM clipped within the boundary string. This is done for visualization purposes as this allows you to colour the dump differently to the surrounding topography. 
+Note
+: As a general rule of thumb you should only use clipped DTMs for visualization, and not for other DTM functions. 
+After you apply the second 
+Save A Modified Dtm
+ form, the volume is calculated and written to a note file called 
+top1.not
+. 
+View 
+top1.not 
+in a text editor. 
+The report is displayed.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

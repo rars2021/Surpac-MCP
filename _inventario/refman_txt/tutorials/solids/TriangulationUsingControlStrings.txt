@@ -1,0 +1,105 @@
+Triangulating Using Control Strings
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Solids
+ > 
+Solids
+ > 
+Creating a Solid
+ > 
+Task: Create control strings using the digitiser
+GEOVIA Surpac
+Triangulating using control strings
+Task: Create control strings using the digitiser
+Click 
+Reset graphics
+.
+Open 
+mod2.dtm
+ in 
+Graphics
+.
+Choose 
+Display > Hide everything
+ to erase all strings and objects.
+Choose 
+Display > Strings > With string numbers
+.
+Enter the information as shown, and click 
+Apply
+. 
+Strings 5 to 10 are displayed.
+Right-click in 
+Graphics
+, and choose 
+Snap mode > Point
+.
+Choose 
+Create > Digitise > Start new string
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Create > Digitise > New point
+.
+Each point digitised will snap to an existing point in each polygon.
+Digitise string 100 as shown between strings 5 and 10. 
+Choose 
+Create > Digitise > Start next string
+.
+Choose 
+Create > Digitise > New point
+and digitise string101.
+Choose 
+Create > Digitise > Start next string
+.
+Choose 
+Create > Digitise > New point
+and digitise string102.
+Press 
+ESC
+. 
+Choose 
+Solids > Triangulate > Using control strings
+.
+Click on String 100.
+Tip
+: When selecting each control string graphically, click on the string midway between the polygons. This will ensure that the control string is correctly selected.
+Next, click String 101 and then click String 102. 
+Press 
+ESC
+.
+Enter the information as shown, and click 
+Apply
+.
+The part of the solid which uses control strings is displayed.
+Choose 
+File > Save > string/DTM
+ to save this part of the model as 
+mod2.dtm
+.
+Enter the information as shown and click 
+Apply
+. 
+When you see the following warning, click 
+Yes
+.
+Note
+: If you want to run manually through the material again, you will need to copy 
+original_mod2.dtm
+, and save it as 
+mod2.dtm
+.
+Note
+: To see all of the steps performed in this task, run 
+_02b_create_solid_control_strings.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

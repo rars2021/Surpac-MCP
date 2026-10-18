@@ -1,0 +1,97 @@
+Layer Boundary
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Edit
+ > 
+Layer
+ > 
+Layer Boundry
+GEOVIA Surpac
+Layer Boundary
+You can use this function to compute, in 2D, a polygon that contains a set of points. You can optionally cluster the points.
+The types of boundaries that can be computed:
+Convex boundary
+: 
+Surpac
+ uses the Graham scan algorithm to create the smallest convex polygon that contains the required set of points. The resulting polygon has the shortest possible boundary length when all interior angles of the polygon are less than 180°.
+Concave boundary
+: 
+Surpac
+ uses the K-nearest Neighbour algorithm to create a polygon that contains the required points, but has a smaller area than the convex polygon. The resulting polygon's boundary length is greater than the convex polygon's and at least one interior angles is greater than 180.
+To run this function
+: Choose 
+Edit > Layer > Layer Boundary
+, or...
+In the 
+Function Chooser
+, type 
+LAYER BOUNDARY
+ or 
+LAYB
+, and press ENTER.
+In the 
+Layer Manager
+ window, right-click and choose 
+Layer Boundary
+. 
+Fields on the 
+Boundary generator
+ form
+Field
+Description
+Input layer name
+The name and location of the layer for which you want to generate a boundary. The number of points in this layer should be greater than 
+2
+.
+String range
+The range of strings used to create boundaries.
+Output layer name
+The name of the layer that you want to create.
+Boundary type
+The boundary type that you want to create. The available boundary types are:
+Convex
+Concave
+Number of nearest neighbours (k)
+The number of points that are nearest to the current point selected as candidates to be the next vertex of the polygon. The minimum acceptable value is 
+3
+.
+Automatic mode
+Selected: The number of nearest neighbours is decided by 
+Surpac
+, and the calculation starts with the k-parameter entered in the 
+Number of nearest neighbours (k)
+ field. 
+Surpac
+ repeatedly increments the k-parameter by 2 until it successfully finds a concave boundary. This mode is useful when you do not know the minimum value of the k-parameter that can produce a concave hull that contains all of the points.
+Cleared: The concave boundary is computed using the k-parameter entered in the 
+Number of nearest neighbours (k)
+ field. If the concave boundary for this k-parameter is not found, an error message appears.
+Cluster points
+Selected: The clustering operation clusters points based on their density, and effectively creates multiple boundaries.
+Cleared: The clustering operation is not performed.
+Minimum points
+The minimum number of neighbouring points required to form a cluster. The minimum acceptable value is 
+4
+.
+It is recommended that you do not use a low Minimum points value, as it will result in more clusters built from noise.
+Search radius
+The distance within which points are considered as a related cluster. Points that are less than or equal to this distance from a point are considered related cluster. This value works on the dataset using the 
+Minimum points
+ parameter.
+Calculate search radius button
+ Calculates the search radius based on the 
+Minimum points
+ parameter.
+Output
+Surpac
+ computes a 2D polygon that contains a set of points, and if you have selected the cluster points option, the points are clustered.
+Examples
+Convex boundary
+Concave boundary
+Clustered points with concave boundary
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

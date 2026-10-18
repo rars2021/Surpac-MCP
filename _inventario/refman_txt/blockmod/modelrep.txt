@@ -1,0 +1,729 @@
+Block Model Report
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Block model
+ > 
+Report
+GEOVIA Surpac
+Block model report
+The report created by this function is usually used in resource evaluation to determine the metal content of an orebody. 
+ The block model report allows you to summarise the content of the block model in an easy-to-use format.
+To run this function:
+ Choose 
+Block model > Block model > Report
+, or...
+In the 
+Function Chooser
+, type BM VOL TON REPORT, and press ENTER.
+There are two types of report output available, a Standard Report and a Multiple Percent Report. 
+With this function you can create a customised report, of the data stored in the block model, that is suitable for printing. 
+ The report may contain average or aggregate values for any of the numeric attributes stored in the model (weighted by volume, mass, or unweighted). 
+ The report can group or order the results by any attribute in the model, including dimension (that is, X, Y, or Z dimension). 
+ You can determine mass using a constant for the specific gravity or by using an attribute field in the model for the specific gravity.
+The block model report also allows you to perform calculations on the output values. 
+ For example, you could choose to report two elements, calcium and silicon, if both of these elements exist as attributes in the model. 
+ You can then output a third column, which is a calculation of the ratio of calcium to silicon. 
+ As with all functions in the block model, you can apply a constraint to the model while processing the report.
+Fields on the 
+Block model report format file
+ form
+Field
+Description
+Format file name
+The name of the format file that you wish to use. 
+ If you wish to create a format file, type the name of a file which does not exist, and you will be asked to define the report, which will then be saved to the specified format file. 
+ You do not need to specify a format file if you do not wish to.
+Output report file name
+The name of the output file (without extension) that you wish to output the report to. 
+Output report file format
+The file formats of the report. 
+ These are:
+.html/htm
+. Hyper Text Markup Language. 
+ This is the standard format for viewing with and Web browser.
+.rtf
+. Rich Text Format. 
+ This is a format which is used in many word processors, especially Microsoft Word. 
+.pdf
+. Adobe Acrobat, Portable Document Format. 
+ A common format for reports and documents.
+.ps
+. PostScript. Some printers can handle this format themselves and so sending this file directly to the printer will result in consistent printouts.
+.not
+. Surpac Note File. The original text based note file output.
+.csv
+. Comma Separated Values. 
+ This file format can be imported directly into a spreadsheet or database program.
+Report type
+Standard report
+: A simple report using only one volume adjustment attribute for the calculation of volume, mass, and grade for the report.
+Multiple percent report
+: A more complex report that can use multiple attributes to perform calculations of volume, mass, and grade. 
+ The first level group attributes contain fraction or percentage values for the proportion of a block that contains a specific category of material. 
+ This category of material is further associated with one or more attributes that provide information about a property of interest. 
+ Usually, each category will also have a specific gravity attribute associated with it, that is used when calculating mass of material from volume data.
+Indicator kriged model
+Selected: Reports against specific cutoff grades for indicator kriged models. 
+ When selected the options in the following rows are displayed on the form.
+Cleared: Does not report against specific cutoff grades for indicator kriged models.
+Indicator kriged model attributes
+Cumulative frequency and average grade between cutoffs
+This is the Surpac method for calculating cutoff data, it uses the ikc 
+ attributes to determine the cutoff data, and is only available only when the 
+Indicator 
+ kriged model
+ option is selected. 
+A sample calculation used for this method for a cutoff between 2 and 4 
+volume of a block = ( _ikc#data#4 - _ikc#data#2 ) * volume 
+ average grade = ( _ikc#data#4 * meanValue4 ) - ( _ikc#data#2 * meanValue2 
+ ) / tonnes 
+ Aggregate metal for cutoff = ( _ikc#data#4 * meanValue4 ) - ( _ikc#data#2 
+ * meanValue2 )
+Grade and tonnage for each cutoff
+This option is for use with the Schofield indicator kriged models. It provides a form for selecting the appropriate cutoffs using the grade 
+ and tonnage attributes in the model. The model being used 
+ must contain attributes that have the grade above a cutoff and tonnage 
+ above that same cutoff. For each cutoff a specific cutoff value must be 
+ specified.
+A sample calculation where the cutoff is between 2 and 4, 
+attribute 
+au2p0 is grade above cutoff 2.0 and 
+attribute
+ t2p0 is tonnage above 2.0, and the cutoff will be 2.0
+tonnage for cutoff = t2p0 - t4p0 
+ volume for cutoff = tonnage / sg 
+ Average grade for cutoff = au2p0 - au4p0 
+ Aggregate metal for cutoff = ( t2p0 * au2p0 ) - ( t4p0 * au4p0 ) 
+Fields on the 
+Select grade and tonnage attributes
+ form
+Avg Grade Attribute
+The grade attribute to use for a particular cutoff. 
+ For this method the attribute should contain the average grade above the specified cutoff. 
+ The first row should contain the average grade above zero because this is used for calculating the rest of the values. 
+Tonnage Attribute
+The tonnage attribute to use for a particular cutoff. 
+ For this method the attribute should contain the tonnage above the specified cutoff. 
+ The first row should contain the total tonnes above zero because this is used for calculating the rest of the values. 
+Cutoff
+The cutoff value for the attributes specified. 
+ It can be any decimal value. 
+Value between cutoffs
+From string file
+This option brings up the
+ IK block value estimate
+ form for you to select a file to determine means between cutoffs
+Fields on the 
+IK block value estimates
+ form
+Location
+.The name and location of the string file that contains the sample values used to generate the cutoff values.
+ID Range
+. The ID range of the string files containing the samples values used to generate the cutoff values.
+String range
+. The range of strings containing the sample values used to generate the cutoff values. To select all strings in the specified files, leave this field bank.
+Field
+. The description field containing the sample values in the specified strings.
+Max value
+. Samples above this value in the description fields of the strings are not used to generate cutoff values. To use all values, leave this field blank.
+Constrain?
+ When this box is selected, the blocks in the model are constrained based on the information you enter in the 
+Enter constraints
+ form.
+Mean value
+This option displays the 
+Select cutoff attributes
+ form so you can manually enter cutoff values.
+Fields on the 
+Select cutoff attributes
+ form
+Cutoff Name
+. The attribute name for the cutoff in the final report.
+IKC
+. The attribute that contains the value of the block above the set cutoff. The first value in this column is zero.
+Cutoff
+. The cutoff value for the attribute specified in the 
+IKC 
+column.
+Mean
+. The mean for the sample values. This is used to calculate the grade for the cutoff.
+Modify format
+This check box is only active when you are using an existing format file. 
+Selected: Allows you to modify the format of the report. 
+ The report forms are filled out with the existing data in the format file, and allow you to make minor (or major) modifications to the report.
+Cleared: The format of the report is not modified.
+Note
+: When modifying indicator kriged format files, you cannot change the method between cumulative, and grade and tonnage. 
+Constrain?
+Selected: The blocks in the model are constrained based on the information you enter in the 
+Enter constraints
+ form.
+Cleared: The model is not constrained.
+Fields on the 
+Block model report
+ form - Standard Report
+Field
+Description
+Report description
+The header for the report. This can be of any length. It 
+ can include line breaks and tabs.
+Format headers?
+Selected: The headers of each column are reformatted to replace all spaces with underscores and to capitalise the first letter of each word.
+Cleared: The headers keep their current format.
+Remove lines with zero volume?
+Selected: Lines with zero volume are not included in the report.
+Cleared: Lines with zero volume are included in the report.
+Report volume and tonnes to
+The number of decimal places in the volume and tonnage that is reported.
+Report attributes
+You can include as many attributes as you wish in the final report. For each attribute listed, the report width is extended by another 
+ column of results. 
+Note
+: 
+It is only possible to report on numeric attributes, calculated attributes whose calculations give a numeric result, or a indicator kriged attribute as specified by the cutoff form.
+If you have entered the cutoff name for indicator kriging, the only field you can change is the 
+Weight by
+ field. 
+To add a calculated attribute to the report, in the
+ Report attributes
+ cell, type a new name that is not an attribute in the model, nor the indicator named attribute. The 
+Weight by
+ and 
+Report 
+fields are disabled, and the 
+Expression 
+field is enabled. In the 
+Expression 
+field, enter the expression. You can enter any name in the 
+Report attributes
+ cell. The name is used only as the header for this column in the output report.
+Display?
+Selected: The value for this attribute is included in the report. This is the default setting.
+Cleared: The value for this attribute is not included in the report. You would clear this check box if you wanted to use a calculation on an attribute but do not need to report the attribute itself, and you are trying to save space in the report.
+Low cut
+This field is only available when reporting 
+ an indicator kriged attribute. It contains the range of cutoff values 
+ as specified by the cutoff form. This value must be lower than the upper 
+ cut value. 
+Upper cut
+This field is only available when reporting 
+ an indicator kriged attribute. It contains the range of cutoff values 
+ as specified by the cutoff form. This value must be greater than the lower 
+ cut value. 
+Weight by
+Mass: The attribute values are weighted by the mass 
+ of the block. If you choose this option, you must define a 
+ constant or attribute for specific gravity.
+Volume: The attribute value is weighted by the volume of the 
+ block
+None: A simple, unweighted aggregate of the attribute values is calculated. The 
+Report
+ column is ignored in this case. 
+Note
+: 
+To weight attribute values
+ by mass, you must supply a specific gravity for the 
+Density adjustment
+ field.
+To weight attribute values by aggregate, it is important that numeric attributes that should not be averaged during sub-blocking or reblocking are defined as calculated attributes. For example, tonnage should be defined as a calculated attribute based on block size and density, with the generic formula 
+tonnage = _xext 
+x
+ _yext 
+x
+ _zext 
+x
+ sg
+.
+Report
+Average: Averages the value for the attribute. This is the recommended option.
+Aggregate: Generates an aggregate value for the attribute. The mechanism depends on the option selected in the 
+Weight by
+ field. If 
+Weight by
+ is Mass, the block volume is multiplied by the density adjustment and then by the block grade attribute and the block values are summed. If 
+Weight by
+ is Volume, the block volume is multiplied by the block grade and the block values are summed. if None, the calculation works on an attribute filled with, for example, the contained metal value. Reporting by aggregate without weighting works with blocks in the state in which they exist in the model, structural changes, such as sub-blocking or super-blocking, can cause the value generated to be incorrect.
+Expression
+A powerful feature of the block model 
+ report is the ability to enter an expression to calculate on the attribute 
+ values in the block model report. The expression entered here uses the 
+ standard 
+Expression
+ syntax. 
+Note
+: 
+No calculations are performed until the final stage 
+ before outputting the report. At the final stage, the totals for all the true 
+ attributes are calculated, ready to be output to the report, and the calculations are performed. If you need a calculation 
+ to be performed while the report is generating, you must create 
+ a 
+calculated attribute
+, and then 
+ report as if that calculated attribute was a normal attribute. 
+To demonstrate how calculated fields work, imagine you have two attributes in your model, Ca and Si. They contain grades for calcium and silicon respectively. You want a calculation of the volume weighted ratio of Ca to Si. The following table shows how you would enter this in the 
+Block Model Report
+ form:
+Report Attributes
+Display?
+Weight by
+Report
+Expression
+a
+ca
+Y
+Volume
+Aggregate
+b
+si
+Y
+Volume
+Aggregate
+c
+ca/si
+Y
+Mass
+Average
+a/b
+As you can see, you reference the two true block model attributes by 
+ the row letter assigned to them. This way, if you wish to, you can use 
+ the same attribute, but weighted differently, more than once in the same 
+ calculation. This would be impossible if you entered the name of the attribute 
+ in the calculation. 
+It is perfectly valid to use one calculated report column inside another 
+ calculation, in the example above, we could create another row, and have 
+ the expression 
+c*100
+... . There are 
+ also two special values you can use. You can use 
+Tonnes
+ and 
+Volume
+ to get those values, if you wish to use them in your calculation. 
+Therefore, letters for the rows, 
+Tonnes
+ and 
+Volume
+ are 
+ the only valid variables you can use in your expressions. 
+The only other 
+ invalid thing you can do is use a cyclic expression. 
+ For example, if you had row 
+d
+ with an expression 
+e+50
+, and 
+ row 
+e
+ was 
+d*10
+ this would create an invalid cycle. 
+Volume adjustment
+Use volume adjustment?
+Selected: Allows you to use a pre-determined volume adjustment for the blocks. A volume adjustment should be made if the physical volume of a block is 
+ different to that implied by the blocks' dimensions in the model. For 
+ example, an expansion factor for excavated material, or if differential 
+ dilution and reduction has been applied.
+Cleared: No adjustment is made to the blocks. 
+Attribute
+Select the attribute that contains the volume adjustment factor, expressed as a ratio.
+Geometric grouping
+Group geometrically
+The method of geometric grouping used for reporting the block model volume. Geometric grouping can be useful if you want to separate the report into different zones or areas.
+None: Does not use geometric grouping for the report. 
+Solids: Uses the objects and the trisolations to perform geometric grouping. 
+Strings: Uses a single closed string or a range of closed segments to perform geometric grouping. 
+Between DTMS: Uses two surfaces (an upper and lower surface), the trisolations within the surfaces, and a closed string to perform geometric grouping. 
+The other fields that appear in this area depend on the geometric grouping method selected. 
+Note
+: This field now supports complex surfaces to process for Geometric Grouping Between DTMs operation. Complex surfaces resembles two surfaces intersecting or of different sizes, overhang surfaces. Overhanging and vertical surfaces are now supported under the 
+Between DTMS
+ option.
+File Name
+The name of the string or 3DM file used for the grouping. This field is available if you select 
+Solids 
+or 
+Strings 
+in the 
+Group geometrically
+ field.
+Object range
+The object number of the 3DM. This field is available if you select 
+Solids 
+in the 
+Group geometrically
+ field.
+Save Attributes to SDM
+Select this check box to add metadata information like attributes from the linked block model to the selected SDM file. The SDM file is updated with the attribute information selected on the 
+Report attributes
+ table.
+Note
+: This field is available if you select 
+Solids
+ option in the 
+Group geometrically
+ field.
+String range
+The numeric string range. This field is available if you select 
+Strings 
+in the 
+Group geometrically
+ field.
+Extension direction
+If a string is selected, specify the X, Y, or Z direction. This field is available if you select 
+Strings 
+in the 
+Group geometrically
+ field.
+Lower bound
+The lower value for the extension direction. This field is available if you select 
+Strings 
+in the 
+Group geometrically
+ field.
+Upper bound
+The upper value for the extension direction. This field is available if you select 
+Strings 
+in the 
+Group geometrically
+ field.
+Top DTM file
+The name of the top surface. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field.
+ [Refresh]
+Loads the 
+Object ID
+ and 
+Trisolation ID
+ drop-down lists with the objects and trisolations of the DTM.
+In Surpac 6.6.1 and earlier versions, when you selected a DTM in the Location field, Surpac would load the DTM, validate it, and then load the 
+Object ID
+ and 
+Trisolation ID
+ drop-down lists. You could not interact with the form until the process was complete, which could be a long time for some large DTMs. Now, Surpac does not load the drop-down lists until you click the 
+Refresh
+ button, and validation does not occur until you click 
+Apply
+ in the form. Any validation errors are reported in the Message window.
+Object ID
+The object number to be used for the top surface. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field. You can type the 
+Object ID
+ or select it from the drop-down list, if the list is loaded.
+Trisolation ID
+The trisolation number to be used for the top surface. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field.
+Bottom DTM file
+The name of the bottom surface. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field.
+ [Refresh]
+Loads the 
+Object ID
+ and 
+Trisolation ID
+ drop-down lists with the objects and trisolations of the DTM.
+Object ID
+The object number to be used for the bottom surface. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field. You can type the 
+Object ID
+ or select it from the drop-down list, if the list is loaded.
+Trisolation ID
+The trisolation number to be used for the bottom surface. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field.
+Boundary string file
+The string file to constrain your surface grouping to a specific boundary. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field.
+String range
+The string range for the boundary string. This field is available if you select 
+Between DTMS
+ in the 
+Group geometrically
+ field.
+Use partial percentages?
+Selected: Uses partial percentage calculations in the block model report.
+Cleared: Does not use partial percentage calculations in the block model report.
+Precision
+The level of sub blocking for 
+partial percentage calculations
+.
+Attribute to store partial percentage values
+The attribute that stores the partial percentage values that are calculated when the report is created. The attribute must be a real type attribute. You can store the partial percentage values in a new attribute by entering the name of an attribute, which does not already exist in your block model, in this field.
+Note
+: Any data that exists in the selected attribute is deleted before the partial percentage values are stored.
+Density adjustment
+None
+Only volume only is included in the report
+Attribute
+The name of the attribute, in the block model, that contains the specific gravity. Volume and mass are included in the report.
+Value
+The constant value for specific gravity. Volume and mass are included in the report.
+Grouping attributes
+The method for grouping the attributes in the report. This can be numeric or by character. If you are grouping by a real numeric attribute, use a range to define the groups. If you are grouping by a character or integer attribute, the 
+Define string groups
+ form is displayed after you apply the
+ Block model report
+ form. The
+ Define string groups
+ form allows you to enter the values for grouping. You can group by more than one attribute or dimension. If you choose to group by multiple attributes, the order they are specified in the table will influence the format of the report.
+Numeric range
+The range of values the attributes will be grouped by in the report. 
+Fill all cells for the group attribute?
+Selected: All cells of the group attribute are filled. This means you can use the data in a pivot table in a spread sheet application, for example, Microsoft Excel. 
+Cleared: Only one cell of each sub group of the attribute is filled.
+Pivot compatible
+Selected: The data is made compatible with pivot tables by removing all headers and footers and splitting range columns into two columns (the lower and upper bounds within the range). 
+Cleared: The data is not pivot table compatible.
+Fields on the 
+Block model report
+ form - Multiple Percent Report
+Field
+Description
+Report description
+The header for the report. This can be of any length. It 
+ can include line breaks and tabs.
+Fraction/percent attributes for first level report group
+First level group label
+The heading for the first column on the report. 
+Fraction/Percentage attribute
+The attribute that contains the fraction or percentage of the feature you are reporting on. This is used for the first level of grouping in the report.
+Report group label
+The label for the fraction or percentage reporting group that will appear on the report in the first column, below the
+ First level group label
+.
+Specific gravity
+The attribute containing, or fixed value for, the specific gravity for the report group.
+Columns and attributes
+Define columns and attributes for this category
+The category to define the columns and attributes for. This will be one of the report group labels from the previous table.
+Report column label
+The heading for the report column. This is the heading label that the information about the attribute in the third column of this table is listed under in the report.
+Report
+Average: Averages the value for the attribute. This is the recommended option.
+Aggregate: Generates a summed value for the attribute. Reporting by aggregate works with blocks in the state in which they exist in the model. Structural changes, such as sub-blocking or super-blocking, can cause the value generated to be incorrect.
+Attribute
+The attributes that you want to include in your report. These must be numeric. The report will contain a column with the header you entered in the 
+Report column label 
+cell for each attribute you enter in this table.
+Format headers?
+Selected: The headers of each column are reformatted to replace all spaces with underscores and to capitalise the first letter of each word.
+Cleared: The headers keep their current format.
+Remove lines with zero volume?
+Selected: Lines with zero volume are not included in the report.
+Cleared: Lines with zero volume are included in the report.
+Pivot compatible? 
+ Selected: The data is made compatible with pivot table creation by removing all headers and footers, and splitting range columns into two columns (the lower and upper bounds within the range).
+ Cleared: The data is not formatted suitable for use to create pivot tables.
+Fill all cells for the group attribute
+Selected: All cells of the group attribute are filled. This means you can use the data in a pivot table in a spreadsheet application, for example, Microsoft Excel.
+ Cleared: Only one cell of each sub group of the attribute is filled.
+Report volume and tonnes to
+The number of decimal places in the volume and tonnage that is reported.
+Fraction/percentage range
+0 to 1: The proportion of material in the blocks is expressed as a fraction.
+0 to 100: The proportion of material in the blocks is expressed as a percentage.
+Define 2nd and subsequent groupings for the report
+Grouping attributes
+The attributes or dimensions that you want to use for grouping. These can be x, y, z, or any of the attributes you have listed in the 
+Columns and attributes
+ table.
+If you select a character or integer attribute, after applying the
+ Block model report
+ form, the 
+Define string groups
+ form is displayed. You use this form to select the character or integer values that you want to use for grouping.
+Note
+: The order of the attributes is important because they will be processed in the order you enter them in this table.
+Numeric range
+If you have chosen to group by a numeric attribute, the range of values for the groups.
+Result
+A report is created containing the requested information. 
+ This report is suitable for printing, inclusion in word processing packages, web browsers, or spreadsheets.
+An example of a simple report is shown below. If you look at the calculated column on the right, you will see the expression divides the total tonnage by the average grade. This demonstrates how the calculations work.
+Block Model Report 
+This is a demonstration Block Model Report, using a constraint of a. > BLOCK grade 1, generated for the Surpac help in January 2000
+Tonnes / Grade
+1.0-2.0
+Sub Total
+0
+0
+0.000
+0.000
+2.0-3.0
+260.0-270.0
+22050
+44100
+2.621
+16825
+Sub Total
+22050
+44100
+2.621
+16825
+3.0-4.0
+260.0-270.0
+110250
+220500
+3.544
+62217
+270.0-280.0
+106575
+213150
+3.342
+63779
+280.0-290.0
+11025
+22050
+3.785
+5825
+Sub Total
+227850
+455700
+3.461
+131667
+4.0-5.0
+250.0-260.0
+104125
+208250
+4.594
+45330
+260.0-270.0
+263375
+526750
+4.554
+115667
+270.0-280.0
+78400
+156800
+4.723
+33199
+280.0-290.0
+33075
+66150
+4.744
+13943
+290.0-300.0
+3675
+7350
+4.916
+1495
+Sub Total
+482650
+965300
+4.606
+209574
+Grand Total
+732550
+1465100
+4.190
+349665
+An example of a simple indicator kriged report is shown below. 
+ The numbers are for demonstration purposes only. 
+ As you can see the attributes in this format are rows instead of columns, this is only for indictor kriged reports to allow reports to contain many attributes without using too much column space.
+Block Model Report
+This is a demonstration Block Model Indicator Kriged Report, unconstrained, generated for the Surpac help in January 2003
+Y 
+Attribute 
+Volume 
+Tonnes 
+Average Grade 
+9962.5-9987.5
+Cutoff -0.0-0.6
+9523
+27902
+0.0458
+Cutoff -0.6-1.0
+1321
+3870
+0.8090
+Cutoff -1.0-2.0
+1656
+4853
+1.3077
+t1p0
+7018
+20562
+0.188
+9987.5-10012.5
+Cutoff -0.0-0.6
+14866
+43557
+0.0606
+Cutoff -0.6-1.0
+1723
+5047
+0.7758
+Cutoff -1.0-2.0
+832
+2438
+1.2904
+t1p0
+3469
+10163
+0.497
+10012.5-10037.5
+Cutoff -0.0-0.6
+11939
+34982
+0.0438
+Cutoff -0.6-1.0
+1421
+4164
+0.7992
+Cutoff -1.0-2.0
+1395
+4087
+1.3431
+t1p0
+5681
+16646
+0.250
+Grand Total
+Cutoff -0.0-0.6
+36328
+106441
+0.0512
+Cutoff -0.6-1.0
+4465
+13082
+0.7931
+Cutoff -1.0-2.0
+3883
+11378
+1.3167
+t1p0
+3883
+11378
+1.150
+An example of the spreadsheet generated for a pivot table compatible block model report is below. The numbers are for demonstration purposes only.
+Block Model Report
+This is a demonstration pivot table compatible Block Model Report, using a constraint of gold > 0, generated for the Surpac help in July 2011
+See also
+Block model reports
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

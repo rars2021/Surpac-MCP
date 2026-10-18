@@ -1,0 +1,701 @@
+Playback Tool
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Block Caving
+ > 
+Playback Tool
+GEOVIA Surpac
+Playback Tool
+Use the Playback tool to replay the production schedule, visualize, and report the results later.
+To run this function
+: Choose 
+Caving
+ > 
+Block Caving
+ > 
+Playback tool
+, or...
+In the 
+Function Chooser
+, type PLAYBACK TOOL, and press ENTER.
+Fields on the 
+Playback Tool
+ form
+Field
+Description
+Playback tool input
+Project name
+The name of the input project file to use the Playback tool.
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Block model
+The input block model that spatially represents the location of the mineralization.
+Slice file
+The .
+dsf
+ slice file that you want to load and display.
+Playback file
+The 
+.pba
+ file that is created after the production scheduler is run. The 
+.pba
+ file is saved in the blockcave folder.
+As the default name of the file is 
+pcbc.pba
+, you can change the name of the file to run playback and compare results later on. Otherwise, after each run the file is overwritten.
+Draw points
+The name of the input draw point 
+.sdm
+ file. The draw point file should be displayed in 
+Graphics
+.
+Color profile
+The style (
+.ssi
+) file that you want to select to visualize the slice file with different colour profiles. In the 
+.ssi
+ file, you can define the colours for different range of values.
+Contour colour
+The style (
+.ssi
+) file that you want to select to visualize the 
+Contour
+ item for different periods in 
+Graphics
+. In the 
+.ssi
+ file, you can define the colours for different range of values.
+Contour clip
+The 
+.abp
+ file used for clipping boundary.
+Description
+The description of the project (useful if using various scenarios).
+Period
+The period for the production schedule for which the status is displayed in 
+Graphics
+.
+Enable display
+Selected: The selected 
+Display
+ options (
+Closed
+, 
+Planned
+, 
+Active
+, and 
+New
+) of the item (like, 
+Surfaces
+, 
+Draw points
+, and so on) appear in 
+Graphics
+ according to the status of the 
+Viewed
+ or 
+Selected
+ check box for the specific item.
+Cleared: The selected 
+Display
+ options (
+Closed
+, 
+Planned
+, 
+Active
+, and 
+New
+) of the item (like, 
+Surfaces
+, 
+Draw points
+, and so on) appear in 
+Graphics
+ according to the 
+Viewed
+ or 
+Selected
+ option for the specific item. For 
+Selected
+, only the 
+Display
+ options of the points that you select with the selection tool are displayed in 
+Graphics
+. For 
+Viewed
+, the 
+Display
+ options of all the points are displayed in 
+Graphics
+.
+Navigation
+Start [button]
+Displays the 
+.pba
+ playback file in 
+Graphics
+ according to the selected period.
+Next [button]
+Displays the status of the selected item for the next period (for the loaded 
+.pba
+ playback file).
+Previous [button]
+Displays the status of the selected item for the previous period (for the loaded 
+.pba
+ playback file).
+End [button]
+Displays the status of the selected item for the last period (for the loaded 
+.pba
+ playback file).
+Display
+The 
+Display
+ options for draw point status are:
+Closed: draw point is closed
+Planned: draw point is planned to be extracted in future (future periods)
+Active: draw point is currently being extracted
+New: number of draw points is in the new stage
+For each 
+Display
+ option, the 
+Viewed
+ or 
+Selected
+ check box is available.
+The item(s) are displayed in 
+Graphics
+ according to the 
+Enable display
+ check box status, the item: Viewed or Selected option, and the Display option status.
+Display options in Graphics
+Enable display
+Item: Viewed or Selected
+Display
+Selected
+Viewed
+Options
+Viewed
+Selected
+Closed
+Selected: The 
+Closed
+ display option is displayed in 
+Graphics
+.
+Cleared: The 
+Closed
+ display option is displayed in 
+Graphics
+.
+Selected: The 
+Closed
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+Closed
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+Planned
+Selected: The 
+Planned
+ display option is displayed in 
+Graphics
+.
+Cleared: The 
+Planned
+ display option is displayed in 
+Graphics
+.
+Selected: The 
+Planned
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+Planned
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+Active
+Selected: The 
+Active
+ display option is displayed in 
+Graphics
+.
+Cleared: The 
+Active
+ display option is not displayed in 
+Graphics
+.
+Selected: The 
+Active
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+Active
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+New
+Selected: The 
+Active
+ display option is displayed in 
+Graphics
+.
+Cleared: The 
+Active
+ display option is displayed in 
+Graphics
+.
+Selected: The 
+Active
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+Active
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+Selected
+Options
+Viewed
+Selected
+Closed
+Selected: The 
+Closed
+ display option is not displayed in 
+Graphics
+.
+Cleared: The 
+Closed
+ display option is not displayed in 
+Graphics
+.
+Selected: The 
+Closed
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+Closed
+ display option is not displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+Planned
+Selected: The 
+Planned
+ display option is not displayed in 
+Graphics
+.
+Cleared: The 
+Planned
+ display option is not displayed in 
+Graphics
+.
+Selected: The 
+Planned
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+Planned
+ display option is not displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+Active
+Selected: The 
+Active
+ display option is not displayed in 
+Graphics
+.
+Cleared: The 
+Active
+ display option is not displayed in 
+Graphics
+Selected: The 
+Active
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+Active
+ display option is not displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+New
+Selected: The 
+New
+ display option is not displayed in 
+Graphics
+.
+Cleared: The 
+New
+ display option is not displayed in 
+Graphics
+.
+Selected: The 
+New
+ display option is displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are selected.
+Cleared: The 
+New
+ display option is not displayed in 
+Graphics
+. The draw points in 
+Graphics
+ are not selected.
+Cleared
+ Viewed
+Selected
+ The 
+Closed
+, 
+Planned
+, 
+Active
+, and 
+New
+ display options are displayed in 
+Graphics
+.
+When you select points in 
+Graphics
+ with the selection tool, only the selected points display the 
+Closed
+, 
+Planned
+, 
+Active
+, and 
+New
+ display options.
+Note
+: The options are available only when the 
+Enable display
+ check box is selected.
+View info on selection
+Information is displayed in the 
+Message
+ window. You can choose to display the following information in 
+Message
+ by selecting the corresponding check box:
+Current period info
+Tons history (to Excel)
+Muckpile and caveback info
+The 
+Refresh view info
+ button refreshes the information that is displayed in the 
+Message
+ window according to the check box that you have selected.
+Note
+: The 
+Refresh view info
+ button is available only when you select the 
+View info on selection
+ check box.
+Item
+Surfaces
+Contour
+Disks
+Draw point
+Item 1
+Item 2
+Tubes
+Pie charting
+For each item, a different Item(s) list is available. When you select Tubes, you need to select the drawpoints.
+Viewed
+Graphics displays the New, Active, Planned, and Closed options for all viewed items.
+Selected
+Graphics displays the New, Active, Planned, and Closed options for only the selected items (using the selection tool).
+Item(s)
+The item that you want to vary according to the period. The results are displayed in 
+Graphics
+.
+For the 
+Surfaces
+ and 
+Contour
+ items, the options available are:
+HOD
+TOPO
+Cave Back
+Muck Height
+Air gap
+For 
+Disks
+, the options available are:
+HOD
+TOPO
+Cave Back
+Muck Height
+For 
+Item1
+ and 
+Item2
+ the options available are:
+AREA
+HOD
+TOPO
+CAVE_CON
+CAVE_HT
+MUCK_HT
+Air gap
+For 
+Extra text
+ item, the options available are:
+Tons
+HOD
+CAVE_HT
+MUCK_HT
+For the 
+Tubes
+ item, the options available are:
+HOD Incremental
+HOD Cumulative
+Muck Height
+For the 
+Pie chart
+ item, the options available are:
+None
+Standard Pie
+Show Excel maps
+A new spreadsheet is added to the existing 
+playback.xlsx
+. You can select from the list in the 
+Excel maps
+ section. You can add the following spreadsheets:
+HOD
+DCF
+TONS
+PRC
+Cave Back
+Muck Height
+COMPLIANCE
+STATUS
+G1
+G2
+G3
+G4
+G5
+The 
+Refresh chosen maps
+ button refreshes the information that is displayed in the spreadsheet according to the check box that you have selected.
+Note
+: The 
+Refresh chosen maps
+ button is available only when you select the 
+Show Excel maps
+ check box.
+Reports [button]
+Exports all the results into an excel sheet. 
+Play [button]
+Displays the items according to the selection in the 
+Item(s)
+ list for all periods in 
+Graphics
+.
+Close [button]
+Closes the playback file.
+Project output
+Project name
+The path of the output project file name, generated by the playback tool function.
+Save [button]
+Saves the output project in the path specified in the 
+Project name
+ field.
+Buttons on the 
+Playback Tool
+ form
+Column
+Description
+Validate
+Validates the mandatory inputs that you have provided on this form.
+Save
+Saves the values in the 
+.xml
+ file.
+Run
+Initializes and runs the PLAYBACK TOOL function. 
+Advanced profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the default values for the Playback tool profile.
+Contour profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the default values for the Playback tool contour profile.
+Open playback file
+Loads the 
+.pba
+ playback file that you have selected.
+Close tab
+Closes this form.
+Columns on the 
+Caving advanced profile
+ form
+Column
+Description
+Active
+Selected: The advanced profile setting is applied.
+Cleared: The advanced profile setting is not applied.
+Name
+The name of the attribute imported from the profile that is already defined for the playback tool.
+Value
+The value for the attribute.
+Comment
+The description of the attribute that is defined for a profile.
+Note
+: You can also add, delete, or insert values for one or more rows for generating a different output.
+ Fields on the 
+Caving advanced profile
+ form
+using the Advanced profile button 
+ Fields
+ Description
+HEIGHT
+The height of a character in 
+Graphics
+.
+TUBE_SCALE
+The scale factor for the tube height.
+TUBE_RADIUS
+The radius of the tube.
+TUBE_OPTION
+The option for the tube. The value you can enter are: 0 for incremental and 1 for cumulative.
+NDEC
+The decimal places for text.
+DELAY
+The video playback delay (msecs).
+SKIRT
+The visualization of the height of draw (HOD) triangulation is improved for a better representation of the cave shape. The values that you can enter are: 1 for ON, 2 for OFF.
+SKIRT_RADIUS
+The skirt radius.
+SKIRT_ELEV
+The elevation of the skirt perimeter.
+TIN_COLOUR
+The pen colour of the triangulated irregular network (TIN). TINs are triangulations or surfaces.
+TIN_SAVE
+The TIN or surface, is saved in the workspace. The value you can enter are 1 for on and 0 for off.
+TIN_TRIM
+The edges with a value greater than this length, is trimmed.
+TIN_NAME1
+The name of the TINs or surfaces that are saved to the workspace. For each of the surfaces that gets displayed, save it to the specified folder. For example, 
+surfaces/Test1
+.
+In the resulting solid 
+.sdm
+ file, each period is saved as a trisolation. 
+TIN_SCALE
+TIN (or surface) scale. For example, h=s*HOD/(s-1)
+TIN_SECTORS
+The value of 1 is entered to use TIN (or surface) by sector.
+PIE_RADIUS
+The pie chart radius.
+PIE_SCALE
+The pie scale. The default value is 1,100.
+COMPARE
+The value of 1 is entered to activate the COMPARE option.
+COMPLIANCE
+The prefix for target tons.
+SEISMICS
+The value of 1 is entered to load the seismics.csv spreadsheet.
+TRACK_FILE1
+The spreadsheet to store: Step, x, y, z, pen (dots).
+TRACK_FILE2
+The spreadsheet to store: Step, x, y, z, pen, radius, trace, name.
+INCREMENT
+Step increment. The next value is equal to the increment value added to the next value.
+SNAPSHOT
+The pictures from different steps or periods of the schedule are saved. The value you can enter is 2 for 
+.png
+ pic to file for each period.
+RESTART
+The period number for a restart playback.
+ Fields on the 
+Caving advanced profile
+ form using the 
+Contour profile
+ button
+ Fields
+ Description
+HEIGHT
+Character height.
+NDEC
+Decimal places.
+EXCEL_PROF
+Excel profile for line information.
+EXCEL_FILE
+Excel profile for line information.
+FROM
+Minimum contour value.
+TO
+Maximum contour value.
+NUM
+Number of intervals.
+SKIP
+Number of lines between text.
+FAT_LINE
+Line thickness. The values range from 1 to 5.
+METHOD
+L for Laplace or I for Inv Dist.
+DIST_MAX
+Max search distance for Inv Dist.
+MAX_TO_USE
+Maximum samples to use for Inv Dist.
+TENSION
+Tension of contours. The values range from 2 to 8. The default value is 5.
+SPACING
+The spacing of text along contours.
+SMOOTH
+Contour smoothing. The values range from 1 to 3.
+BLOCKS
+Include to show underlying blocks.
+ELEV
+Elevation offset for contours.
+TOLERANCE
+Convergence limit for Laplace.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

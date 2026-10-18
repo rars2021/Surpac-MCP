@@ -1,0 +1,33 @@
+SclSetActiveBlockmodel
+Open topic with navigation
+GEOVIA Surpac
+SclSetActiveBlockmodel
+Overview
+This command sets block model as active. 
+Synopsis
+SclBlockModelSetActiveModel $databaseName
+Description
+Specifies which block model is active from the block models that are loaded.
+This command fails, if there is more than one arguments. In this case, a TCL error appears.
+Arguments
+blockmodelName
+The name of the active block model.
+Returns
+Returns $SCL_TRUE on successful execution. Triggers a TCL error, if there is more than one arguments.
+Examples
+# This example will set bench110.mdl as active blockmodel if it is connected.
+# Before executing this script, blockmodel should be connected.
+set blockmodelName "bench110.mdl"
+SclBlockModelSetActiveModel $blockmodelName
+set activeBlockmodelName [SclBlockModelGetActiveModel]
+if { "$activeBlockmodelName " == "$blockmodelName "} {
+# activation successful
+puts "Blockmodel made active"
+} else {
+# error activating blockmodel
+puts "error setting blockmodel as active"
+}
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

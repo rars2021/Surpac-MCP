@@ -1,0 +1,59 @@
+Solid centroid
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Solids tools
+ > 
+Solid centroid
+GEOVIA Surpac
+Solid centroid
+You can use this function to create a centroid for a closed trisolation in 
+Graphics
+.
+To run this function:
+ Select 
+Solids > Solid tools > Solid centroid
+, or
+In the 
+Function Chooser
+, type SOLID CENTROID (SOLCENT), and press ENTER.
+Fields on the 
+Centroid of solids
+ form
+Field
+Description
+Source objects to process
+All the trisolations in the current layer
+: When this option is selected, the centroid is created for all the closed trisolations in the current layer
+Graphically select trisolation
+: When this option is selected, the centroid is created for the graphically selected closed trisolation.
+Define result
+Output layer
+The layer in which you want to create a centroid for a closed trisolation.
+String Number
+The string number used to create a centroid for a closed trisolation.
+After you click 
+Apply
+, if the 
+Graphically select trisolation
+ option is selected, the following message appears:
+Select the trisolation to calculate centroid.
+Select the closed trisolation for which you want to create a centroid.
+Output
+The centroid of the selected trisolation is created and added to the nominated output layer. The object number, trisolation number, and trisolation name are stored in D1, D2, and D3 fields of the centroid respectively. The object number, trisolation number, and the centroid coordinates are displayed in the output window. For example, Object 1 Trisolation 1 Centre of mass: Y = 0.393 X = 112.062 Z = 50.010.
+Messages
+Message
+Description
+There are no objects in the current layer
+A trisolation was not available in the current layer.
+Cannot calculate centre of mass because Object <x> Trisolation <x> is not closed.
+The selected trisolation was not closed.
+Cannot calculate centre of mass because Object <x> Trisolation <x> is invalid.
+The selected trisolation was invalid.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

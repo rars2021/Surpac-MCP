@@ -1,0 +1,47 @@
+AUTOCAD PLUGINS
+Open topic with navigation
+You are here: 
+Modules
+ > 
+Plugins
+ > 
+OBJ Triangulation Plugin
+GEOVIA Surpac
+OBJ Triangulation plugin
+Overview
+This plugin supports data formats used by Wavefront Technologies package Advanced Visualiser animation.
+Supported File Types
+The file types supported by this plugin are described in the following table.
+FILE TYPE
+EXTENSION
+DATA TYPE
+Triangulation File
+.obj
+ 3D Object data
+Material File
+.mtl
+Material texture data
+Image File
+.png
+, 
+.jpg
+, 
+jpeg
+Texture image
+Method
+The following paragraphs describe the method used for reading and saving files using the OBJ triangulation plugin.
+Reading
+All data in an OBJ triangulation file is read as 3D Object data. Each simple entity, for example, vertex, vertex normal, vertex texture, and faces, in the file are displayed as a triangle. The OBJ triangulation file refers to the MTL (Material texture) file, which contains material definitions that describe the visual aspects of the triangles. The MTL file is referenced within the OBJ file. The MTL file refers to the image file.
+Saving
+All 3D Object data is saved in the OBJ triangulation file, and all material texture data (color, transparency, image, and so on) is stored in the MTL file.
+Configuration
+There is no specific configuration for the OBJ Triangulation plugin.
+Messages
+Message
+Description
+Unable to load file <filename> 
+The referred MTL or image file is missing.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

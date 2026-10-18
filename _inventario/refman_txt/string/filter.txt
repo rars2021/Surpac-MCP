@@ -1,0 +1,113 @@
+Filter Strings
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+File tools
+ > 
+Filter points in strings
+GEOVIA Surpac
+Filter Strings
+This function is designed for the filtering of string data, especially 
+ those which may have been produced from photogrammetric digitising. A 
+ special feature of the module is its ability to filter strings while maintaining 
+ resolution in areas of acute angles in the strings. Redundant points can be removed from strings by specifying three filtering criteria.
+To run this function:
+ Choose 
+File tools > Filter points in strings
+, or...
+In the 
+Function Chooser
+, type FILTER STRINGS, and press ENTER.
+The filtering criteria are:
+Trap Distance
+The 
+trap distance
+ is the minimum distance required between successive 
+ points on strings. For example, in the following diagram, point B will be filtered 
+ out if it also satisfies the trap angle criteria.
+1. trap distance
+Trap Angle
+The 
+trap angle
+ is the minimum angle of deflection required from 
+ one line segment to the next line segment on a string. The trap angle 
+ must be expressed as an angle in decimal degrees.
+1. trap angle = BAC
+Trap Slope
+Trap slope
+ is the minimum angle of 
+ deflection for the change in gradient from one line segment to the next 
+ in a string. The trap slope must be expressed as an angle in decimal degrees. 
+ Same as for trap angle but applies to the Z field.
+Points will only be removed from the strings if all three criteria are 
+ met. In this manner it is possible to remove redundant points and still 
+ maintain the general shape of the string.
+Define the input files
+Define the 
+Location
+ and 
+ID range
+ for the file(s) of string data to be filtered. 
+ID range
+ is a standard range specification.
+If 
+Retain descriptions
+ is checked, descriptions will be retained in the output file(s) otherwise descriptions will be omitted in the output file(s).
+Define the output files
+Define the 
+Location
+ for the output files.
+Define filter parameters once
+Specify if the filter parameters are to be entered for the file as a whole 
+ or on a segment by segment basis. If you respond with `Y' then you will 
+ enter the filter parameters once and they will be applied to all strings 
+ in all files. If you respond with `N' then you will have to enter the 
+ filter parameters for each segment of each string in all files being processed 
+ (This can be very tedious).
+ Complete the 
+FILTER STRINGS IN A RANGE OF FILES
+ form and choose 
+Apply
+ to display the 
+DEFINE FILTER PARAMETERS FOR ALL STRINGS
+ form, if filter parameters are to be entered only once.
+The three filter parameters of 
+Trap distance
+, 
+Trap angle
+ and 
+Trap slope
+ must now be entered.
+ If filter parameters are to be entered for each segment complete the 
+FILTER STRINGS IN 
+ A RANGE OF FILES
+ form and choose 
+Apply
+ to display the 
+DEFINE FILTER PARAMETERS FOR A SEGMENT
+ form.
+The 
+String
+, 
+Segment
+, 
+Number of points
+ and 
+Average spacing
+ of points in the 
+ segment being processed are displayed to assist you in entering appropriate filter parameters.
+The three filter parameters of 
+Trap distance
+, 
+Trap angle
+ and 
+Trap slope
+ must now be entered.
+Result
+The output file contains the original strings with redundant points removed according to the filtering criteria.
+You are advised of the reduction of points in each of the segments during processing.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,87 @@
+Plugin default preferences
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Customise
+ > 
+Plugin preferences
+GEOVIA Surpac
+Plugin preferences
+You can use this function to modify the standard settings for some of the many data plugins 
+Surpac
+ now supports. 
+ Several of these plugins have options that allow you to configure how the software will deal with the files. 
+ You can select the plugin and option you want to modify.
+To run this function:
+ Choose 
+Customise > Plugin preferences
+, or...
+In the 
+Function Chooser
+, type PLUGIN DEFAULTS, and press ENTER.
+Fields on the 
+Plugin Defaults
+ form
+Field
+Description
+Plugins Log File
+The name and location of the plugins log file. 
+This file is a detailed account of information about the last file(s) that were loaded via the plugins. 
+ This file contains more detailed information than in the message window. This file is cleared each time a file is loaded, so only the most recent information is displayed in this file.
+Use Plugins Log File
+Selected: You can use the plugins log file.
+Cleared: You can use the plugins log file.
+AutoCAD
+Autocad Version
+The version of AutoCAD. This field enables you to save a file in an AutoCAD format that suits the version of AutoCAD that you are using. 
+Import triangulations
+Selected: You can import polylines as triangulations.
+Cleared: You can import polylines as centerlines.
+GEOVIA-SDM
+Force solid validation on save
+Selected: Solids are validated before they are saved.
+Cleared: Solids are not validated when they are saved.
+Styles file name
+The name of the styles file that you want to save.
+SDM output version
+The version of the SDM file. The available options are:
+Version 1
+Version 2
+Note
+: The SDM Version 2 files are not compatible with 
+Surpac
+ 2019 or earlier.
+Set .sdm as default file extension
+Selected: The string or solid file is saved with the 
+.sdm
+ extension.
+Cleared: The string or solid file is not saved with the 
+.sdm
+ extension.
+GMG-OMF
+Write strings as point sets
+Selected: Data is saved as a point-set element.
+Cleared: Data is saved as a predefined data-set element.
+Surpac
+File format
+Text
+: The data in the file is saved as ASCII text. You are able to read files of this format in a text editor. Data is stored to three decimal places.
+Binary
+: The data in the file is saved in binary format. If you chose this format, the file size will be much smaller than for text format. Data is stored to six decimal places. The binary file reduces the disk file storage requirements, and the time take to load and save files by a factor of about 2. 
+Note
+: By default, the files are saved in binary file format which improves precision and performance, and reduces the file size.
+Force rigid backwards compatibility
+Selected: Ensures that the saved file can be used in previous versions of 
+Surpac
+.
+Cleared: Does not force the file to meet the requirements to be compatible with previous versions of 
+Surpac
+.
+Force solid validation on save
+Selected: Solids are validated before they are saved.
+Cleared: Solids are not validated when they are saved. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

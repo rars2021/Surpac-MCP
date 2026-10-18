@@ -1,0 +1,130 @@
+Surpac x64
+Open topic with navigation
+GEOVIA Surpac
+Surpac™ 64-bit
+Surpac
+ 64-bit allows you to process larger data sets. 
+Surpac
+ 64-bit is also valuable if you are running a 64-bit version of Microsoft™ Office.
+Note
+: From 
+Surpac
+ 2019 onwards, 
+Surpac
+ will only be available in 64-bit. 
+Surpac
+ will no longer be available in 32-bit.
+Installation instructions
+To install 
+Surpac
+x64:
+Run the 
+Surpac
+ installer.
+Click 
+Install Surpac
+.
+Links to the editions of 
+Surpac
+ in 64-bit versions are displayed on the installation page.
+Click the edition of 
+Surpac
+ that you want to install.
+The 
+GEOVIA 
+Surpac
+ Installation (x64) Setup
+ wizard appears.
+Follow the prompts on the installation wizard.
+Tcl
+Surpac
+ uses Tcl 8.5.18 for scripting.
+Surpac
+ 64-bit includes Tcl Windows API (TWAPI), rather than tcom, to interact with COM interfaces such as Microsoft Office applications. Tcom does not work on 64-bit Windows.
+To convert a script from tcom to TWAPI
+:
+set application [::tcom::ref createobject Excel.Application]
+becomes
+set application [twapi::comobj Excel.Application]
+An important difference between tcom and TWAPI is that TWAPI requires the script writer to explicitly destroy all the objects created, for example:
+set application [twapi::comobj Excel.Application]
+ $application Visible 0
+ set workbooks [$application Workbooks]
+ ...
+ $workbooks -destroy
+ $application Quit
+ $application -destroy
+Unsupported features
+The following features are not supported in 
+Surpac
+ 64-bit:
+tcom libraries in TCL scripting
+connection to Wintab digitisers
+communication with Leica TPS 1100 survey data recorders (using Geocom)
+MineSched 8.0.4 and earlier
+Compatibility issues
+In 
+Surpac
+ 64-bit, you can use a Microsoft Access database (
+.accdb
+) with Microsoft Office 64-bit or Microsoft Office 32-bit. If the Microsoft Access database (
+.accdb
+) is not installed for Microsoft Office 64-bit or Microsoft Office 32-bit, a warning message appears. This warning message indicates you to download and install the Microsoft Access database (
+.accdb
+) for Microsoft Office 64-bit or Microsoft Office 32-bit, respectively.
+Creating or opening an .accdb file
+If you create a new database in 
+Surpac
+, choosing one of the Access database types, and you do not have the correct driver installed, 
+Surpac
+ displays a form that guides you through the process to install the components you need. The following table shows the process.
+Surpac
+ 64-bit
+32-bit Office
+Uninstall Office, and install OLEDB
+64-bit Office
+No action
+No Office or Access
+Install OLEDB
+Similarly, if you try to 
+open
+ a 
+.ddb
+ file in 
+Surpac
+ that is mapped to an Access file, and there is a driver compatibility issue, 
+Surpac
+ displays the same form.
+Note
+: A database of type: 
+access
+, 
+access 2007
+, or 
+access 2010
+, has the 
+.accdb
+ file format. A database of type: 
+access97
+, or 
+access2000
+, has the 
+.mdb
+ file format.
+ODBC
+If, in 
+Surpac
+, you are using open database connectivity (ODBC) to connect to an Access database, and there is a bitness compatibility issue, the connection to the database fails.
+If you wish, you can uninstall Office, and then install OLEDB by running the 
+Surpac
+ installation again and choosing to install 
+OLEDB Component
+ on the 
+Custom Setup
+ page.
+Note
+: When you install OLEDB Components, you install the Microsoft Access Database Engine 2010 Redistributable, which also installs the Access ODBC driver.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

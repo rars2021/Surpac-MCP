@@ -1,0 +1,246 @@
+Expand Range
+Open topic with navigation
+GEOVIA Surpac
+Expand range
+This function allows you to expand a range of strings and a range of closed segments of the strings by an offset distance or a percentage of area.
+Only strings which are in the active layer are modified.
+Prerequisites:
+ A closed segment is displayed in 
+Graphics
+.
+To run this function:
+ Choose 
+Edit > Segment > Expand range
+, 
+Underground design > Edit > Segment > Expand range
+, or...
+In the 
+Function Chooser
+, type EXPAND RANGE, and press ENTER.
+Fields on the 
+Expand or contract a segment
+ form
+Field
+Description
+Layer name
+Display only. The name of the active layer.
+String range
+The string range to be expanded.
+Segment range
+The segment range to be expanded.
+Offset amount
+The offset amount to control the size of the new segment. 
+ The units of the offset amount are determined by the entry above.
+If you enter a negative offset value, the segment is contracted. 
+ If you enter a positive offset value, the segment is expanded.
+Expand by a distance:
+ The offset amount is treated as a distance from the original points on the segment.
+Expand by a percentage: 
+ The offset amount is treated as a percentage of the area of the segment.
+Output
+The expanded or contracted segments are displayed in 
+Graphics
+. 
+Troubleshooting
+Message
+Description
+String xxx segment yyy is open. It must be closed to continue.
+The segment selected must be closed to expand by percentage. 
+Intersect Horizontal
+This function allows you to create points at the intersection of a range of strings with a horizontal plane. You could use this to mark the locations where an ore body or ramp intersects benches.
+The INTERSECT HORIZONTAL function adds the new points to the end of the last segment of the design string. 
+ If the design string number does not exist it is created. 
+ The state of the point mode has no effect on the output of this function. Only strings from the active layer which intersect the plane are selected. 
+To run this function:
+ Choose 
+Create > Points > At intersection with horizontal plane
+, or...
+In the 
+Function Chooser
+, type INTERSECT HORIZONTAL, and press ENTER.
+Fields on the 
+Intersect strings with horizontal plane
+ form
+Field
+Description
+String range
+The range of strings to be intersected with the horizontal plane.
+If you include the design string number in the range of strings to be intersected, an error message is displayed. 
+ You cannot apply the form until the problem is fixed.
+Tip
+: Run DIGITISER NEXT STRING to set the design string to the next available string number.
+Z values of planes
+The elevation (Z values) of the planes with which the strings are to be intersected. You can enter a range. For example, when 
+Z values of planes
+ is set to 
+40;60
+, points are created where the string intersects the elevaltions 40 and 60.
+The 
+Intersect Horizontal
+ function continues until you click 
+Cancel
+.
+Output
+Points are created on the string where it intersects the Z values you specified. Each intersection point is created as the last point on the last segment of the design string. The new points are displayed in 
+Graphics
+.
+Intersect Vertical
+You use this function to find the intersection of a range of strings with a vertical plane, and to create new points at each intersection.
+ You define the vertical plane by selecting two existing points in 
+Graphics
+. Only strings from the active layer which intersect the plane are selected.
+Tip
+: It is usually easiest to understand the effect of this function in Plan view.
+To run this function:
+ Choose 
+Create > Points > At intersection with vertical plane
+, or...
+In the 
+Function Chooser
+, type INTERSECT VERTICAL, and press ENTER.
+You are prompted to select a start point and an end point which define the vertical plane.
+After you have selected both points, the 
+Intersect strings with vertical plane
+ form is displayed. 
+Fields on the 
+Intersect strings with vertical plane
+ form
+Field
+Description
+String range
+The range of strings to intersect with the vertical plane. This is a standard range specification.
+The INTERSECT VERTICAL function continues until you press ESC.
+Output
+Points are created on the string where it intersects the vertical plane that you defined. Each intersection point is created as the last point on the last segment of the design string. The new points are displayed in 
+Graphics
+.
+Subdivide
+This function allows you to subdivide the line along "horizontal", "slope" "X-axis" "Y-axis" "Z-axis" between two selected points. 
+ The new points which are created are always a specified distance apart regardless of the number of intervening points which already exist along the string path which they must follow.
+To run this function:
+ Choose 
+Create > Points > Multiple points by subdividing
+, or...
+In the 
+Function Chooser
+, type SUBDIVIDE STRING, and press ENTER.
+You are prompted to select a start point and end point between which to create new points.
+When you select the 'baseline' start and end points, the 
+Subdivide a Line
+ form is displayed.
+Fields on the 
+Subdivide a line
+ form
+Field
+Description
+Distance type
+Horizontal
+When the subdivision occurs, all new points are separated by the specified distance in plan view.
+Slope
+When the subdivision occurs, all new points are separated by the specified distance in three dimensions.
+There are three possible results for this function.
+The likely result is determined by:
+the current point mode,
+whether the points selected are on the same segment of the same string, and
+if so, the order of selection of the points relative to the segment direction.
+If the point mode is 
+MODE Insert
+, the two points you selected are on the same segment, they are in ascending order along that segment and the selected segment is in the active layer, then result A) will occur.
+If the point mode is 
+MODE Insert
+, the two points you selected are on different segments, or they are in descending order along a segment and the first selected point is in the active layer, then result B) will occur.
+If the point mode is not 
+MODE Insert
+, or the first selected point is not in the active layer, then result C) will occur.
+Result A)
+ The new points are inserted into the selected segment between the selected points so that the shape of the segment is unchanged but the distance along the segment between any adjacent pair of the ''new'' points is equal to the distance entered above.
+Result B)
+ The new points are added to the first selected segment, after the first selected point. 
+ The new points are on the direct line between the first and second selected points and they are the specified distance apart. 
+ The gradient between the new points is the gradient of a line joining the two selected points.
+Result C)
+ The new points are added to the end of the design string and they are on the direct line between the first and second selected points. The points are the specified distance apart.
+X-axis
+When the subdivision occurs, all new points are separated by the specified distance along the X-axis.
+Y-axis
+When the subdivision occurs, all new points are separated by the specified distance along the Y-axis.
+Z-axis
+When the subdivision occurs, all new points are separated by the specified distance along the Z-axis.
+Distance between new points
+The distance required between the new points.
+Output
+The new points are created on the line.
+Make Pillars
+This function allows you to create a set of closed roadway and pillar outlines to represent the workings of an underground room and pillar mine.
+To run this function:
+ Choose 
+Design > Underground tools > Room & pillar from centrelines
+, or 
+Underground design > Tools > Room & pillar from centerlines
+, or...
+In the 
+Function Chooser
+, type MAKE PILLARS, and press ENTER.
+The pillar and roadway strings are created by defining:
+the roadway centre line strings and
+the roadway widths
+Make Pillars
+ is intended for use in situations where the centre line strings define mine workings which are two dimensional. 
+ Undesirable intersections are likely to result if the centre line strings define true three dimensional workings.
+Fields on the 
+Make pillars from road centre lines
+ form
+Field
+Description
+Road width from desc field
+Selected. The width for each roadway is in the description field of the first point in each segment. 
+ The description field number is specified in 
+Desc field number
+.
+Cleared. The same road width applies to all roadways. 
+ The roadway width is entered for one of the following prompts.
+Desc field number
+The number of the description field which contains the roadway width. This field is available only when 
+Road width from desc field
+ is selected.
+Road width
+The roadway width to be used for all roads. This field is available only when 
+Road width from desc field
+ is cleared.
+CL string range
+The range of centre line strings to be used to generate the roadway and pillar outlines. 
+ All segments of these strings are used. 
+ Only strings which exist in the active layer are used.
+Output
+Each of the centre line strings is expanded, using the appropriate width, into a roadway outline. 
+ The roadway outlines are then merged by removing all intersections to create a set of closed segments. 
+ The string number of the new segments is the design string number. The changes are displayed in 
+Graphics
+.
+Messages
+Message
+Description
+Invalid width in description field
+The contents of the specified description field in one of the centre line segments is not a valid numeric value which means it cannot be used as a roadway width. 
+ The function will not produce any results.
+No roadway strings to form pillars
+The string range specified did not have any segments which existed in the active layer and therefore the function cannot continue.
+Error joining segments
+For some reason it was not possible to join the created roadway and pillar segments to form a closed set of segments. 
+ If this occurs numerous unjoined segments will be created which represent the shapes.
+Note
+: There are some situations in which you see erroneous results if you run 
+Make Pillars
+. 
+ If unexpected errors occur when using this function, check whether the following circumstances exist in your centre line strings. 
+ In addition a pair of red circles will mark the region where the problem exists. Use WINDOW IN to zoom in on the red circles to identify the problem.
+Avoid having centre line strings which are coincident for a portion of their length. 
+ Crossing centre lines are valid.
+Avoid having centre lines which diverge at very shallow angles.
+Avoid having centre lines which double back on themselves.
+Avoid having consecutive duplicate points in your centre lines.
+Avoid having centre lines which start or finish on the edge of where a road outline will be created.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,93 @@
+Move to plane
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Database
+ > 
+Structural suite
+ > 
+Move to plane
+GEOVIA Surpac
+Move to plane
+You can use this function to project the oriented data to a defined plane. All the oriented data on the active layer is translated so that their middle point is moved along their own plane to the defined plane.
+Prerequisites:
+ A database is open.
+The oriented structural data has been visualized using the 
+Data visualizer
+ function.
+To run this function:
+ Select 
+Database > Structural suite > Move to plane
+.
+Fields on the 
+Project oriented data to plane
+ form
+Field
+Description
+Define projection plane by
+The different ways in which you can define a project plane. The available options are:
+Location on principal axis
+: Parallel to plan, section, or long section.
+By three points
+: By selecting three points.
+Point on plane and normal
+: By specifying a point on the plane and the right angle (normal vector).
+Point on plane and dip/dip direction
+: By specifying a point on the plane and the plane dip and dip direction.
+Point of selected segment
+: By selecting a segment and using the best fit plane for projection.
+Definition tab
+Plane parallel to
+The plan to which the projection plane is parallel. The available options are:
+XY plane (Plan view)
+XZ plane (Section view)
+YZ plane (Long section view)
+crossing Z axis at
+The elevation of the XY plane you want to project.
+Note
+: This is field is available only when the 
+XY plane (Plan view)
+ option is selected.
+crossing Y axis at
+The northing of the XZ plane you want to project.
+Note
+: This is field is available only when the 
+XZ plane (Section view)
+ option is selected.
+crossing X axis at
+The easting of the YZ plane you want to project.
+Note
+: This is field is available only when the 
+YZ plane (Long section view)
+ option is selected.
+Select point graphically button
+Enables you to select the point in 
+Graphics
+.
+Options tab
+Result layer name
+The name of the resultant layer. All the oriented data is projected to this layer.
+Create symbols
+When this option is selected, new symbols are created at the projected location.
+Create lines
+When this option is selected, new lines are created at the projected location.
+Create lines and symbols
+When this option is selected, both symbols and lines are created at the projected location.
+Line length
+The length of the new lines.
+Limit projection distance to
+Selected: The projected data is limited to the specified distance.
+Cleared: The projected data is not limited to the specified distance.
+Connection lines as string no
+Selected: The specific string number is used for the connection lines. The default value is 32000.
+Cleared: The specific string number is not used for the connection lines. 
+Limit lines selected segment
+Selected: If the connection lines are displayed, they can be limited to a closed polygon segment.
+Cleared: The connection lines are not limited to a closed polygon segment.
+Output
+The oriented data is projected to the defined plane. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

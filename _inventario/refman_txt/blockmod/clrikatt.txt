@@ -1,0 +1,39 @@
+Delete IK Attributes
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Indicator Kriging
+ > 
+Delete IK attributes
+GEOVIA Surpac
+Delete IK attributes
+This function manages what may become a large number of attributes representing the results of the indicator kriging and subsequent processing of block grades. 
+ These attributes have standard names and, as long as you have not changed these names, selected attribute types may be deleted to save memory usage in the block model.
+To run this function:
+ Choose 
+Block model > Indicator kriging > Delete IK attributes
+, or...
+In the 
+Function Chooser
+, type BM IK DELETE ATTS, and press ENTER.
+The different attribute types and their naming conventions are:
+Cumulative frequency function _ikc#<attribute name>#<cutoff> - kriged estimate of indicators based on <cutoff>
+Block values and fractions _ikb#<attribute name>#<cutoff>_value - average grade above <cutoff> _ikb#<attribute name>#<cutoff>_frac - fraction of block above <cutoff>
+Probabilities _ikr#<attribute name>#<report value>_above - probability that block grade is above <report value>
+Percentiles _ike#<attribute name>#<report value>_perc - block grade whose probability is at least <report value>
+Select `Y' to indicate the attribute types to be deleted and choose 
+Apply
+ to delete them.
+Messages
+No model loaded or attribute not selected.
+Either there is no current model or there is no specified attribute with which to do indicator kriging. 
+ Open a block model, or use 
+Indicator Kriging Attribute
+ to select an attribute.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

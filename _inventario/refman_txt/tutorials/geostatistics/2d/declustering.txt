@@ -1,0 +1,162 @@
+Declustering
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Geostatistics
+ > 
+Geostatistics tutorial
+ > 
+2D case study: grade control
+ > 
+Overview
+GEOVIA Surpac
+Declustering
+Overview
+Declustering is a process that can be used to assign weights to individual points within a data set, and alleviate the clustering effect in data.
+You will learn about:
+performing a simple operation
+performing a standard operation
+performing an analyse operation
+viewing the effect of declustering
+Requirements
+In order to understand this information, you should:
+be familiar with 
+Surpac
+ string files
+understand the concept of declustering
+understand the concept and use of a histogram
+Task: Perform a simple operation
+You can use the 
+Simple
+ declustering method to perform declustering of the point in the D1 field of 
+decluster.str
+.
+Choose 
+Block Model > Geostatistics > Decluster (decluster)
+.
+In the 
+Declustering Parameters
+ form, enter the information as shown, 
+ and click 
+Apply
+.
+Two declustering operations are run, using a cell size of 10. 
+ Because you selected the 
+Create report
+ option, when declustering is completed, the declustering report, 
+simple50.csv
+, opens in your csv file editor (for example, MS Excel). 
+Note
+: The 
+Cell Size
+ of 0 is used for comparison only.
+The 
+Basic Statistics
+ form appears.
+In the 
+Basic statistics
+ form, enter the information as shown.
+Click 
+Apply
+.
+ Two histograms appear:
+weighted (raw)
+ shows the D1 field value, weighted by the D2 field that is 
+ calculated by the standard declustering operation.
+D1 (raw)
+ shows the plain D1 values.
+To see the effect the declustering weights have on the histogram bins, swap between the two histograms.
+For example, the sample in bin 0.5 increases from 14 000 (raw) to almost 15 000 (declustered).
+Task: Perform a standard operation
+You can use the 
+Standard
+ declustering method to perform declustering of the point in the D1 field of 
+decluster.str
+.
+Choose 
+Block Model > Geostatistics > Decluster (decluster)
+.
+In the 
+Declustering Parameters
+ form, enter the information as shown, 
+ and click 
+Apply
+.
+Five declustering operations are run, with cell sizes ranging from 10 to 50, in increments of 10 (cell sizes of 10, 20, 30, 40, and 50). 
+ Because you selected the 
+Create report
+ option, when declustering is completed, the declustering report, 
+standard50.csv
+, opens in your csv file editor (for example, MS Excel). 
+Note
+: The 
+Cell Size
+ of 0 is used for comparison only.
+The 
+Basic Statistics
+ form appears.
+In the 
+Basic statistics
+ form, enter the information as shown. 
+Click 
+Apply.
+ Two histograms appear:
+weighted (raw)
+ shows the D1 field value, weighted by the D2 field that is 
+ calculated by the standard declustering operation.
+D1 (raw)
+ shows the plain D1 values.
+To see the effect the declustering weights have on the histogram bins, swap between the two histograms.
+For example, the sample in bin 0.5 increases from 14 000 (raw) to almost 15 000 (declustered).
+Task: Perform an analyse operation
+You can use the 
+Analyse
+ declustering method to perform declustering of the point in the D1 field of 
+decluster.str
+.
+Choose 
+Block Model > Geostatistics > Decluster (decluster)
+.
+In the 
+Declustering Parameters
+ form, enter the information as shown.
+Eight declustering operations are run, with cell sizes ranging from 2 to 8, in increments of 2, 3, and 4 (cell sizes of 2, 3, 4, 6, and 8). 
+ When declusting is completed, the declustering report, 
+result.csv
+, opens in your csv file editor (for example, MS Excel).
+ Click 
+Apply
+.
+A scatterplot appears in addition to the histogram.
+Task: View the effect of declustering
+Typically, you want to verify that if data was clustered at the high end of values, declustering has appropriately redistributed those values.
+Modify the histograms to verify the declustering:
+In 
+Basic Statistics
+, choose 
+File > Load data from string files
+.
+Enter the information as show, and click 
+Apply
+.
+The histograms are redrawn.
+Swap between the two histograms and note:
+the reduction in the heights of the class bars
+the change in scales
+For example, bin 7.00 has 11 raw samples, but only 4 samples when the declustering weights have been taken into account.
+Examine the probability curves of the weighted and raw samples:
+For each histogram, click 
+Display probability curve
+.
+The higher value bin decreases in probability when the declustering weights have been applied.
+Note
+: To see all of the steps performed in the two declustering tasks, run 
+declustering_standard.tcl
+. You need to click 
+Apply 
+on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

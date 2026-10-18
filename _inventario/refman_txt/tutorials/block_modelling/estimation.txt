@@ -1,0 +1,458 @@
+Estimation or filling the block model
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Block Modelling
+ > 
+Block modelling tutorial
+ > 
+Estimation or filling the block model
+ > 
+Ordinary kriging
+ > 
+Task: Fill the block model using assign value
+GEOVIA Surpac
+Estimation or filling the block model
+Assign Value
+Task: Fill the block model using Assign Value
+Open 
+training2.mdl
+.
+Choose 
+Estimation > Assign value
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+The 
+Verify creation of file
+ form appears.
+Click 
+Yes
+, to write the assigned value to the block model.
+You will now repeat this process of filling the attribute sg. You will assign sg a value of 2.6 inside 
+trans.con
+ and a value of 2.8 inside 
+fresh.con
+.
+Choose 
+Estimation > Assign value
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Click 
+Yes
+ on the confirmation form.
+Choose 
+Estimation > Assign value
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Click 
+Yes
+ on the confirmation form.
+You will now create another constraint for viewing purposes. The file 
+litho.con
+ will contain all the blocks inside the solids 
+sand1.dtm
+, 
+bif1.dtm
+ and 
+qpy1.dtm
+.
+Note
+: Make sure you use the OR statement in the 
+constraint combination
+ box as shown.
+Choose 
+Constraints > New constraints file
+.
+Enter the information as shown, and click 
+Apply
+.
+You will now colour the blocks based on numerical attributes.
+Choose 
+Display > Display block model
+, and click 
+Apply
+.
+Open 
+litho.con
+ in 
+Graphics
+.
+Choose 
+Display > Colour model by attribute
+.
+Enter the values as shown, click 
+Refresh,
+, and click 
+Apply
+.
+Choose 
+Display > Edge and face visibility
+, clear 
+Display block edges
+ as shown, and then click 
+Apply
+.
+The visual effect is much better, as seen in the following image.
+Choose 
+Block model > Close
+.
+Note
+: To see all of the steps performed in this task, run 
+_04_assign_value.tcl
+. Click 
+Apply
+ on any forms that appear.
+Nearest neighbour
+Task: Fill the BIF zone using nearest neighbour
+Open 
+training2.mdl
+.
+Choose 
+Block Model > Display
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Display > Edge and face visibility
+, select 
+Display block edges
+ as shown, and then click 
+Apply
+.
+Choose 
+View > Data view options > View by bearing & dip
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+View > Zoom > Out
+.
+The block model is displayed.
+Choose 
+Constraints > New graphical constraint
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Estimation > Nearest Neighbour
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+On the Status bar, you can see the progress of the estimation.
+Enter the information as shown, and click 
+Apply
+.
+After the filling is completed, 
+Surpac
+ produces a report called 
+nearest_neighbour.not
+.
+Open 
+nearest_neighbour.not
+.
+Choose 
+Display > Colour model by attribute
+.
+Enter the information as shown, click 
+Refresh
+, and click 
+Apply
+.
+The constrained and coloured block model for the bif1 zone is displayed.
+Choose 
+Block Model > Save
+.
+Choose 
+Block Model > Close
+.
+Note
+: To see all of the steps performed in this task, run 
+_05a_nearest_neighbour.tcl
+. Click 
+Apply
+ on any forms that appear.
+Inverse distance
+Task: Fill the sand zone using inverse distance
+Open 
+training2.mdl
+.
+Choose 
+Block Model > Display
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+View > Data view options > View by bearing and dip
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+View > Zoom > Out
+.
+The block model is displayed.
+Choose 
+Constraints > New graphical constraint
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Estimation > Inverse Distance
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+After the filling is complete, 
+Surpac
+ produces a report called 
+training_id2.not
+.
+Choose 
+Display > Colour model by attribute
+.
+Enter the information as shown, click 
+Refresh
+, and then click 
+Apply
+.
+The constrained and coloured block model for the 
+Sand1
+ zone is displayed.
+Choose 
+Block Model > Save
+.
+Choose 
+Block Model > Close
+.
+Note
+: To see all of the steps performed in this task, run 
+_05b_inverse_distance.tcl
+. Click 
+Apply
+ on any forms that appear.
+Ordinary kriging
+Task: Fill the QPY zone using ordinary kriging
+Open 
+training2.mdl
+.
+Choose 
+Block Model > Display
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+View > Data view options > View by bearing and dip
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+View > Zoom > Out
+.
+The block model is displayed.
+Choose 
+Constraints > New graphical constraint
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Estimation > Ordinary Kriging
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+After the model is filled, 
+Surpac
+ produces a report file called 
+ordinary_kriging.not
+.
+Choose 
+Display > Colour model by attribute
+.
+Enter the information as shown, click 
+Refresh
+, and click
+ Apply
+.
+The constrained and coloured block model for the QPY zone is displayed.
+Choose 
+Block Model > Save
+.
+Choose 
+Block Model > Close
+.
+Note
+: To see all of the steps performed in this task, run 
+_05c_ordinary_kriging.tcl
+. Click 
+Apply
+ on any forms that appear.
+Task: Fill the QPY zone using dynamic anisotropy ordinary kriging
+Open 
+training2.mdl
+.
+Choose 
+Block Model > Display
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+View > Data view options > View by bearing and dip
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+View > Zoom > Out
+.
+The block model is displayed.
+Choose 
+Constraints > New graphical constraint
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Attributes > New
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Surfaces >DTM File functions > Create trend outline from DTM triangles
+.
+Enter the information as shown, and click 
+Apply
+.
+trend_outlines.str
+ is the string file that contains a closed segment with the dip and dip direction in the D1 and D2 fields.
+Choose 
+Estimation > Assign value from polygon
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Estimation > Ordinary Kriging
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+After the model is filled, 
+Surpac
+ produces a report file called 
+dae_ordinary_kriging.not
+.
+Choose 
+Display > Colour model by attribute
+.
+Enter the information as shown, click 
+Refresh
+, and click
+ Apply
+.
+The constrained and coloured block model for the QPY zone is displayed.
+Choose 
+Block Model > Save
+.
+Choose 
+Block Model > Close
+.
+Notes
+:
+To see all of the steps performed in this task, run 
+_12a_dae_ordinary_kriging.tcl
+. Click 
+Apply
+ on any forms that appear.
+You can perform dynamic anisotropy for other estimation processes, such as nearest neighbour and inverse distance.
+The search ellipsoid specifications for bearing, plunge, and dip can be read from a field in the block model or a static value.
+If the target block size is larger than the actual blocks present within a constraint (due to subblocking on constraint boundaries), the orientation information is taken from the first subblock. If the target block size is on the constraint boundary, the location of the first subblock may be outside the constraint.
+It is important that blocks which are partially within a constraint have valid orientation information at the estimated target block size. All blocks in the model must contain background orientation, that is, the local average of the orebody.
+For block model estimation functions, the same estimation results are now generated when you use the 
+Search parameters
+ form to select the dynamic anisotropy options from the 
+Bearing
+, 
+Plunge
+, and 
+Dip
+ list and when you enter values in the 
+Dip
+, 
+Bearing
+, and 
+Plunge
+ fields manually.
+When you use the dynamic anisotropy functions for a constrained block model, the estimation is now performed using the information of the correct subblock within the constraint.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

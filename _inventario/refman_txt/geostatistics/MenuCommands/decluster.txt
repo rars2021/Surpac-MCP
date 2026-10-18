@@ -1,0 +1,209 @@
+Decluster
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Decluster
+GEOVIA Surpac
+Decluster
+To run this function
+: Choose 
+Block model > Geostatistics > Decluster (decluster)
+, or...
+In the Function Chooser, type 
+DECLUSTER
+, and press ENTER.
+Fields on the 
+Declustering Parameters
+ form
+Field
+Description
+Input
+String file
+The string file (.
+str
+) that contains the point data you want to decluster.
+String range
+The string range to use for declustering. Only strings within this range are loaded and declustered.
+D-field
+The input string file.
+Trimming Limits
+Minimum
+The lower limit. Any values less than this limit are ignored in the declustering. The default value is -1E+21.
+Maximum
+The upper limit. Any values more than this limit are ignored in the declustering. The default value is 1E+21.
+Offsets
+The number of origin offsets. Each cell size is considered with this number of different starting points.
+Note
+: The number of origin offset prevents erratic results that are caused by extreme values falling into specific cells. For 3D data, use a value of 8. For 2D data, use a value of 4.
+Processing Parameters
+Operation
+The method of operation in which declustering is processed.
+Simple
+: Used to calculate a single cell size.
+Standard
+: Used to calculate a range of cell sizes, defined in the X direction. The Y and Z dimensions are scaled in the same manner as X.
+Analyse
+: Used to calculate various cell sizes in all directions. It produces a report that details the declustered means for each cell size. The result can then be used to determine the optimum cell size for which weights should be calculated. 
+Depending on which operation is selected, the declustering workflow varies, and the resulting options are dynamic.
+Operation
+Field
+Description
+Simple
+Cell Size
+X
+The cell size in X direction.
+Y
+The cell size in Y direction.
+Z
+The cell size in Z direction.
+Standard
+Cell Size
+X-Min
+The minimum cell size in the X direction.
+X-Max
+The maximum cell size in the X direction.
+X-Increment
+The amount by which the cell size increases in the X direction.
+Y
+The cell size in Y direction.
+Z
+The cell size in Z direction.
+Mean search
+Selected
+: Surpac searches for the maximum mean value (1).
+Cleared
+: Surpac searches for the minimum mean value (0).
+Analyse
+Cell Size
+X-Min
+The minimum cell size in the X direction.
+X-Max
+The maximum cell size in the X direction.
+X-Increment
+The amount by which the cell size increases in the X direction.
+Y-Min
+The minimum cell size in the Y direction.
+Y-Max
+The maximum cell size in the Y direction.
+Y-Increment
+The amount by which the cell size increases in the Y direction.
+Z-Min
+The minimum cell size in the Z direction.
+Z-Max
+The maximum cell size in the Z direction.
+Z-Increment
+The amount by which the cell size increases in the Z direction
+Mean search
+Selected
+: Surpac searches for the maximum mean value (1).
+Cleared
+: Surpac searches for the minimum mean value (0).
+Output
+Output file
+A string file (.
+str
+) is created. This file contains the original samples in D1 and the delcustering weights in D2.
+Create decluster report
+Selected
+: A summary report of the declustering, in 
+.csv
+ format, is created.
+Cleared
+: No report is created.
+Open Histogram
+Selected
+: The resulting string file is opened in Basic Statistics so that you can view the results in a histogram.
+Cleared
+: The string file is not open.
+Note
+: This option is available only if the selected operation processing method is 
+Simple
+ or 
+Standard
+.
+Analysis file
+A summary report of the declustering, in 
+.csv
+ format, is created.
+Note
+: This option is available only if the selected operation processing method is 
+Analyse
+.
+XY Scatter plot
+Selected
+: A scatter plot is created, in addition to the histogram.
+Cleared
+: A scatterplot is not created.
+Note
+: This option is available only if the selected operation processing method is 
+Analyse
+.
+Output
+After you click 
+Apply
+, the files selected in the 
+Output
+ section are created.
+Process
+Declustering is a two-step process: data input and data output.
+Data input
+Decluster uses input data from a .
+str
+ file that contains the following data:
+The points to be declustered.
+The type of value to target in the optimization (for example, minimum mean or maximum mean).
+The data associated with each point:
+A unique identifier and a physical location (X, Y, and Z coordinate).
+At least one or more attributed values, such as a geochemical assay grade.
+Data output
+Surpac converts the input data and generates the following output:
+.str
+ file: Contains the original samples in D1 and the declustering weights in D2.
+.csv
+ file: Contains a summary of the declustered results, and the mean declustered value for the data set used over a range of cell sizes.
+Histogram: Processes data from the string file, and generates a histogram. The graph shows the frequency of samples for each cell. The frequency is modified by the declustered mean weights. The height of the histogram classes change according to the weighted assays.
+Depending on which operation was selected, the workflow varies and may allow for further processing.
+Simple
+: If you selected the 
+Open Histogram
+ option, you can open the 
+results.str
+ file in Basic Statistics to view the histogram.
+Standard
+: If you selected the 
+Open Histogram
+ option, you can open the 
+results.str
+ file in Basic Statistics to view the histogram.
+Analyse
+: The report results can be shown as a table report or as a scatterplot graph. The graph shows the cell volume against the declustered mean values. Typically, one of the minimum declustered mean values and a cell with a set of dimensions that have a relationship to the deposit might be chosen from either the table or the graph.
+To view the results in a graph, convert the resulting 
+.csv
+ report into a string (.
+str
+) file:
+In Surpac, use the 
+IMPORT COORDINATES
+ function (
+File > Import > Data from many files (string)
+).
+Follow the prompts on the screen to convert the coordinates from the.
+csv
+ file to a .
+str
+ file.
+After you have converted the coordinates into a string file, open the string file in Basic Statistics.
+A histogram showing the declustered points displays.
+In this example, a curved pattern is shown. From this curve, you might choose to select one of the cells from the table that represents a low part of the curve, for example, 12000 m3 at approximately 0.28 mean.
+After you determine the preferred cell size, perform the simple declustering workflow to generate the declustering weights string file.
+See also
+Declustering
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

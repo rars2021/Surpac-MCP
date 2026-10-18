@@ -1,0 +1,33 @@
+How to apply a boundary string
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+Introduction
+ > 
+How to apply a boundary string
+GEOVIA Surpac
+How to apply a boundary string
+This function allows you to include or exclude those strings that lie inside or outside a boundary string.
+ The 
+Apply boundary
+ function is analogous to a pastry cutter. 
+The boundary is represented as a closed string consisting of one or more closed segments.
+ For the software to correctly interpret which data is inside or outside a boundary, the boundary string must be clockwise in direction.
+It is important when using this function to distinguish between spot height strings and strings which represent open or closed features, as each will be treated differently.
+ When applying a boundary string to spot heights, only those points which lie inside or outside the boundary will be saved. 
+ For feature strings, new points are created where the string line intersects the boundary.
+Note: This function is a file tool based function, so the files do not need to be loaded into graphics for Surpac to process the data.
+From the 
+File tools
+ menu, select 
+Apply boundary string
+, complete the form, then click 
+Apply
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

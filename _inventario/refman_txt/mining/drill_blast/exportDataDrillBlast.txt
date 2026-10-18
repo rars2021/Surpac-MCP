@@ -1,0 +1,434 @@
+Export data (Drill and blast)
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Blast design
+ > 
+Database
+ > 
+Export data
+GEOVIA Surpac
+Export data
+You can use this function to unload data from your database into text 
+ files. This is useful for checking your data, making backups, and for transferring 
+ data to another database or to a different computer system.
+Prerequisites:
+ A database is open.
+To run this function:
+ Choose 
+Database > Database > Export data
+, or 
+Design > Blast design > Database > Export data
+, or...
+In the 
+Function Chooser
+, type UNLOAD DATABASE, and press ENTER.
+Fields on the 
+Select format file for load/unload
+ form
+Field
+Description
+Database Name
+Read-only. The name of the database you are unloading data from.
+Format File Name
+The name of the format file. If you type a new name, and confirm the creation of the file, the 
+Select database tables to include in format
+ form is displayed. 
+ If the format file already exists, the 
+Unload tables to text files
+ form is displayed.
+Report file name
+The name of a report file to hold any errors or information messages that occur during the export.
+Format
+The file type and file extension of the report file.
+After you click 
+Apply
+, if you typed the name of a new format file, the 
+Select database tables to include in format
+ form is displayed. Otherwise, the 
+Unload tables to text files
+ form is displayed.
+Fields on the 
+Select database tables to include in format
+ form
+Field
+Description
+Include all tables
+Selected: In the 
+Include
+ column, all check boxes are selected.
+Cleared: In the 
+Include
+ column, all check boxes are cleared.
+Space fill all tables
+Selected: In the 
+Space Fill
+ column, all check boxes are selected.
+Cleared: In the 
+Space Fill
+ column, all check boxes are cleared.
+Available only for FREE fields and only relevant when outputting 
+.text
+ files from a database.
+Table Name
+Read-only. The names of each table in the database.
+Include
+Whether or not to include the table in the format file.
+Format
+FREE: This is suitable when the fields in the text file are separated 
+ by a specified delimiter, such as a comma.
+FIXED: This is suitable when the fields to load are in specific columns that have a fixed length.
+Delimiter
+The delimiter is the character that separates fields in the 
+ text file that you are about to load.
+Available only for FREE fields. 
+Space Fill
+Selected: A space is output after the delimiter.
+Cleared: No space is output after the delimiter.
+Available only for FREE fields and only relevant when outputting 
+.text
+ files from a database.
+Text Qual.
+ The text qualifier is placed around any text and memo fields in the 
+ database, allowing you to have special characters (for example line breaks) in a text field. It is strongly recommended that you use a text qualifier at all times, but is only essential if the text field contains 
+ either line breaks, or the character defined as your delimiter.
+Available only for FREE fields.
+For the qualifier to be correctly read into the database, the qualifier 
+ must be doubled. For example, the following is a valid text file, as output 
+ by Surpac and some other database products. It uses a comma delimiter 
+ and a double quote text qualifier. The following field value : 
+This is a test of "double" quotes
+Will be output to a text file out of Surpac as: 
+"This is a test of ""double"" quotes"
+When this field is read back, the doubled quotes ("") will be 
+ converted back to a single quote (") and so the data is not changed. 
+If the data did not contain the double quotes, however (for example 
+ the following) : 
+"This is a test of "double" quotes"
+The data would be read into Surpac as 
+This is a test of quotes
+because it stops reading at the first quote, and begins again at the second 
+ one. 
+For some field values, this could cause validation problems. For this 
+ reason, the qualifier must match what appears in the data. Another reason 
+ that the qualifier chosen when loading a text file must be correct, is 
+ that nothing may be loaded from the text file into the database. Loading 
+ to the database only begins when the text qualifier is first encountered.
+When you click 
+Apply
+, the 
+Select fields to include in format
+ form is displayed.
+Fields on the 
+Select fields to include in format
+ form
+Field
+Description
+Table Name
+Read-only. The names of each table in the database.
+Field Name
+Read-only. All the field names of the selected tables.
+Include
+Whether or not to include the field in the format file.
+Column
+For a FREE format field, this field shows 
+ the column number in the text file. The column before the first 
+ designated delimiter in the text file is column one. The column that follows 
+ the delimiter is column two, and so on.
+For a FIXED format field, this field shows 
+ the start position of the field in the text file. The first position is 
+ column one with the column numbers incremented for each character position 
+ on the line.
+Length
+Length is writeable only for FIXED format fields. It is the 
+ length of the field from the start column.
+Format
+Read-only. Shows whether the field is FREE format or FIXED format.
+Click 
+Apply
+ to display the 
+Unload database tables to text files
+ form.
+Fields on the 
+Unload database tables to text files
+ form
+Field
+Description
+Table Name
+Read-only. The names of the tables in the database.
+Text File Name
+The name of the text file to unload data into.
+You can leave this field blank if you do not want to unload a particular 
+ table. This feature enables you to reuse format files where there are more 
+ tables included than you want to unload at a particular time.
+Click 
+Apply
+ to display the 
+Define query constraints
+ form. This is displayed so that you can constrain the data to unload if you want. 
+ If you do not wish to constrain the data leave the 
+Define query constraints
+ form blank. 
+If you are unloading the collar table, the constraint is applied to the collar table to determine which drillholes to unload. If you are not unloading the collar table, the 
+Define query constraints
+ form is displayed for each of the tables which 
+ you are unloading. The constraints applied to each table have no relationship 
+ to each other. For example, any constraints you make to the survey 
+ table have no effect on the constraints that you might 
+ apply to the assay table.
+Fields on the 
+Define Query Constraints
+ form
+Field
+Description
+Constraint name
+The letter associated with the constraint. This is the same as the position of the 
+Constraint values
+ table. 
+You can use these letters to create a constraint expression in the 
+Constraint combination
+ field. For example, you might create constraint 
+a
+, of constraint type STRING, where the extent is Z, and constraint 
+b
+, of constraint type DTM, which is defined as above 
+contact.dtm
+.
+Constraint type
+The type of constraint you want to apply. Options are:
+CONSTRAINT
+: Drill holes inside or outside of an existing constraint that is defined in a constraint file.
+3DM
+: Drill holes inside or outside of one or more closed, valid objects.
+DTM
+: Drill holes above or below a surface.
+STRING
+: Drill holes inside or outside of closed segments of one or more strings.
+TABLE
+: Drill holes inside a specific field in a database table.
+Constraints file
+The name and location of a constraint file that you have previously created and saved.
+Notes
+: 
+This field is available only if you selected 
+CONSTRAINT
+.
+The constraint file can be in the format 
+.xdbc
+Inside
+Selected: Drill holes within the constraint file, 3DM, or string are selected.
+Cleared: Drill holes outside the constraint file, 3DM, or string are selected.
+Note
+: This field is available only if you selected 
+CONSTRAINT
+, 
+3DM
+, or 
+STRING
+.
+3DM file
+The name and location of the 3DM file you want to use to constrain the drill holes.
+The 3DM must also be consistent. 
+ That is, trisolations cannot intersect each other or define a common or touching surface.
+Note
+: This field is available only if you selected 
+3DM
+.
+Id range
+The ID range for the 3DM.
+Note
+: This field is available only if you selected 
+3DM
+.
+Object range
+The objects in the 3DM or DTM that you want to use to constrain the drill holes. If you leave this field blank, all objects are used. All objects that you specify must be closed and they must be set to solid or void.
+Note
+: This field is available only if you selected 
+3DM
+ or 
+DTM
+.
+Trisolation range
+The trisolations of the objects in the 3DM or DTM that you want to use to constrain the drill holes. If you leave this field blank, all trisolations are used. All trisolations specified must be closed and be set to solid or void.
+Note
+: This field is available only if you selected 
+3DM
+ or 
+DTM
+.
+DTM file
+The name and location of the DTM file that you want to use to constrain the drill holes. Only the drill holes of the database that are within the boundary string of the DTM are affected by the constraint.
+Notes
+: 
+To use a DTM as a constraint, the DTM must be created by 
+CREATE DTM
+. 
+This field is available only if you selected 
+DTM
+.
+Above
+Selected: Drill holes above the DTM, plane, X plane, Y plane, or Z plane are selected.
+Cleared: Drill holes below the DTM, plane, X plane, Y plane, or Z plane are selected.
+For a DTM created on the XY plane, the portion of a drill hole that is considered above the DTM is the portion physically above the DTM.
+For DTMs created on other planes, the portion of a drill hole that is considered above the DTM is the portion lying in the 'towards' direction of the plane (along the section's Z-axis away towards your viewpoint). For example, if a DTM was created using the active plane and the active plane was:
+a vertical plane resulting from VERTICAL SECTION LOOKING EAST, then the 'towards' direction is to the West. The portion of the drill hole that is to the West of the DTM will be considered above the DTM.
+a vertical plane resulting from VERTICAL SECTION LOOKING WEST, then the 'towards' direction is to the East. The portion of the drill hole that is to the East of the DTM will be considered above the DTM.
+a vertical plane resulting from VERTICAL SECTION LOOKING NORTH, then the 'towards' direction is to the South. The portion of the drill hole that is to the South of the DTM will be considered above the DTM .
+a vertical plane resulting from VERTICAL SECTION LOOKING SOUTH, then the 'towards' direction is to the North. The portion of the drill hole that is to the North of the DTM will be considered above the DTM.
+Note
+: This field is available only if you selected 
+DTM
+.
+String file
+The name and location of the string file that you want to use to constrain the drill hole.
+Note
+: This field is available only if you selected 
+STRING
+.
+ID range
+The ID range of the string file.
+Note
+: This field is available only if you selected 
+STRING
+.
+Extent
+The direction in which to extend the string file. Options are; X, Y, and Z.
+Note
+: This field is available only if you selected 
+STRING
+.
+Lower bound
+The lower extent to extend the string file. If you leave this field blank, the coordinates of the minimum point of the drill hole, in the direction specified, are used.
+Note
+: This field is available only if you selected 
+STRING
+.
+Upper bound
+The upper extent to extend the string file. If you leave this field blank, the coordinates of the maximum point of the drill hole, in the direction specified, are used.
+Note
+: This field is available only if you selected 
+STRING
+.
+String range
+The range of strings in the string file that you want to use to constrain the drill hole. If you leave this field blank, all strings are used. All strings must be closed.
+Note
+: This field is available only if you selected 
+STRING
+.
+Segment range
+The range of segments in the string file that you want to use to constrain the drill hole. If you leave this field blank, all segments are used. All segments must be closed.
+Note
+: This field is available only if you selected 
+STRING
+.
+Select table
+The name of the database table that you want to use to constrain the drill hole.
+Note
+: The table names for only the active database are available in this list.
+Field Name
+The name of the field, from the database table, that you want to use to constrain the drill hole. If you leave 
+Field Name
+ blank, all records in the table are selected.
+Operand
+The mathematical operation that defines the constraint. The operands are:
+ < less than
+ <= less than or equal to
+ > greater than
+ >= greater than or equal to
+ <> not equal to
+ = equal to
+Constraint Value
+The value for the constraint. Press TAB to add an additional row, or right-click in the left column to add or remove constraint rows.
+When you have multiple constraint rows, Surpac returns only the records that pass all the constraints. However, you can use the 
+hole_id
+ field and the = operator to return records that pass only one of the constraints. In that situation, an OR operator is used between the constraints. For example, the following constraint would return two records:
+ hole_id = WRC075
+ hole_id = WRC044
+Examples:
+ For a surveying example, to select all the survey stations with a specific status, you could add a constraint: 
+status = C
+The 
+Constraint Value
+ for this constraint is C.
+To select drillholes or survey stations in a particular area, you could add three constraints:
+ y < 9010.000
+ x > 2450.000
+ z >= 705.000
+To select all of the holes where the collar is on a specific bench of an open pit, you could enter two constraints similar to these:
+ z > 149
+ z < 151
+Load .sdb constraint file
+Selected: The 
+Load
+ button is available.
+Cleared: The 
+Load
+ button is not available.
+Load
+Loads a constraint from the 
+.dbc
+ file you choose.
+Note
+: Normally, a set of constraints is suitable for only the table on which it was created, or for tables that have the same or a very similar structure.
+Add
+Add the constraint to the 
+Constraint values 
+table.
+Clear
+Remove a constraint from the 
+Constraint values
+ table.
+Start again
+Remove all constraints from the 
+Constraint values
+ table.
+Constraint values
+The list of constraint expressions that you want to apply to the drill hole. Each row is one expression.
+Keep drillholes partially in the constraint
+Selected: Drill holes that have any part assessed as being in the constraint are kept.
+Cleared: Only drill holes that have a centroid that meets the criteria of the constraints are kept.
+Caution
+: If you keep drill holes partially in the constraint and use the database summary report, without using a volume adjustment factor, you will overestimate your resource. 
+Note
+: The 
+Keep drill holes partially in the constraint
+ option is not available when you are creating a new database by applying a constraint to an existing database.
+Constraint combination
+The boolean expression you use to combine the constraints that appear in the 
+Constraint values
+ table. The two boolean operators you can use are AND and OR. You identify the constraints to combine using the letter it is assigned in the 
+Constraint name
+, for example, 
+a AND b
+. Another example is 
+a OR b OR c
+.
+If you leave 
+Constraint combination
+ empty, all constraints are combined using the AND operator.
+Save constraint to
+The name and location of the file to save the constraints you have set up.
+ If you ran the 
+New constraint file
+ command or you want to save the constraints to a file, you must specify a file name.
+ The constraints file effectively contains a list of drill holes that matched the constraint 
+at the time when you created the constraint
+.
+Note
+: You can save the constraint in the format 
+.xdbc
+.
+Output
+Data is unloaded to text files from the database. The Message window displays messages to inform you of the progress.
+Messages
+Message
+Description
+Error detected in the database mapping. Check the .ddb file and ensure that all the table columns are mapped to the existing columns in the database.
+The database was not mapped correctly.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,76 @@
+Sample Neighbourhood Analysis - Load Model For Block Selection
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Interpolator
+ > 
+Sample neighbourhood analysis
+ > 
+Load model for block selection
+GEOVIA Surpac
+Load Model For Block Selection
+In any estimation process it is important to determine the quality of the estimations that have been made. 
+ The sample neighbourhood analysis allows you to do this for selected blocks or for the entire model. 
+ To perform the neighbourhood analysis for selected blocks you must graphically select the blocks for which the analysis is to be performed. 
+To run this function:
+ Choose 
+Block model > Interpolator > Sample neighborhood analysis > Load model for block selection
+ The selected block neighbourhood analysis produces, for each selected block:
+A spreadsheet file summarising the estimation parameters and the samples that used to estimate the block. 
+ This is a quantitative assessment of the block estimation.
+A number of strings files that will be used by the 
+Display selected block analysis
+ function to give a visual assessment in the 3D graphics display of the search ellipsoid and the samples used to estimate the block grade.
+Select the block model and choose Apply to load and display the block model in the 3D graphics window. 
+ After the block model is loaded Interpolator will ensure it contains an attribute named 
+1_interpolator
+. 
+ This attribute is used to store the unique integer values to identify the blocks for which the analysis is to be performed. 
+ The attribute is named 
+1_interpolator
+ as a convenience so that it appears first in the list of attributes displayed when you use the 
+Attributes->Edit attributes for one block
+ function.
+The process from this point is manual and requires you to identify the blocks for which the neighbourhood analysis and assign a unique integer value to the 
+1_interpolator
+ attribute by using various block model display capabilities. 
+ The steps typically used to successfully identify a number of blocks to used in a neighbourhood analysis are described below.
+Add a graphical constraint to restrict the block model display to the region in which the blocks have had grade values estimated.
+Load the sample string file that contains the sample values.
+If the strings are displayed as lines, erase the lines by using the 
+Display-> Hide strings -> In a layer
+ function and then use the 
+Display->Point->Markers
+ function to show a marker at the location of each sample point.
+To select blocks for neighbourhood analysis you must choose 
+Attributes->Edit Attributes for One Block
+ from the 
+Block model
+ menu.
+Select the blocks for which the neighbourhood analysis is required and enter a unique integer value into the 
+1_interpolator
+ attribute for each selected block.
+The greatest benefit in understanding the quality of the estimation will be obtained by selecting blocks regions of varying data support.
+After all the blocks for which the neighbourhood analysis have been selected choose 
+Interpolator->Run selected block analysis
+ from the 
+Block model
+ menu to run the neighbourhood analysis.
+If you expect to run the neighbourhood analysis on the selected blocks again you may find it convenient to save the model to a new model file after the block numbers for analysis have been saved to the 
+1_interpolator
+ attribute.
+ Choose 
+Block model->Save As
+ to save the model to do this. 
+ At this point you can run the neighbourhood analysis for the selected blocks by choosing 
+Interpolator->Run selected block analysis
+ from the 
+Block model
+ menu.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

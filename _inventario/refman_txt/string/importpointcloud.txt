@@ -1,0 +1,64 @@
+Import point cloud
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+File
+ > 
+Import
+ > 
+Point cloud
+GEOVIA Surpac
+Import point cloud
+You can use this function to import and load a point cloud file.
+To run this function:
+ Choose 
+File > Import > Point cloud
+, or...
+In the 
+Function Chooser
+, type CLOUD IMPORT (PCI), and press ENTER.
+Fields on the 
+Import point cloud
+ form
+Field
+Description
+Define the point cloud file
+Location
+The name and location of the point cloud file (with the file extension) you want to import.
+Define the folder to save the cached data
+Name
+The name of the cache folder created when you load the point cloud file. The cache folder contains the point coordinates.
+Note
+: If this field is blank, by default the name of the cache folder will be same as the name of point cloud file.
+Output
+The point cloud file is imported and loaded, a cache folder is created in the directory that contains the point cloud file, and a metadata file (
+.dspc
+) is generated in the current working directory. 
+In the absence of point cloud file, such as, 
+.laz
+, 
+.las
+, 
+.asc
+, 
+.xyz
+, and 
+.xyzrgb
+, you can use the metadata file in the corresponding cache folder to display the point cloud file in 
+Graphics
+.
+Note
+: You cannot view the colors in the 
+Graphics
+ for a point cloud file, with 
+.xyz
+ extension and having color data. To view the color data in 
+Graphics
+, rename the file in the File Explorer to have 
+.asc
+ extension and then import the file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

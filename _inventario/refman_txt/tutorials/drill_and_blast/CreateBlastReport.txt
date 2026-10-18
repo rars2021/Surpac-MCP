@@ -1,0 +1,91 @@
+Create a Blast Report
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Drill and Blast
+ > 
+Drill and Blast Tutorial
+ > 
+Task: Recall the pit pickup string file and blast pattern
+GEOVIA Surpac
+Creating a blast report
+Task: Recall the pit pickup string file and blast pattern 
+Click 
+Reset graphics
+.
+Open 
+bench960_950.str
+ in 
+Graphics
+.
+Choose 
+Display > Display loaded blastholes
+.
+Enter the information as shown, and click 
+Apply
+.
+(missing or bad snippet)
+Enter the information as shown, and click 
+Apply
+.
+The blast pattern and pit pickup are displayed in 
+Graphics
+. 
+Task: Generate a blast summary report
+Choose 
+Report > Blast summary
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: There are three options for the report type. Usually, the consolidated report is the best option to select, because it will produce a report in most situations, even if some information is not available. For example, if the blast pattern contains two rock classifications but the blast solid contains only one object/trisolation, a detailed report cannot be produced. This is because there is no way to determine what proportion of the volume belongs to which rock classification. In this case the consolidated report will still produce a report using the total combined volume.
+Enter the information as shown, and click 
+Apply
+.
+The file 
+bp1.not
+ is displayed.
+Note
+: The option 
+Override blast solid details
+ allows you to temporally override the blast solid details when producing a blast report. To generate a complete blast report, the blast solid detail entries for 
+Blast pattern
+ and 
+Rock mass Classification
+must match
+ the information stored in the database for the specified blast pattern. By selecting 
+Override blast solid details
+ , a second panel is enabled, from which you can select values to temporarily use to generate the blast report.
+Note
+: To see all of the steps performed in this task, run macro 
+04a_blast_report.tcl
+. 
+ You need to click 
+Apply
+ on any forms presented.
+Task: Generate a blast work order report
+Choose 
+Report > Work order
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+The file 
+work_order_bp1.not
+ is displayed.
+Note
+: To see all of the steps performed in this task, run macro 
+ 04b_blast_work_order.tcl
+. 
+ You need to click 
+Apply
+ on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

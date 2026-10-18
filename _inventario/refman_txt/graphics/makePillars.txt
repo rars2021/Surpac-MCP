@@ -1,0 +1,85 @@
+Make pillars
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Underground tools
+ > 
+Room & pillar from centrelines
+GEOVIA Surpac
+Make pillars
+This function allows you to create a set of closed roadway and pillar outlines to represent the workings of an underground room and pillar mine.
+To run this function:
+ Choose 
+Design > Underground tools > Room & pillar from centrelines
+, or 
+Underground design > Tools > Room & pillar from centerlines
+, or...
+In the 
+Function Chooser
+, type MAKE PILLARS, and press ENTER.
+The pillar and roadway strings are created by defining:
+the roadway centre line strings and
+the roadway widths
+Make Pillars
+ is intended for use in situations where the centre line strings define mine workings which are two dimensional. 
+ Undesirable intersections are likely to result if the centre line strings define true three dimensional workings.
+Fields on the 
+Make pillars from road centre lines
+ form
+Field
+Description
+Road width from desc field
+Selected. The width for each roadway is in the description field of the first point in each segment. 
+ The description field number is specified in 
+Desc field number
+.
+Cleared. The same road width applies to all roadways. 
+ The roadway width is entered for one of the following prompts.
+Desc field number
+The number of the description field which contains the roadway width. This field is available only when 
+Road width from desc field
+ is selected.
+Road width
+The roadway width to be used for all roads. This field is available only when 
+Road width from desc field
+ is cleared.
+CL string range
+The range of centre line strings to be used to generate the roadway and pillar outlines. 
+ All segments of these strings are used. 
+ Only strings which exist in the active layer are used.
+Output
+Each of the centre line strings is expanded, using the appropriate width, into a roadway outline. 
+ The roadway outlines are then merged by removing all intersections to create a set of closed segments. 
+ The string number of the new segments is the design string number. The changes are displayed in 
+Graphics
+.
+Messages
+Message
+Description
+Invalid width in description field
+The contents of the specified description field in one of the centre line segments is not a valid numeric value which means it cannot be used as a roadway width. 
+ The function will not produce any results.
+No roadway strings to form pillars
+The string range specified did not have any segments which existed in the active layer and therefore the function cannot continue.
+Error joining segments
+For some reason it was not possible to join the created roadway and pillar segments to form a closed set of segments. 
+ If this occurs numerous unjoined segments will be created which represent the shapes.
+Note
+: There are some situations in which you see erroneous results if you run 
+Make Pillars
+. 
+ If unexpected errors occur when using this function, check whether the following circumstances exist in your centre line strings. 
+ In addition a pair of red circles will mark the region where the problem exists. Use WINDOW IN to zoom in on the red circles to identify the problem.
+Avoid having centre line strings which are coincident for a portion of their length. 
+ Crossing centre lines are valid.
+Avoid having centre lines which diverge at very shallow angles.
+Avoid having centre lines which double back on themselves.
+Avoid having consecutive duplicate points in your centre lines.
+Avoid having centre lines which start or finish on the edge of where a road outline will be created.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

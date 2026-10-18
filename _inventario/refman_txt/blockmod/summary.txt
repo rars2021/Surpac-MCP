@@ -1,0 +1,128 @@
+Model Summary
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Display
+ > 
+Summary
+GEOVIA Surpac
+Block model summary
+This function gives a summary of the block model definition, and details of attribute types and background values.
+To run this function:
+ Choose 
+Block model > Block model > Summary 
+, or 
+Block model > Display > Block model summary 
+, or...
+In the 
+Function Chooser
+, type BM MODEL SUMMARY, and press ENTER.
+Select a block using the 
+Point/Triangle/Block
+ selection mode, right-click in 
+Graphics
+, and then choose 
+Block model summary
+ from the context menu.
+This form shows details only for the block model that is currently displayed in 
+Graphics
+. All values on the form (excluding those related to saving the block model summary) are read-only.
+Fields on the 
+Block model summary
+ form
+Field
+Description
+Block Model
+Name
+The name of the current block model.
+Description
+The description of the current block model.
+Block Model Geometry
+Min Coordinates
+The minimum, or origin, X, Y, and Z coordinates for the block model. 
+Max Coordinates
+The maximum, or extent, X, Y, and Z coordinates for the block model.
+User block Size
+The X, Y, and Z dimensions for the user block size. This block size is used as the reporting unit for block model reports. It also determines the dimensions of the final volume for the model.
+Min. block Size
+The minimum block size is a restriction of Surpac standard models. A block model is defined as a collection of user blocks. If the model definition allows sub-blocking, then there is a minimum block size using a 1 = 0.5, 0.25, 0.125 sub-blocking schema.
+Note
+: Vulcan, Datamine, and free block models do not have a minimum cell size. They have fixed parent cells and children cells of essentially any size. 
+Rotation
+The 
+Bearing
+ (direction of the y axis), 
+Dip
+ (direction of the x axis), and 
+Plunge
+ (direction of the z axis) of the block model.
+Note
+: Because 
+rotation is defined
+ differently for Maptek Vulcan block models and 
+Surpac
+ block models, a Vulcan block model will have different rotation values when it is imported into 
+Surpac
+.
+Block Summary
+Total No. Blocks
+The total number of blocks in the block model. The number is calculated using the 
+User block Size
+.
+Storage Efficiency %
+The block model employs schemes to aggregate blocks where possible (to save on storage requirements). 
+ This value gives an indication of the effect of such aggregation where 0% means there is no aggregation of blocks (that is, each block is stored explicitly).
+Attributes
+The 
+Attributes
+ table lists all attributes in the block model.
+Name
+The attribute name.
+Type
+The data type of the attribute.
+Decimals
+The number of decimal places used for the attribute values.
+Background
+The background value of the attribute.
+Description/Expression
+A textual description of the attribute or, if it is a calculated attribute, the calculated expression.
+Save Summary?
+Selected: The block model summary is saved to the specified file.
+Cleared: The block model summary is not saved.
+Output Report File Name
+The name with which the block model summary is saved. If you enter only a name, the file is saved in the current working directory. Alternatively, you can click the ellipsis to locate the directory where you want to save the file.
+Note
+: This option is available only when 
+Save Summary?
+ is selected.
+Output Report File format
+The file format used when saving the block model summary. The available options are:
+.not: Surpac Note File
+.csv - Comma Separated (Spreadsheet)
+.htm - Hypertext Markup Language (Web)
+.html - Hypertext Markup Language (Web)
+.rtf - Rich Text Format (Microsoft Word)
+.pdf - Adobe Acrobat
+.ps - Postscript
+Note
+: This option is available only when 
+Save Summary?
+ is selected.
+Choose 
+Apply
+ from the 
+BLOCK MODEL SUMMARY
+ form to return to the 
+BLOCK MODELLING
+ menu.
+Messages
+The message 
+Compiling Model Summary...please wait
+is written to the message window.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

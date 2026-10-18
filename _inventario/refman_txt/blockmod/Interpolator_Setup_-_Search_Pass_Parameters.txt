@@ -1,0 +1,69 @@
+Interpolator Setup - Search Pass Parameters
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Block modelling
+ > 
+Interpolator Setup - Search Pass Parameters
+GEOVIA Surpac
+Interpolator Setup - Search Pass Parameters
+Interpolator
+ allows you to run multiple expanded search passes whilst maintaining the estimated grades from the initial search (pass 1). 
+ The second and third search pass distances are based on the initial search distances but are expanded by a multiplication factor. 
+ For example, if the initial search had a radius of 100m a pass factor of 2 would create a radius of 200m. 
+ Minimum and maximum numbers of samples can be set for each search pass. 
+ The pass number can be recorded in a field nominated in the parameter file.
+Run
+A unique integer. Interpolator ensures the Run number is synchronised across all the data entry tables.
+First Pass
+Tick the checkbox if you want to record the pass number of the estimation run in a block model attribute. 
+ Recording the pass number in a block model attribute is helpful for subsequent auditing of the estimation results. 
+ If ticked, 
+Interpolator
+ will record a pass number of 
+1
+ in the 
+Field to Store Pass Number
+ attribute of the block model.
+This option maybe used if a block model already has existing grade information in the estimated field. 
+ All re-estimated blocks will be assigned a pass number of 
+1.
+ All remaining blocks in the constraint are assigned a value of
+ 0
+.
+If 
+First Pass
+ is left unchecked, no record of pass number will be made.
+You must add an attribute to the block model to contain a pass number for each element if multiple passes are to be used. 
+ This field is then nominated as the 
+Field to Store Pass Number
+ in the block model.
+Second Pass
+Tick the check box to indicate if a second pass estimation run with an expanded search is to be performed. 
+ The 
+First Pass
+ checkbox must be selected before a second pass is allowed.
+Second Pass Factor
+Enter the multiplication factor to expand the initial search radius. A typical value is 2.0.
+Second Pass Minimum Samples
+This allows a different lower limit on the number of samples to use for the estimation than specified for the initial search. A typical value is 2.
+Second Pass Maximum Samples
+This input allows a different upper limit on the number of samples to use for the estimation than specified for the initial search. A typical value is 25.
+Third Pass
+Tick the checkbox to indicate if a third pass estimation run with an expanded search if to be performed. 
+ The 
+First Pass
+ and 
+Second Pass
+ checkboxes must be selected before a third pass is allowed.
+Third Pass Factor
+Enter in a multiplication factor to expand the initial search radius.
+Third Pass Minimum Samples
+This input allows a different lower limit on the number of samples to use for the estimation than specified for the initial search.
+Third Pass Maximum Samples
+This input allows a different upper limit on the number of samples to use for the estimation than specified for the initial search.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

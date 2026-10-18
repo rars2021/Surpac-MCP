@@ -1,0 +1,42 @@
+Built-In Commands - continue manual page
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+TCL
+ > 
+TCL Commands
+ > 
+A - E
+ > 
+continue
+GEOVIA Surpac
+continue
+NAME
+continue - Skip to the next iteration of a loop
+SYNOPSIS
+continue
+DESCRIPTION
+This command is typically invoked inside the body of a looping command such as 
+for
+ or 
+foreach
+ or 
+while
+. It returns a TCL_CONTINUE code, which causes a continue exception to occur. The exception causes the current script to be aborted out to the innermost containing loop command, which then continues with the next iteration of the loop. Catch exceptions are also handled in a few other situations, such as the 
+catch
+ command and the outermost scripts of procedure bodies.
+KEYWORDS
+continue, iteration, loop
+Copyright
+ © 1993-1994 The Regents of the University of California.
+Copyright
+ © 1994-1996 Sun Microsystems, Inc.
+Copyright
+ © 1995-1997 Roger E. Critchlow Jr.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

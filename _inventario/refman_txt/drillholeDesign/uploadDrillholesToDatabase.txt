@@ -1,0 +1,58 @@
+Upload Drillholes to Database
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Drillhole Design
+ > 
+Upload Drillholes to Database
+GEOVIA Surpac
+Upload Drillholes to Database
+You can use this form to upload the newly created drillholes (using the CREATE DRILLHOLE function) to a geological database using the UPLOAD DRILLHOLES TO DATABASE (UDD) function.
+If the database already contains a drillhole with the same name, the drillhole is not uploaded as only unique drillholes are uploaded into the database.
+Prerequisites:
+A single or multiple drillholes are created.
+To run this function:
+ Choose 
+Design
+ > 
+Drillhole Design
+ > 
+Upload drillholes to database
+ or 
+In the 
+Function Chooser
+, type UPLOAD DRILLHOLES TO DATABASE (UDD), and press ENTER.
+Note
+: If you are already connected to a database the 
+Select database
+ form is not displayed. You must close the database first.
+Fields on the 
+Select database
+ form
+Field
+Description
+Database name
+The name of the 
+.ddb
+ file that you want to select. 
+Output
+One or more drillholes are uploaded to the selected database.
+Messages
+Message
+Description
+drillhole_layer does not exist. Create a drillhole using the CDHL function to create a drillhole_layer.
+The drillhole layer does not exist. Create a drillhole layer and then save the drillhole in a database.
+drillhole_layer is empty. Create a drillhole using the CDHL function.
+The drillhole layer is empty. Create a drillhole layer and then save the drillhole in a database.
+The loaded database already contains the drillhole with Hole ID <hole_id>.
+A duplicate drillhole ID exists in the loaded database.
+See also
+Create drillholes
+Target drillholes
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

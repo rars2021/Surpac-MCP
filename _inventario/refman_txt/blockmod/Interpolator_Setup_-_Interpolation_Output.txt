@@ -1,0 +1,38 @@
+Interpolator Setup - Interpolation Output
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Block modelling
+ > 
+Interpolator Setup - Interpolation Output
+GEOVIA Surpac
+Interpolation output
+The interpolation out parameters allow you to nominate a name for the output document file and has a choice of keeping and naming additional block model fields such as distance to nearest composite, average distance to composite, number of composites and kriging variance.
+Run
+A unique.integer. Interpolator ensures the 
+Run
+ number is synchronised across all the data entry tables.
+Output Report File Name
+Enter the name of the formatted Microsoft Excel spreadsheet that will be created to contain all parameters and file information used in the interpolation run. 
+ The spreadsheet is created when Interpolator is run.
+Keep Interp. Output
+Tick the check box to store various interpolation parameters in specified attributes of the block model. 
+ The estimation parameters that can be stored in named attributes are:
+DNS Field
+ – Enter the name of the attribute in which the Distance to nearest sample will be stored.
+Av Dist Field
+ – Enter the name of the attribute in which the Average distance to sample will be stored.
+No Samples Field
+ – Enter the name of the attribute in which the Number of samples will be stored.
+Krig Var Field
+ – Enter the name of the attribute in which the Kriging variance will be stored.
+Interpolator
+ automatically passes all parameter and file information to a pre-formatted 
+EXCEL
+ spreadsheet template. 
+ A single spreadsheet is created for each interpolation run.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

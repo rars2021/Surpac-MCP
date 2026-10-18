@@ -1,0 +1,66 @@
+File function point cloud clean
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud file functions
+ > 
+File function point cloud clean
+GEOVIA Surpac
+File function point cloud clean
+You can use this function to remove outlier points that act as noise when you generate a 2D or 3D solid. These outlier points can be generated in many ways, for example, a drone scanner picking up dust above the surface, and this data should not be considered during meshing. This function provides a method to find and remove outlier points that are far from the larger collection.
+Points are removed by creating a fitting plane in a collection of points, and then performing a distance test to a plane. For each point, a fit plane is created based on the points found within a given radius, or its nearest neighbours. If the distance between a plane and a point is greater than the outlier distance, the point is removed. This process is repeated for every point.
+To run this function:
+ Choose 
+Surfaces > Mesh tools > File function point cloud clean
+, or 
+Solids > Mesh tools > File function point cloud clean
+, or
+In the 
+Function Chooser
+, type CLOUD FILE CLEAN (PCCF), and press ENTER.
+Fields on the 
+Point cloud file cleaner
+ form
+Field
+Description
+Input
+Point cloud file
+The point cloud file from which you want to remove outlier points.
+Settings
+Outlier distance
+ The maximum allowable distance of a point in the plane. If a point is further away than this distance, the point will be removed. 
+Plane Search Method
+The plane search method you want to use. The available options are:
+Radius
+Nearest neighbour
+Search Parameters
+Search Radius
+The search distance for points in the plane. The search distance must be large enough to capture at least six points.
+Note
+: This field is available only when the 
+Radius
+ option is selected in the 
+Plan Search Method
+ field.
+Number of points
+The number of neighbours around each point in the plane.
+Note
+: This field is available only when the 
+Nearest neighbour
+ option is selected in the 
+Plan Search Method
+ field.
+Output
+Location
+The location where you want to save the new point cloud. 
+Output
+The outlier points that act as noise are removed when you generate a 2D or 3D solid. The point cloud file in 
+.dspc
+ format and cache folder are created in the working directory. The percentage cleaned and total number of points before and after performing the CLOUD FILE CLEAN function are displayed in the output window.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

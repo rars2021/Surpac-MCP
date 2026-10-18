@@ -1,0 +1,161 @@
+Stope shape optimizer multiple
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Stope shape optimizer
+ > 
+Stope shape optimizer multiple
+GEOVIA Surpac
+Stope shape optimizer multiple
+You can use this form to run multiple stope shape optimizer project files (
+.xml
+) concurrently. 
+Prerequisites:
+The stope shape optimizer project files (
+.xml
+) you want to run are available. 
+The associated block model is available.
+Any associated stope control files are available.
+Note
+: If a stope control file is used by a surface, then the DTM and string file for the surface are required. If a stope control file is used by a model, then the block model is required.
+To run this function:
+ Choose 
+Block model > Block model > Stope shape optimizer multiple
+ or 
+Design > Stope shape optimizer > Stope shape optimizer multiple
+, or
+In the 
+Function Chooser
+, type STOPE OPTIMIZER MULTIPLE or SSOM, and press ENTER.
+Fields on the 
+Run multiple stope shape optimization projects
+ form
+Field
+Description
+Project file definition
+ Project file name
+The names of the input stope shape optimizer project files (
+.xml
+) that will be run. Each file is listed on a separate row. 
+Tip
+: To add:
+ a file, in an empty row, click the ellipsis, browse to a folder, and then select the file
+a new (empty) row, right-click the number of an existing row, and click 
+Insert
+ or 
+Add
+Progress (%)
+Displays the progress completed (in percentage) by each project in the background. You can view the progress bar after you click the 
+Run all
+ button to run the selected stope shape optimizer project files (
+.xml
+).
+Validate all button
+Checks for any errors with the results files associated with the stope shape optimizer project files (
+.xml
+):
+If two or more stope shape optimizer project files (
+.xml
+) have result files with the same name, a warning appears. 
+If any result file is already present in the destination folder, a warning message appears. 
+If all result files are acceptable, a message appears: "Result file validation passed."
+Run all button
+Validates all of the result files associated with the stope shape optimizer project files (
+.xml
+) and then runs all of the stope shape optimizer project files (
+.xml
+) concurrently. 
+Tip
+: It is recommended that you use the 
+Validate all
+ function before running the stope shape optimizer project files (
+.xml
+). If you run the files without performing a validation and: 
+Two or more stope shape optimizer project files (
+.xml
+) have associated result files with the same name, a warning message appears and the stope shape optimizer project files are not processed. 
+A result file is already present in the destination folder, no warning is shown and the result file is overwritten.
+Terminate all button
+Terminates all stope shape optimizer project files (
+.xml
+) that are currently running.
+Get running files button
+Lists all stope shape optimizer project files (
+.xml
+) that are currently running.
+Cancel button
+Closes the form.
+Output
+When each stope shape optimizer project file (
+.xml
+) has been run, a message appears: 
+The processing for "<filename>.xml" has been completed
+.
+Messages
+Message
+Description
+Cannot terminate "{0}" as it is not running.
+You clicked 
+Terminate all
+, but the stope shape optimiser project file (
+.xml
+), {0}, was not running or had finished running.
+Currently there are no projects running.
+You clicked 
+Get running files
+ to get a list of all files that are currently running. However, no files are currently running.
+The processing for "{0}" has been started.
+The stope shape optimiser project files (
+.xml
+) listed are currently being run and processing has begun on the {0} file.
+Currently "{0}" is being executed. Wait for "{0}" to complete.
+You clicked 
+Run all
+ but the stope shape optimizer project file (
+.xml
+) {0} is currently being run. Wait until processing has been completed and then try again.
+The processing for "{0}" has been terminated.
+You clicked 
+Terminate all
+, and processing of the stope shape optimiser project file (
+.xml
+) {0} has been terminated.
+Cannot process "{0}" as it is not a stope shape optimizer file.
+One of the input 
+.xml
+ files you selected ({0}) is not a stope shape optimiser project file (
+.xml
+). You must remove the file from the list by right-clicking the row number and selecting 
+Remove
+, or replace it with an appropriate file.
+Cannot process the SSOM function as a duplicate result file is found in "{0}".
+Two or more stope shape optimizer project files (
+.xml
+) have associated result files with the same name. The 
+.xml
+ files cannot be processed until the duplicate result file is renamed.
+Tip
+: To rename the result file, open the associated 
+.xml
+ file in the 
+Stope shape optimizer
+ form
+, change the result file name, and save the new 
+.xml
+ file.
+Select a valid .xml file which is compatible with the SSOM function.
+The 
+.xml
+ file(s) you have selected is not a valid stope shape optimiser project file and cannot be used with the SSOM function. You must select a new, valid 
+.xml
+ file.
+See also
+Stope Shape Optimizer (SSO)
+Stope shape optimizer bulk (SSOB)
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

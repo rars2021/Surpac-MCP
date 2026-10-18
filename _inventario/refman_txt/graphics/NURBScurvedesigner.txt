@@ -1,0 +1,393 @@
+NURBS curve designer
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Create
+ > 
+NURBS curve designer
+GEOVIA Surpac
+NURBS curve designer
+Non-Uniform Rational Basis Spline (NURBS) is a mathematical model used in computer graphics for generating and representing curves and surfaces. NURBS are the best techniques available for smooth curve and surface design. NURBS provides flexibility and precision for handling shapes. Rather than have a curve pass through a set of points, a basis spline curve is influenced by the positions of defining points, called control points. You can change the shape of the curve by changing the positions of the control points. A curve influenced by basis spline control points is smoother than a curve passing through the control points.
+The NURBS curve designer provides the ability to design curves by defining control points either by digitising or by selecting existing points in 
+Graphics
+. You can modify the shape of the curve by:
+moving the control points
+assigning weights to control points
+inserting a new control point
+modifying the knots vector
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN, and press ENTER.
+You can use this function to perform the following tasks:
+Select control point
+Digitise control point
+Create and insert control point
+Select control points from segment
+Remove control point
+Remove all control points
+Move control point
+Start new curve
+Insert an existing point as control point
+Modify weight of control point
+Reset all weights
+After you perform a task using the 
+NURBS Curve Designer
+ function, release the mouse button, and then press ESC. The curve parameters are populated in the 
+Options
+ pane.
+Fields in the Options pane
+Field
+Description
+Options
+Cubic interpolation
+Selected: You can generate the cubic interpolated curve (with three degrees) that passes through all the control points. 
+Cleared: You can generate the curve by defining the control point, curve degree, control point weight, and knots vector.
+Curve degree
+The degree of the curve. 
+The degree is a positive whole number. The default values are 2, 3, or 5. The number of control points must be greater than the degree of the curve. Cubic curves are the most commonly used curves.
+Control point weight
+The scalar weight of each control point that provides control over the shape of the curve without increasing the number of control points. The control point weight adds conic sections, such as circles and ellipses, to the set of curves that can be represented exactly. A control point weight should be more than or equal to zero. If it is non-numeric or less than zero, a weight of 1.0 is assumed.
+Show control point number
+Selected: The indices of each control point is displayed in 
+Graphics
+.
+Cleared: The indices of each control point is not displayed in 
+Graphics
+.
+Show control point weight
+Selected: The weight of each control point is displayed in 
+Graphics
+.
+Cleared: The weight of each control point is not displayed in 
+Graphics
+.
+Show NURBS curve only
+Selected: Only the NURBS curve is displayed in 
+Graphics
+.
+Cleared: The NURBS curve and the control points are displayed in 
+Graphics
+.
+Note
+: When you select this check box, only the NURBS curve is displayed and the segment which connects the control points are hidden in 
+Graphics
+. As the control points are hidden, you will be unable to perform functions related to the control points. For example, 
+Move control point
+ and 
+Select control point
+.
+Advanced options
+Curve type
+The type of curve. The available options are:
+Pinned uniform
+: The curve passes through the first control point and ends up at the last control point; the endpoints are pinned. In between, the curve passes near the control points but does not go through them.
+Unpinned uniform
+: The curve does not pass through the endpoints.
+Piecewise Bezier
+: If 
+k
+ is the order (that is, degree + 1), the curve passes through each k’th point on the curve, and passes near all of the others. In other words, the curve is broken into segments of k points each.
+User defined
+: You can define your own knots sequence to control the curve.
+Knots vector
+The knots vector of the curve. 
+The knot vector is a sequence of parameter values that determines where and how the control points affect the NURBS curve. 
+Number of knots = number of control points + curve degree + 1.
+The knot vector divides the parametric space into intervals called knot spans. Each time the parameter value enters a new knot span, a new control point becomes active and an old control point is discarded. The values in the knot vector should be in non-decreasing order, for example 0, 0, 1, 2, 3, 3.
+Note
+: This option is available only when the 
+User defined
+ option is selected in the 
+Curve type
+ list. 
+Number of control points
+The number of control points in the curve.
+Note
+: This field is read-only.
+Select control point
+You can use this function to select points in 
+Graphics
+ that are control points, and then add a new control point on the existing control point. The control points determine the shape of the curve. When the number of control points is more than the degree of the curve, a NURBS curve is formed and displayed.
+Function Name: NURBS CURVE DESIGNER SELECT CONTROL POINT.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Select control point #<n>. Press ESC when done
+Select an existing control point on which you want to add a new control point.
+After you add a new control point on the existing control point, release the mouse button, and then press ESC. You can then modify the curve parameters populated in the 
+Options
+ pane.
+Output
+A new control point is added on the existing control point.
+Digitise control point
+You can use this function to digitise points in 
+Graphics
+ that are control points. When the number of control points is more than the degree of the curve, a NURBS curve is formed and displayed.
+Function Name: NURBS CURVE DESIGNER DIGITISE CONTROL POINT.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Digitise control point #1. Press ESC when done
+Digitise the first control point.
+Digitise control point #2. Press ESC when done
+Digitise the second control point.
+You can use the same technique to digitise additional control points as needed. After you digitise the required number of control points, release the mouse button, and then press ESC. You can modify the curve parameters populated in the 
+Options
+ pane.
+Output
+The digitised control points are available in 
+Graphics
+.
+Create and insert control point
+You can use this function to graphically create and insert a new control point between two existing control points .
+Function Name: NURBS CURVE DESIGNER CREATE AND INSERT CONTROL POINT.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Select control point after which to insert a new control point, then drag.
+Select a control point and drag to the position where you want to insert a new control point.
+After you insert a new control point, release the mouse button, and then press ESC. You can modify the curve parameters populated in the 
+Options
+ pane.
+Output
+A new control point is created and inserted between two existing control points.
+Select control points from segment
+You can use this function to select a segment in 
+Graphics
+, and add new control points on all of the existing control points. When the number of control points is more than the degree of the curve, a NURBS curve is formed and displayed.
+Function Name: NURBS CURVE DESIGNER SELECT CONTROL POINTS FROM SEGEMENT.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Select a segment to add control points. Press ESC when done.
+Select the segment for which you want to add new control points.
+ After you add a new control points on all of the existing control points, release the mouse button, and then press ESC. You can modify the curve parameters populated in the 
+Options
+ pane.
+Output
+New control points are added on all the existing control points.
+Remove control point
+You can use this function to remove a control point graphically, so that the point will no longer influence the shape of the curve. However, the point is not deleted from graphics canvas. After the removal of a point, the curve is updated.
+Function Name: NURBS CURVE DESIGNER REMOVE CONTROL POINT.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Select control point to remove. Press ESC when done.
+Select the control point that you want to remove.
+After you remove the control point, release the mouse button, and then press ESC. You can modify the curve parameters populated in the 
+Options
+ pane.
+Output
+The selected control point is removed.
+Remove all control points
+You can use this function to remove all of the control points and the existing curve in 
+Graphics
+.
+Function Name: NURBS CURVE DESIGNER REMOVE ALL CONTROL POINTS
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Output
+ All of the control points and the existing curve in 
+Graphics
+ are removed.
+Move control point
+You can use this function to move a control point to the correct position and update the curve accordingly. This command is one of easiest ways to change the shape of a NURBS curve.
+Function Name: NURBS CURVE DESIGNER MOVE CONTROL POINTS.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Drag a control point
+Select and drag the control point to the correct position.
+After you move the control point, release the mouse button, and then press ESC. You can modify the curve parameters populated in the 
+Options
+ pane.
+Output
+The control point is moved to the correct position and the curve is updated.
+Start new curve
+You can use this function to compute a polyline from a curve and add it to the current graphics layer. 
+Function Name: NURBS CURVE DESIGNER START NEW CURVE.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Output
+The polyline is available in the current graphics layer.
+Insert an existing point as control point
+You can use this function to graphically insert an existing point as a control point between two control points.
+Function Name: NURBS CURVE DESIGNER INSERT EXISTING POINT AS CONTROL POINT.
+Prerequisites:
+Digitised control points are available in 
+Graphics
+.
+A point exists between two control points.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+Select a control point after which a control point is to be inserted.
+Select the control point after which you want to insert the control point.
+Select a control point before which a control point is to be inserted.
+Select the control point before which you want to insert the control point.
+Select a point to be inserted as a control point.
+Select the existing point that you want insert as a control point 
+After you insert the existing point as control point, release the mouse button, and then press ESC. You can modify the curve parameters populated in the 
+Options
+ pane.
+Output
+The existing point is inserted as a control point between two control points. 
+Note
+: If an existing point is not available between two control points, a new control point is inserted on the nearest control point.
+Modify weight of control point
+You can use this function to graphically modify the weight of a control point.
+Function Name: NURBS CURVE DESIGNER MODIFY WEIGHT.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+In the 
+Options
+ pane, enter the required weight in the 
+Control point weight
+ field, and click 
+.
+Select control point to modify its weight. Press ESC when done.
+Select the control point for which you want to modify the weight.
+After you modify the weight of the control point, release the mouse button, and then press ESC. You can modify the curve parameters populated in the 
+Options
+ pane.
+Output
+The weight of the control point is modified.
+Reset all weights
+You can use this function to reset the weight of all of the control points
+Function Name: NURBS CURVE DESIGNER RESET ALL WEIGHTS.
+Prerequisites:
+ Digitised control points are available in 
+Graphics
+.
+To run this function:
+ Choose 
+Create > NURBS Curve Designer
+ and click 
+, or...
+In the 
+Function Chooser
+, type NURBS CURVE DESIGNER OPEN and press ENTER, and then click 
+.
+In the 
+Options
+ pane, enter the required weight in the 
+Control point weight
+ field, and click 
+.
+Output
+The weight of all of the control points is modified.
+Messages
+Message
+Description
+The number of control points must be higher than the degree of the curve.
+The number of control points was less than the degree of the curve.
+The degree of the curve must be numeric & greater than zero. The software now defaults to computing a quadratic curve i.e. degree 2.
+The curve degree was zero or less than zero.
+The control point weight must be numeric & greater than or equal to zero. The software now defaults to a weight of 1.0.
+The control point weight was a negative value.
+Invalid Knots vector.
+The knots vector was not correct.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

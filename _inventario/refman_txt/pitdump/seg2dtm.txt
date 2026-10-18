@@ -1,0 +1,115 @@
+EXPAND SEG to DTM
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Expand segment
+ > 
+To DTM surface
+GEOVIA Surpac
+Expand segment to DTM surface
+You use this function to make a copy of a selected segment and expand it up towards a DTM surface, or contract it down towards a DTM surface. 
+ You can use this, for example, to find out where a proposed open pit would intersect the surface.
+Prerequisites:
+A segment is open in 
+Graphics 
+. The surface of interest is loaded into the surface layer using the 
+LOAD DTM SURFACE
+ function. A 
+design gradient
+ is set.
+To run this function:
+ Choose 
+Design > Expand segment > To DTM surface
+, or...
+In the 
+Function Chooser
+, type EXPAND SEGMENT TO DTM, and press ENTER.
+ Instead of progressing all the way to the DTM surface, it is also possible to progress a fraction of the height between the points on the selected segment and the DTM surface. You can use a maximum bench height and limiting elevation to ensure that the expanded segment does not exceed a specific maximum bench height or elevation of interest.
+Note
+: This function works on both open and closed segments.
+Select the segment to be expanded
+Select the segment of interest with the mouse to display the 
+EXPAND SEGMENT TO DTM
+ form. 
+Fields on the 
+Expand segment to DTM
+ form
+Field
+Description
+String number
+The string number of the selected segment. Display only.
+Segment number
+The segment number of the selected segment. Display only.
+Minimum Z value
+The minimum Z value of the selected segment. Display only.
+Maximum Z value
+The maximum Z value of the selected segment. Display only.
+Define the method of expansion
+% of height to DTM
+The percentage of the distance to the DTM by which the points of the segment are projected.
+To ensure that each point on the selected segment achieves the elevation of the surface in the new segment, type a value of 100.
+ If you want the new segment to progress only a fraction of the distance to the surface, type the appropriate percentage, for example 50 to progress half of the distance to the surface, or 25 to progress one quarter of the distance to the surface.
+Maximum bench height
+The maximum bench height you can mine to. 
+ The projection of the selected segment towards the surface can result in a design which is unacceptable for the type of mining equipment which is used, or the design might create dangerous mining conditions. 
+ You can restrict the bench heights to ensure that they do not exceed a predetermined maximum limit by entering the maximum bench height here. 
+ If you do not want to limit bench height, use a high value such as 9999. 
+Note
+: The maximum bench height is always a positive value.
+Z direction
+The Z direction is used to determine whether the points on the selected string are projected up to the surface or down to the surface.
+Up:
+ The position of any points which are currently above the surface will be the same in the new segment.
+Down:
+ The position of any points which are currently below the surface will be the same in the new segment.
+to dtm:
+ Any points that are currently below the surface are projected up to the surface and any points that are currently above the surface are projected down to the surface. The result of this is that the new segment will represent the toe of fill and the crest of cut, based entirely on the relative positions of the points in the selected segment with respect to the surface. 
+ This option is particularly useful when the selected segment represents the outline of a roadway because the result produced represents the extent of the cut and fill required for the road.
+Limiting elevation
+The limiting elevation restricts the elevations of the points on the new segment. 
+ For each point on the selected segment, if the elevation of the new position for that point (after considering the surface, percentage of height to surface, and the maximum bench height) exceeds the limiting elevation, the new elevation for the point is changed so that it does not exceed the limiting elevation.
+Horizontal direction
+expand
+: The selected segment is expanded to create the new segment.
+contract
+: The selected segment is contracted to create the new segment.
+Result
+The selected segment is copied and modified according the settings. 
+ The new segment is drawn in 
+Graphics 
+ Any loops which form as a result of contracting portions of the segment are removed.
+The string number of the new segment is one number above the string number of the selected segment.
+Before calculating the positions of the points on the new segment, the selected segment is examined with respect to the DTM and new points are introduced where the segment is found to pass through (from above to below, or below to above) the DTM surface. 
+ This ensures that a clean transition from cut to fill is achieved especially when using the Z direction of 
+to dtm
+.
+Troubleshooting
+Message
+Description
+String xxx, segment xxx, point xxx is a spike
+This message is displayed when spikes or foldbacks are found in the segment being expanded. 
+ This prevents the creation of the new segment. 
+ A marker is displayed at the point where the spike was found so that you can correct the problem.
+Slope angle xxx is invalid
+The slope angle is between 0 and 0.1 or 89.9 and 90. 
+ These slope angles are not allowed because they are considered unrealistic. 
+ Change the slope angle before trying to expand the segment again.
+Projection of point X=xxxxx.xxx Y=yyyyy.yyy Z=zzzz.zzz has failed to converge due to complex nature of the DTM surface in this area. 
+ The point has been moved to X=xxxxx.xxx Y=yyyyy.yyy Z=zzzz.zzz as a best estimate. 
+ Please check this location.
+This message is displayed when it has not been possible to obtain a precise solution for the projection of the point at the required bearing and slope. 
+ This can occur when the surface in the region in question undulates in such a way that ambiguities exist and a precise solution cannot be found. 
+ The position chosen is generally a good estimate of the solution and is unlikely to deviate far from the surface.
+ You can check the solution by using the DTM OFFSETS SHOW function to determine how imprecise the solution is for this point.
+>
+Note
+: 
+DTM OFFSETS SHOW
+ shows the difference in elevation between the surface and a selected segment.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,180 @@
+How to load and tie in a firing pattern
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+Drill and blast
+ > 
+How to load and tie in a firing pattern
+GEOVIA Surpac
+How to load and tie in a firing pattern
+1. Unload a blast pattern from the blast database
+Recall the pit pickup by dragging it into graphics.
+From the 
+Database
+ menu select 
+Database
+ and then 
+Download 
+ blast holes from database
+. 
+Note:
+ – Make sure you are using 
+ the blast database menu and not the geological database menu.
+On the 
+Select Database
+ form 
+ select blast_tutorial.ddb and the Hole pattern ID of BP1
+Select the blast hole layer, from the layer selector to make it the 
+ active layer
+2. Charge all holes
+From the 
+Charging tools
+ menu 
+ select 
+Charge
+ and then 
+All 
+ holes.
+Fill out the 
+Charging Details
+ form and 
+Apply
+ the form. You will 
+ now get a charge report, charging.log. Close this report once you have 
+ inspected it to make sure hole charging has gone as expected.
+3. Tie in a diagonal firing pattern
+From the 
+Firing sequence
+ menu 
+ select 
+Generate firing sequence
+, 
+ and fill in the form 
+Select the 
+Diagonal-Pattern
+ template, and use the holes from the Active layer (blast hole layer) and 
+ write the output to the layer tie_in. The diagonal pattern can also be 
+ referred to as a row by row firing sequence.
+After applying the form, define the first row of the pattern by clicking 
+ and dragging to identify the tie in for the first row 
+Note 1:
+ The tie in delay information 
+ is written into the description fields of each of the blast holes, so 
+ the information can be saved and uploaded to the blast database.
+Note 2:
+ The 
+ tie in lines have been created in the new layer, in this case called “tie_in”, 
+ and you should switch to that layer and save the file if you wish to keep 
+ a copy for plotting, later recall, visualising etc., as this string file 
+ is not saved when uploading the tie in information to the blast database.
+Note 3:
+There are also 
+ functions to animate and step through the blast firing sequence
+From the 
+Firing sequence
+ menu 
+ select 
+Firing animation
+ to animate 
+ the blast. The slider on the blasting toolbar will now be active and you 
+ can use it to step through the blast firing sequence, to help with troubleshooting 
+ and visualisation.
+4. Upload tie in pattern to the blast database
+From the 
+Database
+ menu select 
+Database
+ and then 
+Upload 
+ blast holes into database
+. 
+Apply
+ the 
+Loading Blast Holes to Database form
+, 
+ select the blast_tutorial.ddb file on the next form and 
+Apply.
+Make sure you tick the option to 
+Overwrite 
+ with new blast holes,
+ as you now wish to replace the original data 
+ with the new pattern, including the firing sequence information. Type 
+ in bp1 for the Report file name and apply the form.
+Apply
+ the 
+Draw 
+ holes
+ form, and the 
+Define Query 
+ Constraints
+ form. The firing sequence information will now be loaded 
+ to the blast database and the holes contained within the database displayed 
+ in graphics.
+5. Tie in a V firing pattern
+Clear graphics and recall the pit pickup by dragging it into graphics.
+From the 
+Database
+ menu select 
+Database
+ and then 
+Download 
+ blast holes from database
+. 
+On the 
+Select Database
+ form, 
+ select blast_tutorial.ddb and the Hole pattern ID of BP2
+Select the blast hole layer, from the layer selector, to make it the 
+ active layer.
+From the 
+Firing sequence
+ menu 
+ select 
+Generate firing sequence
+, 
+ and fill in the form 
+After applying the form, define the apex of the V pattern, and the two 
+ sides of the V, by clicking and dragging each line 
+6. Tie in a customised firing pattern
+Clear graphics and recall the pit pickup by dragging it into graphics.
+From the 
+Database
+ menu select 
+Database
+ and then 
+Download 
+ blast holes from database
+. 
+On the 
+Select Database
+ form, 
+ select blast_tutorial.ddb and the Hole pattern ID of BP2
+Select the blast hole layer from the layer selector to make it the active 
+ layer.
+From the 
+Firing sequence
+ menu 
+ select 
+Customised firing sequence,
+ and fill in the form 
+From the 
+Firing sequence
+ menu 
+ select 
+Increment row number
+ and 
+ then select the next row in the firing sequence by clicking on the start 
+ point, any inflection points and the end point.
+Once you have finished a tie in row, press the 
+Escape
+ key and you will be prompted to start the next row. When you have completed 
+ all rows in the firing sequence, press the 
+Escape
+ key twice to finish the operation.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

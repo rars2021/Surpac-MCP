@@ -1,0 +1,46 @@
+Display / Hide Legend
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Basic statistics
+ > 
+Display
+ > 
+Mean and variance top cut diagram
+GEOVIA Surpac
+Mean and variance top cut diagram
+Overview
+You can use this function to identify sample outliers, which can be used to determine a grade value upper limit. The limit is determined by top cutting the data, and plotting the mean and the co-efficient of variation of all the samples.
+Function:
+STATS MEAN VARIANCE
+Procedure
+Choose 
+Geostatistics > Basic statistics
+.
+Use the 
+File
+ menu option to load the string file or block model for which you want create the mean and variance top cut diagram .
+The histogram appears.
+Choose 
+Display > Mean and Variance top cut diagram
+ or click the 
+ icon in the 
+Basic Statistics
+ window. 
+The mean and variance top cut diagram appears.
+The X-axis indicates the bin value used to perform the top cut, that is, the samples with values greater than the bin's upper limit are set to the bin value. 
+For example: There are bins 0 - 1, 1 - 2, 2 - 3, and 3 - 4 and sample values 0.5, 1.1, 2.2, and 3.3. The cuts and samples used are:
+Cut value 0: 0, 0, 0, 0
+Cut value 1: 0.5, 1, 1, 1
+Cut value 2: 0.5, 1.1, 2, 2
+Cut value 3: 0.5, 1.1, 2.2, 3
+The mean and coefficient of variation are determined and plotted for each cut value.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

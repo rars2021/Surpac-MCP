@@ -1,0 +1,188 @@
+Assign Multiple Domains
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Database
+ > 
+Analysis
+ > 
+Assign Multiple Domains
+GEOVIA Surpac
+Assign Multiple Domains
+You can use this function to assign multiple geology domains to drillholes using a list of triangulated surfaces and solids.
+You assign each triangulated object a domain code. The parts of a drillhole 
+above
+ a surface or inside a solid are assigned that code. 
+Notes
+: 
+The surfaces can be conventional surfaces, or surfaces that are folded but not self-intersecting. Holes are allowed in the surfaces.
+Each object can be represented by multiple trisolations.
+This function is useful for allocating a geological domain to intervals of a drillhole based on a stratigraphic model.
+Prerequisites:
+A geology database is connected.
+To run this function:
+ Select 
+Database > Analysis > Assign multiple domains
+, or...
+In the 
+Function Chooser
+, type ASSIGN MULTIPLE DOMAINS, and press ENTER.
+Fields on the 
+Assign multiple geology domains
+ form
+Field
+Description
+Save domains to database
+Selected. Saves the domain codes to a database table.
+Cleared. Does not save the domain codes to a database table.
+Domain table
+The table you want to save the domains to.
+Domain field
+The field, in the domain table, that stores the domain value. The domain field must exist in the database before you run this function, and the domain field must have either a character or integer data type. For each interval in a drillhole, a domain value is written to the domain field.
+Note
+: If the field you want to use does not exist, run 
+Database > Administration > Create Field
+ to create the field.
+Remove all previous intervals
+Selected. Removes any existing intervals in the specified 
+domain table
+ for the processed drillholes before saving new results.
+Cleared. Does not remove any existing intervals in the domain table.
+Default domain code
+The domain code assigned to any part of a drillhole that is neither above the surfaces you specify in the 
+Domain code table
+, nor inside a solid specified in the 
+Domain code table
+. If you leave this field blank, parts of a drillhole that would have been coded with the default code are not saved to the database.
+Minimum interval
+Intervals of this length or less are not saved in the geological database. The length of the interval is allocated equally to the interval above, and the interval below, the removed interval.
+Auto adjust
+Selected: Adjusts the 'depth_from' and 'depth_to' values in the 
+Domain table
+ according to the 'depth_from' and 'depth_to' values in the 
+Comparison table
+.
+Cleared: Does not adjust the 'depth_from' and 'depth_to' values in the 
+Domain table
+ according to the 'depth_from' and 'depth_to' values in the 
+Comparison table
+.
+Comparison table
+The table you use as reference to adjust the 'depth_from' and 'depth_to' values in the 
+Domain table
+.
+Tolerance value
+The value you enter to adjust the 'depth_from and 'depth_to' values in the 
+Domain table
+ according to the 'depth_from' and 'depth_to' values in the 
+Comparison table
+.
+Save overlap
+Selected: Saves the domain codes for drill holes appearing in the overlapped intersection between two solids.
+Cleared: Does not save the domain codes for drill holes appearing in the overlapped intersection between two solids.
+Domain overlap field
+The field, in the domain table, that stores the domain codes for drill holes appearing in the overlapped intersection between two solids.
+[Domain code table]
+This function processes each of the surfaces in the order specified in the Domain code table. Because the parts of the drillholes above each surface are coded during processing, you should enter the surface that is stratigraphically lowest, on the first row. Each of the other rows represents the next surface stratigraphically above the previous one.
+Domain code
+A unique domain code that is applied to portions of the drillhole above the surface or inside the solid.
+Domain type
+For the function to work, you must specify whether the object represents a surface (DTM or folded surface) or a solid.
+Filename
+The DTM file that contains the solid or surface.
+Object ID
+The ID of the object of interest in the DTM file.
+Trisolation
+The range of trisolations to use for this domain. To use all trisolations in the object, leave this field blank.
+Add constraint to drillholes
+Selected. The domains are applied to a set of drillholes, limited to the constraint you specify.
+You can use query constraints to limit the data to be processed before the function runs. You can limit the data using any field in the collar table. For example, you can use this feature to edit only the drillholes you want.
+Cleared. The domains are applied to all drillholes.
+[Constraint table]
+You can add more than one row to the Constraint table. The OR operator is used between multiple rows.
+Field Name
+The name of the field, in the collar table, to use in the constraint.
+Operand
+The operator, such as = > or <=, that defines the field constraints.
+Constraint Value
+The value for the constraint you want to apply. 
+For example, to process all drillholes further north than 7000mN, you could use: FIELD NAME: y OPERAND: > CONSTRAINT VALUE: 7000.
+Load
+To load previously saved constraints, click this button, and select the file containing the saved constraints. Click 
+Apply
+ to fill the table with the constraint from the file.
+Save
+To save the currently entered constraints to a file, click 
+Save
+, and specify the name of a file to save the constraints.
+Save Report to a file (optional)
+Report filename
+The name of the report file to create. Leave this field blank if you do not want to write a report. The report contains the inputs to the function, a message indicating whether the function completed successfully or not, and a list of the coded drillhole intervals.
+Format
+The file format of the report.
+Graphical example of ASSIGN MULTIPLE DOMAINS
+1. low1.dtm 
+(first row in 
+Domain table
+)
+ 2. middle1.dtm 
+3. high1.dtm 
+4. ore1.dtm
+Output
+Each drillhole inside the drillhole constraints you specified is intersected with each surface and solid that you specified. The coded intervals are written to the report file and, if you chose to save the domains to the database, the domain codes are saved to the interval table you chose.
+Messages
+Message
+Description
+Database not connected
+You must connect to a geology database to use this function.
+Table <table name> does not exist
+The specified database table does not exist in the database. This message can occur if you are running a macro that was recorded using a different database or the database table was deleted after the macro was recorded.
+Field <field name> does not exist in table <table name>
+The specified field does not exist in the database table. This message can occur if you are running a macro that was recorded using a different database or the database field was deleted after the macro was recorded.
+Found duplicate domain code: <code>
+Each solid and surface must have a unique domain code.
+Bad range specification
+The range of trisolation IDs is not a valid range.
+<file name>: object <ID>, trisolation <ID> is not a valid solid
+The trisolation is not a valid solid. For example, it might self-intersect, or it might be open, rather than closed.
+<file name>: object <ID>, trisolation <ID> is not a valid surface
+The trisolation is not a valid surface. For example, it might self-intersect, or it might be open.
+<file name>: trisolation range <range> contains no data
+The specified range of trisolations does not contain any triangles.
+<file name> does not contain object <ID>
+The specified file does not contain an object with the specified number.
+File <file name> not found
+The specified file, that the function needs to process the data, does not exist.
+Table <table name> is not an interval table
+The specified 
+Domain table
+ is not an interval table. This message can occur if you are running a macro that was recorded using a different database or the database table was altered after the macro was recorded.
+Field <field name> does not exist in table <table name>
+The specified 
+Domain field
+ does not exist in the 
+Domain table
+. This message can occur if you are running a macro that was recorded using a different database or the database field was deleted after the macro was recorded.
+Field <field name> in table <table name> must be a character or integer field
+The specified 
+Domain field
+ in the 
+Domain table
+ is not a character field or integer field.
+Table <table name> does not exist
+The specified 
+Domain table
+ does not exist. This message can occur if you are running a macro that was recorded using a different database or the database table was deleted after the macro was recorded.
+Troubleshooting
+If...
+then...
+ASSIGN MULTIPLE DOMAINS reports that a drillhole is outside a surface when you expected the drillhole to intersect the surface
+inspect the drillhole trace closely and make sure the surface extends beyond the drillhole extents.
+If the surface or solid is saved to a text format 
+.dtm
+ file, the coordinates of the triangle vertices are rounded to three decimal places. This can produce a situation where a triangle vertex you might expect to intersect with a drillhole trace (for example, because the original data point was extracted from the database) does not intersect with the trace. If the expected intersection is at the edge of a surface, ASSIGN MULTIPLE DOMAINS might report the drillhole as outside the surface when you are expecting it to intersect the surface.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

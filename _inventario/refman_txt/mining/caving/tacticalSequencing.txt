@@ -1,0 +1,296 @@
+Tactical Sequencing Tool (TTL)
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Sublevel Caving
+ > 
+Tactical Sequencing Tool (TTL)
+GEOVIA Surpac
+Tactical Sequencing Tool (TTL)
+Use the tactical sequencing tool (TTL) to set the general rules, targets, constraints, and parameters of the mining process by applying it to sectors and production blocks (tunnels) specified in rings attributes.
+Based on this setup and rings attributes, TTL calculates the tons that can be mined from particular rings (that is, rings tons multiplied by extraction percent) and creates the schedule with the ring extraction sequence that meets the tonnage targets for the periods.
+The sector is a group of rings with a common mining direction and face shape. Usually, there is one sector per level. But with multiple zones, multiple sectors on a single level can exist.
+The production block (tunnels) is the smallest planning element to which individual production parameters can be applied.
+Tip
+: To use TTL, start with a simple sequence, then slowly add extra options or constraints, and slowly refine the sequence.
+The sequence calculation is based on the distance between the draw points and the projections to the face shape, the location and orientation of which are set by the reference point and the direction of the mining front advance. The less the distance, the higher priority.
+Prerequisites:
+The ring volumetrics is performed to transfer grades and density values from the block model to rings.
+The quick neighbouring tool (QNT) is run to set neighbours between rings.
+Mixing parameters and extraction percentage set up.
+Before performing the basic run, set up TTL with:
+TTL Advanced profile
+Spreadsheet file setup
+Faces shapes XY curves
+Spreadsheet file setup
+ On the 
+table
+ sheet, define:
+Step: the number of periods
+Date: the start dates of periods
+Duration: the duration of periods
+Method: the method for schedule calculation by period
+Tot_tons: the target tonnage value
+Max_sectors: the maximum number of sectors available for opening in the period
+Max_tunnels: the maximum number of active tunnels in the period 
+Dev_tons: the development tons
+Note
+: Typically used methods are: TTL (calculation of the schedule parameters for the period using the spreadsheet file) and PAST (reading schedule parameters for the period from an existing scenario usually based on actual mining results for the past periods)
+ The 
+sector_input
+ sheet specifies the schedule parameters by sectors:
+DateSoonest: the earliest date of the availability of the sector for the start of work
+Y_Shape: the name of the XY Curve profile that contain the face shape
+Azimuth: the direction of the mining front advance
+Xoff, Yoff: the coordinates of the reference point
+DistOff: the priority correction, the offset of the reference point by Y axis in meters in sequence calculation
+Dip: the angle to set the horizontal lag between the current and overlying level
+Tag: the tag to mark the logical tunnels within one physical tunnel
+The 
+tunnel_input
+ sheet specifies the schedule parameters by production blocks (tunnels):
+TunnelID: the name of the production block (tunnel)
+MinRate (m/d): the minimum rate of the mining front advance (meters per day)
+MaxRate (m/d): the maximum rate of the mining front advance (meters per day)
+StartDate: the work start date on the production block
+Tip
+: You can use the same settings for all production blocks by using 
+*
+ in the 
+Tunnel ID
+ field.
+ The 
+detail
+ sheet controls the rate of the mining front advance with:
+Period number: the number of the period where the rate adjustment is needed
+Keyword: the keyword of the rate parameter to be adjusted:
+TUNNEL_MIN: adjusts the MinRate (m/d) (in the 
+tunnel_input
+ sheet)
+TUNNEL_MAX: adjusts the MaxRate(m/d) (in the 
+tunnel_input
+ sheet)
+Object: the name of the production block (tunnel)
+Value: the new value for the rate parameter
+On the 
+constraints
+ sheet, configure additional constraints:
+Cell A1: the number of constraints to be applied
+Cell A2: the names of the buckets that determine the relation of a ring to a particular group, or one of the rings grouping parameters (for example, SECTOR, GROUP, or PBLOCK)
+Cell B2: the weight of the corresponding constraint in relation to the rest of the constraints
+Cell D2: the type of constraint:
+LE: tonnage constraint
+GD: group distance constraint (defines lags and advances between different groups of tunnels)
+DI: total distance constraint
+AR: area constraint
+Cell A4: the total number of groups to which the constraints apply
+Cells B4 to E4: the groups to which the constraints are applied
+Column A (row 5 onwards): the start dates for the periods
+Column B to E: the values of the corresponding constraints for the groups
+On the 
+links
+ sheet, define the rigid sequences between works in different sectors or production blocks (tunnels):
+Links helps to link the start of work in certain sectors or production blocks (tunnels) to the events of the start of depletion of certain rings in the adjacent areas.
+When the link is triggered, the start date for the sector (DateSoonest on the 
+sector_input
+ sheet) or production block (StartDate on the 
+tunnel_input
+ sheet) is in future periods (for example, 01/01/2050).
+On the 
+links
+ sheet define:
+the number of the initiating ring in the rings workspace Link1 (old) and the link name (Name1)
+ the number Link2 (new) and the name (Name2) of any ring located in the sectors or production blocks (tunnels)
+To run this function
+: Choose 
+Caving
+ > 
+Sublevel Caving
+ > 
+Tactical sequencing
+, or...
+In the 
+Function Chooser
+, type TACTICAL SEQUENCING, and press ENTER.
+Fields on the 
+Template mixing 3D
+ form
+Field
+Description
+Project input
+Project name
+The name of the input project file to use for the tactical sequencing tool.
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Block model
+The input block model that spatially represents the location of the mineralization.
+Ring file
+The rings file that contains the grade and density values.
+Tunnel file
+The tunnel file that is used to create rings.
+Input sheet
+The sheet that saves the rules and parameters of the mining process.
+Description
+The description of the project (useful if using various scenarios).
+Block model attributes
+Grade attributes
+The attribute name of the component grade of a block model that needs to be mined.
+ [Refresh button]
+Loads the form values for any changes in the block model grade attributes.
+Required attributes
+Density
+The attribute name for the density value of each block.
+Rock type
+The rock type attribute to manage mining rates, mining costs, and so on.
+Percent
+The attribute name for the percent of the block model to be used for mining. If you do not specify a value in this field, the default percent is 100%.
+Project output
+Ring file
+The 
+.sdm
+ file in which the created rings are saved.
+Project name
+The path of the output project file name, generated by the tactical sequencing function.
+Buttons on the 
+Template mixing 3D
+ form
+Column
+Description
+Validate
+Validates the mandatory inputs that you have provided on this form.
+Save
+Saves the values in the 
+.xml
+ file.
+Run
+Initializes and runs the TACTICAL SEQUENCING function. 
+Advanced profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the default values for the tactical sequencing profile.
+Cancel
+Closes this form.
+Columns on the 
+Caving advanced profile
+ form
+Column
+Description
+Active
+Selected: The advanced profile setting is applied.
+Cleared: The advanced profile setting is not applied.
+Name
+The name of the attribute imported from the profile that is already defined for the tactical sequencing function.
+Value
+The value for the attribute.
+Comment
+The description of the attribute that is defined for a tactical sequencing profile.
+Note
+: You can also add, delete, or insert values for one or more rows for generating a different output.
+ Fields on the 
+Caving advanced profile
+ form
+Fields
+Description
+START_PERIOD
+The start period for the simulation.
+STOP_PERIOD
+The end period for the stimulation.
+PLOT_SAVE
+The plots are saved. The values that you can enter are: 0 for OFF, 1 for JPG, 2 for PNG, and 3 for BMP.
+PLOT_SKIP
+The period plotting is skipped, for speed.
+USE_LINKS
+The LINKS sheet input in TTL is enabled.
+AUTO_LINK
+An auto link is generated.
+SCENARIO_WORK
+The workspace for scenarios.
+SCENARIO _WORKBACK
+The workspace for backup scenarios.
+SCENARIO
+The name of the base scenario.
+SCENARIO_SAVE_AS
+The scenario is saved and the input is not modified.
+SCENARIO_BACKUP
+The backup for scenarios or null.
+BELL_DIST
+The 2D distance for UCUT to open DPTS.
+SCENARIO_NEW
+The option to start from a new scenario.
+SEQUENCE_NEW
+No sequence (use base_line instead).
+AUTO_RATE
+The tunnel rates are auto-adjusted.
+AUTO_START
+Auto tunnel start dates from base_dist.
+REPORT_TUNNEL_TONS
+The tunnel tons are saved in a spreadsheet.
+REPORT_TUNNEL_DIST
+The tunnel distances are saved in a spreadsheet.
+REPORT_TUNNEL_INCR
+The incr distances are saved in a spreadsheet.
+REPORT_SECTOR_TONS
+The sector tons are saved in a spreadsheet.
+REPORT_RESULTS
+The period results are saved in a spreadsheet.
+REPORT_TUNNEL_INFO
+The tunnel information is saved in a spreadsheet.
+MULTI_INFO_WINDOW
+The multi-info window for tunnels.
+JOB_DETAIL
+The progress of the job is displayed.
+EVALUATE
+The grades (0 or start period) are evaluated.
+TEXT_PLOT
+The name of the sheet with the text plot information.
+BASELINE_WORK
+The workspace for the baseline bucket.
+BASELINE
+The name of the baseline bucket (for DMS).
+USE_TAGS
+Tags are used in sector_input to fix logical tunnels.
+RING2DPT_WORK
+The Ring-DPT-Depletion file (RDD).
+RING2DPT_NAME
+The workspace for linking rings to draw points.
+RINGDPT_FILE
+The Ring-Dpt-Depletion file (RDD).
+LABEL_MAP
+The buckets sheet are used to import bell_dist.
+DTF_FIX
+A DTF generated scenario is fixed before TTL.
+DTF_EXPORT
+The results are exported to TTL/TM3D shut-off work.
+USE_BUCKETS
+Gets PAST tons from the DTF workspace.
+USE_DEV_TUNNELS
+The development tunnels are included.
+USE_TMD
+TM3D is included in the TTL run.
+SHUT_OFF_ITERATIONS
+Iterations for doing TTL/TM3D is stopped.
+DTF_WORK
+Gets PAST tons from the DTF workspace.
+DTF_NAME
+The name of the DTF record in the DTF workspace.
+AVE_DIST_MIN
+Sets minimum distance as a fraction of average distance.
+MAX_BITS_SIMPLE
+Maximum bits for the SIMPLE method. The values that you can enter are in the range: 1000 to 200000.
+SIMPLE_SPREAD
+Spread within a sector. The values that you can enter are: 0 or 30 to 200.
+SECTOR_SPREAD
+Sector spread for face shape. The values that you can enter are: 0 or 30 to 200.
+GLOBAL_SPREAD
+Spread limit to keep all faces grouped.
+SECTOR_AS_TUNNEL
+Set sector name as tunnel for tunnels in sector.
+STRICT_FACE
+Ensure that the face shape waits for lagging tunnels.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

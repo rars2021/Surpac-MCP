@@ -1,0 +1,50 @@
+Tcl Built-In Commands - pid manual page
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+TCL
+ > 
+TCL Commands
+ > 
+K - R
+ > 
+pid
+GEOVIA Surpac
+pid
+NAME
+pid - Retrieve process id(s)
+SYNOPSIS
+pid
+ ?
+fileId
+?
+DESCRIPTION
+If the 
+fileId
+ argument is given then it should normally refer to a process pipeline created with the 
+open
+ command. In this case the 
+pid
+ command will return a list whose elements are the process identifiers of all the processes in the pipeline, 
+ in order. The list will be empty if 
+fileId
+ refers to an open file that isn't a process pipeline. If no 
+fileId
+ argument is given then 
+pid
+ returns the process identifier of the current process. All process identifiers are returned as decimal strings.
+KEYWORDS
+file, pipeline, process identifier
+Copyright
+ © 1993 The Regents of the University of California.
+Copyright
+ © 1994-1996 Sun Microsystems, Inc.
+Copyright
+ © 1995-1997 Roger E. Critchlow Jr.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

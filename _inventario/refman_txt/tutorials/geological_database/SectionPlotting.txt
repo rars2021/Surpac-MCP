@@ -1,0 +1,621 @@
+Section Plotting
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Geological Database
+ > 
+Geological Database Tutorial
+ > 
+Section plotting
+ > 
+Creating and plotting a sectional fence diagram
+ > 
+Task: Create a simple section plot
+GEOVIA Surpac
+Section plotting
+Creating a simple section plot
+Task: Create a simple section plot
+Open 
+topo1.str
+ in 
+Graphics
+.
+Open 
+ore1.str
+ in 
+Graphics
+.
+Connect to 
+surpac_training.ddb
+.
+Choose 
+Display > Drillholes
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+The data in the two string files and the drillhole traces are displayed.
+Choose 
+Display > Drillholes
+.
+Enter the information as shown on the 
+Geology patterns
+ tab.
+Enter the information as shown on the 
+Labels
+ tab, and click 
+Apply
+.
+Note
+: To add a second row to the table, right-click in the empty space below the first row and select 
+Add
+.
+Click 
+Section view
+.
+The data is displayed as shown.
+The plane name is displayed in the Status bar.
+In the 
+Planes 
+panel, double-click 
+7320N 
+in the 
+crossSections
+ group.
+Click 
+Autoplot
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Press F1.
+Click and drag in 
+Graphics
+ to move the box as shown.
+Press F2.
+Enter the information as shown, and click 
+Apply
+.
+The file 
+section.dwf
+ is created and displayed in the 
+Plot Preview
+ window.
+Choose 
+File > Close
+ to close the 
+Plot Preview
+ window.
+Note
+: To see all of the steps in this task, run 
+05a_autoplot_section.tcl
+, You need to
+click 
+Apply
+ on any forms presented.
+Creating a section plot with a plan strip
+Task: Create a section plot with a plan strip
+Click 
+Autoplot
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and then click 
+Apply
+.
+Press F1.
+Click and drag in 
+Graphics 
+to move the box.
+Press F2.
+Enter the information as shown, and click 
+Apply
+.
+The file 
+section_with_plan.dwf
+ is created and displayed in the 
+Plot Preview
+ window, as shown.
+Choose 
+File > Close
+ to close the 
+Plot Preview
+ window.
+Note
+: To see all of the steps in this section, run 
+05b_autoplot_section_plan_strip.tcl
+. You need to click
+ Apply 
+on any forms 
+ presented.
+Creating and plotting oblique sections of drillhole data
+Task: Create and plot an oblique section of drillhole data
+Click
+ Reset graphics
+.
+Open 
+oblique_section_line.swa
+.
+Choose 
+Display > Point > Attributes
+.
+Enter the information as shown, and click
+ Apply
+.
+Choose
+ Display > Point > Attributes
+.
+Enter the information as shown, and click
+ Apply
+.
+Choose 
+Extract > Sections for plotting
+.
+Enter the information as shown, and then click
+ Apply
+.
+Enter the information as shown, and then click
+ Apply
+.
+Enter the information as shown, and click
+ Apply
+.
+Enter the information as shown, and click
+ Apply
+.
+The file 
+oblique_section0.str
+ is created in the working directory.
+Click 
+Reset graphics
+.
+Open 
+oblique_section0.str
+ in 
+Graphics
+.
+Choose 
+Display > Strings > With string numbers
+.
+Enter the information as shown, and click
+ Apply
+.
+String 33 000 is displayed.
+Choose 
+Inquire > Point properties
+.
+Select string 33 000.
+The point properties of string 33 00 are displayed in the 
+message window
+.
+Note
+: String 33000 is created only when an oblique section is defined. This string consists of a single point, which contains the start and end coordinates of the oblique section in the description fields of the point. 
+Choose 
+Plotting > Map > Import
+.
+Enter the information as shown, and click
+ Apply
+.
+The 
+map_load.log
+ file is displayed in your default text editor.
+Choose 
+Plotting > Map > Edit
+.
+Enter the information as shown, and click
+ Apply
+.
+Enter the information as shown, and click
+ Apply
+.
+Choose 
+Plotting > Process > Map
+.
+Enter the information as shown, and click 
+Apply
+.
+On the 
+Plot Parameters
+ tab, enter the information as shown, and then select the 
+Oblique Section Grid
+ tab.
+On the 
+Oblique Section Grid
+ tab, enter the information as shown, and then click 
+Apply
+.
+Note
+: The fields of this tab only become active if the 
+Grid
+ selected on the
+ Plot Parameters
+ tab is blank, NOGR, or one of the oblique grids.
+Enter the information as shown, and click
+ Apply
+.
+Enter the information as shown, and click
+ Apply
+.
+The 
+Plotting 
+window opens, and the 
+.dwf
+ file is displayed.
+Select 
+View > Window in
+, or use the mouse scroll wheel to zoom in on one edge of the map.
+The real world Nothings and Eastings are displayed.
+Close the 
+Plotting
+ window.
+Note
+: To see all of the steps performed in this task, run
+_05c_extract_oblique_section.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Creating multiple section plots 
+Task: Create multiple section plots 
+Click 
+Reset graphics
+.
+Open 
+topo.str 
+and 
+ore.str
+.
+Connect to 
+surpac_training.ddb
+.
+Choose 
+Display > Drillholes
+.
+On the 
+Trace styles
+ tab, enter the information as shown, then click the 
+Geology patterns
+ tab.
+Enter the information as shown, and click the 
+Labels 
+tab.
+Enter the information as shown, and click 
+Apply
+.
+Click 
+Section view
+.
+In the 
+Planes 
+panel, double-click 
+7320N 
+in the 
+crossSections 
+group.
+Click 
+Autoplot
+.
+Enter the information as shown.
+Note
+: The plots are named according to what is entered for the output file name and the name of the plane. In this case the first plot is named
+multi_section_7320n.dwf
+, with subsequent plots named 
+multi_section_7360n.dwf
+, 
+ and 
+multi_section_7400n.dwf.
+Click the 
+Batch sections
+ tab.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Press F1.
+Click and drag in 
+Graphics 
+to move the box as shown.
+Press F2.
+Enter the information as shown, and click 
+Apply
+.
+The following files are created:
+Northing
+Filename
+7320
+multi_section_7320n.dwf
+7360
+multi_section_7360n.dwf
+7400
+multi_section_7400n.dwf
+7440
+multi_section_7440n.dwf
+Open 
+multi_section_7320n.dwf
+ in 
+Graphics 
+to display the plot in the
+ Plot Preview
+ window.
+Double-click 
+multi_section_7360n.dwf
+ to display the plot.
+Double-click 
+multi_section_7400n.dwf
+ to display the plot.
+Double-click 
+multi_section_7440n.dwf
+ to display the plot.
+Choose 
+File > Close
+ to close the 
+Plot Preview
+ window.
+Note
+: To see all of the steps in this task, run 
+05d_autoplot_multiple_sections.tcl
+. You need to click
+ Apply
+ on any forms presented.
+Creating a title block for multiple section plots
+Task: Create a title block for multiple section plots
+Choose 
+Plotting > Plotting Sheet setup window
+.
+Choose 
+Title Blocks > Copy
+.
+Enter the information as shown, and click 
+Apply
+.
+Click and drag the right and left mouse buttons and/or use the mouse wheel to zoom the title block, as shown.
+Choose 
+Title Blocks > Edit > Delete item
+.
+Click the text 
+Plan No.
+ to delete it.
+Choose 
+Title Blocks > Create > Autoplot section details
+.
+Click near the previous location of 
+Plan No.
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: Insert a 
+<space>
+ after the last character of the Prefix, and before the first character of the Suffix. For example, the Northing Prefix is “Section
+<space>
+:
+<space>
+”.
+The field name 
+[Autoplot section]
+ is displayed in the title block.
+Choose 
+Title Blocks > Save
+.
+Choose 
+File > Close
+ to close the 
+Plot Preview
+ window.
+The 
+MULT
+ title block is now ready for you to use as the title block when you are plotting sections.
+Click 
+Reset graphics
+.
+Note
+: To see all of the steps in this task, run 
+05e_create_title_blocks_multiple_plots.tcl
+. You need to click
+ Apply
+ on any forms presented.
+Creating multiple section plots with title blocks
+Task: Create multiple section plots with a title block
+Run macro 
+04b_advanced_cross_sectional_viewing.tcl
+.
+In the 
+Planes 
+panel, double-click 
+7320N 
+in the 
+crossSections 
+group.
+Drag the 
+transparency slider
+ to set the transparency of triangles to 50%.
+Click 
+Autoplot
+.
+Enter the information as shown.
+Note
+: When you select the Drawing area 
+VA1B
+ in Plot content, the only available option in the Optional content Drawing area is 
+VA1T
+. Surpac displays only the drawing areas that are appropriate for the selected sheet size.
+Click the 
+Batch section
+ tab.
+Enter the information as shown.
+Click the 
+Legends
+ tab.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Press F1.
+Click and drag in 
+Graphics 
+to move the box as shown.
+Press F2.
+Enter the information as shown, and click 
+Apply
+.
+The following files are created:
+Northing
+Filename
+7320
+multi_solid_section_7320n.dwf
+7360
+multi_ solid_section_7360n.dwf
+7400
+multi_ solid_section_7400n.dwf
+7440
+multi_ solid_section_7440n.dwf
+Open 
+multi_solid_section_7320n.dwf
+ in 
+Graphics 
+to display the plot in the 
+Plot Preview
+ window.
+Zoom in on the title block.
+The Section number has been automatically appended to the title block.
+Zoom in on the legend.
+Open each of the files that were created:
+multi_solid_section_7360n.dwf
+multi_solid_section_7400n.dwf
+multi_solid_section_7440n.dwf
+Choose 
+File > Close
+ to close the 
+Plotting 
+window.
+Note
+: To see all of the steps in this task, run 
+05f_autoplot_multiple_solid_sections.tcl
+. You need to click 
+Apply 
+on any forms 
+ presented.
+Creating and plotting a sectional fence diagram
+Task: Create a plot using a sectional fence diagram
+Click 
+Reset graphics
+.
+Connect to 
+Surpac.ddb
+.
+Choose 
+Display > Drillholes
+.
+Enter the information as shown, and click the 
+Collar styles
+ tab.
+Enter the information as shown, and click the 
+Labels 
+tab.
+Enter the information as shown, and click 
+Apply
+.
+The drillholes are displayed with circular markers showing areas of high grade.
+Choose 
+Extract > Section fence diagram for plotting
+.
+Map a path of drillholes through the high grade areas.
+An example path is given in the following image.
+Note
+: The colured path shown in the example above is to demonstrate a possible path through high grade areas. The path is not displayed in 
+Graphics 
+when you select the drillholes.
+Press ESC.
+The 
+Extract section fence diagram for plotting
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+The 
+Define sample fields for plotting
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+The 
+Define geology fields
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+Click 
+Reset graphics
+ .
+Open 
+section_fence.str
+ in 
+Graphics
+.
+Choose 
+Plotting > Map > Copy
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Plotting > Map > Edit
+.
+Enter the information as shown, and click 
+Apply
+.
+The 
+Define a map
+ form is displayed.
+Change the 
+Location 
+to 
+section_fence.str
+ and clear the 
+ID Range
+ for all entities, then click 
+Apply
+.
+Choose 
+Plotting > Process > Map
+.
+Enter the information as shown, and click 
+Apply
+.
+The 
+Plot presentation parameters
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+The 
+User definable title block lines
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+The 
+Grid line spacing and grid style
+ form is displayed.
+Enter the information as shown, and click 
+Apply
+.
+The drillholes are plotted and displayed in the 
+Plotting 
+window.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

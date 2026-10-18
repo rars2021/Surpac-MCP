@@ -1,0 +1,63 @@
+Surpac Data File Types
+Open topic with navigation
+You are here: 
+Getting Started
+ > 
+Common Surpac File Types
+GEOVIA Surpac
+Common Surpac files
+File type
+Example
+Description
+SDM
+solid.sdm
+The 
+.sdm
+ file format enables a machine to parse and generate data easily and is easy for humans to read and write. SDM file stores string or triangle information and retains the style information internally without needing externally linked files.
+String
+ pit1.str
+A string is a sequence of three-dimensional coordinates representing some physical feature.
+DTM
+ pit1.dtm
+Digital Terrain Mode (DTM) files are generated from 
+.str
+ files and can represent surfaces or solids. A DTM surface is a set of triangles that represent a surface such as topography or a pit design. A solid model is a set of triangles that represents a 3D shape, such as an ore zone or an underground mine design.
+Geological database
+ surpac.ddb
+Drillhole database (DDB) files are used to connect to relational drillhole databases. It is a text file that tells Surpac which tables and fields to read from the database.
+Survey database
+ ug_mine.sdb
+Survey database (SDB) files are used to connect to relational survey databases. It is a text file that tells Surpac which tables and fields to read from the database.
+Block model
+ block.mdl
+A Block Model is a form of spatially-referenced database that provides a means for modelling a 3D body from point and interval data such as drillhole sample data. It provides a method for estimating volume, tonnage, and average grade of a 3D body from sparse drillhole data. 
+Plot files
+ pit_str.dwf
+The files output from the Plotting module are in DWF format. You can open and edit them in the Surpac plotting window or send them to a plot device such as a Plotter.
+Macros
+ macro.tcl
+Macros are custom programs, created to perform a set of repetitive tasks or functionality specific to an operation. You can easily record and edit TCL scripts in Surpac.
+Plugins
+ topo2.dxf
+This icon identifies a type of file that you can import directly into Surpac. For example, you can import any file that has one of the following extensions: 
+.dxf
+, 
+.dwg
+,
+.dgn
+,
+.dm
+,
+.shp
+,
+.dgd
+.
+Styles file
+styles.ssi
+Surpac styles files contain information such as drawing styles, colour settings for strings and DTMs, or default Surpac settings.
+Note
+: Surpac creates and uses other file types.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

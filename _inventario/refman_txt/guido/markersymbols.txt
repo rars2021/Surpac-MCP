@@ -1,0 +1,57 @@
+MarkerSymbols
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+SCL
+ > 
+GUIDO
+ > 
+MarkerSymbols
+GEOVIA Surpac
+MarkerSymbols
+Overview
+A MarkerSymbols is a complex Guido UI object that you can use to enter and display values. It displays a rendered drawing of a marker in the styles that are defined in the object, and a menu that you can use to modify the features of the markers. You cannot use the MarkerSymbols to modify the features of the Guido UI object, or to use the menu to enter invalid values. You should know how to manipulate the objects using the MarkerSymbols before using the Guido UI object.
+MarkerSymbols can have many attributes to modify their behavior. The full list of attributes and methods is given below:
+Synopsis
+MarkerSymbols Name Body
+Description
+The MarkerSymbols command, when processed, defines an input text box and a small triangle icon next to it, on the form. It accepts 
+ any of the standard Guido switches and the behavior of the file chooser 
+ can be further refined using a number of specialized switches.
+Parameters: 
+Name
+ is the name of the MarkerSymbols. It must be unique in the current context, as an object handle of the same name is created in the current program scope. 
+Body
+ represents other commands that will be processed as part of the MarkerSymbols definition. It can contain any valid TCL or Guido attribute commands that are relevant to MarkerSymbols.
+Attributes: 
+ action
+default
+dependency
+help
+tip
+validation
+MarkerSymbols psc {
+-tip "This object represents the current string marker styles"
+}
+Arguments
+Name
+The name is a unique identifier that you assign to differentiate this object from other Guido objects in the form definition. 
+ The name you assign becomes the name of a variable in the TCL interpreter that contains the value entered into the field on the form. The name must be unique in the current context, as an object handle of the same name is created in the current program scope.
+Body
+The body of the field can contain a number of switches to modify the default behavior of the field. 
+ The body begins with an opening curly brace { and ends with a closing curly brace }. 
+ If there is no required body, the curly braces {} are required as a placeholder for this argument. The body can contain any valid TCL or Guido attribute commands that are relevant to MarkerSymbols.
+Common Guido switches reference
+See Also
+Guido
+GuidoField
+GuidoForm
+GuidoFileBrowserField
+Common guido switches
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,123 @@
+String to Shapefile
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+File
+ > 
+Export
+ > 
+String to ARC/Info shape files
+GEOVIA Surpac
+Export String to Arc/Info shapefiles
+Function Name:
+STRING TO SHAPEFILE 
+You use this function to create shapefiles (
+.shp
+, 
+.shx
+, and 
+.dbf
+) from a string file.You can view the shapefiles created directly in ArcView, while ArcINFO provides shape-to-coverage data translators.
+To run this command:
+Choose 
+File > Export > String to ARC/Info shape files
+, or...
+In the 
+Function Chooser
+, type STRING TO SHAPEFILE, and press ENTER.
+Fields on the 
+String to shapefile
+ form
+Field
+Description
+Define the string files to convert
+Location
+The location of the string files to be converted.
+ID range
+The ID range of the string files to be converted.
+Shape type determined by
+The shape type of a string can be determined by:
+D
+field: String files created from shapefiles which have a shape type of d-field, should contain the word `field'. This field must contain 
+point
+, 
+arc
+, 
+polygon
+ or 
+ multipoint
+.
+string range
+: String files which do not have a shape type d-field, should contain the range of strings which are of each shape type.
+Shape field 
+D
+The d-fields which are to be exported as attributes are displayed. 
+Valid entries include: X, Y, Z or a d-field reference (e.g. D1). 
+Unless Z is explicitly specified here, Z values can not be exported.
+Note
+: This field is available only when you select the 
+field
+ option in the 
+Shape type determined by
+ field.
+Shape type
+File Prefix
+For each shape type to be exported, enter the file prefix from which the shape file names will be created. The names of the shapefiles which will 
+ be created are formed from the specified prefix, the string file ID and the relevant extensions.
+Only shapes with a specified file prefix are exported.
+(missing or bad snippet)
+String Range
+The string range fields must be completed for each shape to be exported if shape type is to be determined by string range.
+Complete the 
+STRING TO SHAPEFILE
+ form and choose 
+Apply
+ to display the 
+STRING TO SHAPEFILE - ATTRIBUTES
+ form. The type of the field is displayed. Valid entries are: character, real or integer.
+(missing or bad snippet)
+Note
+: This field is available only when you select the 
+string range
+ option in the 
+Shape type determined by
+ field.
+Export projection file
+Opens the 
+Save a File
+ form in which you can select the required projection for geography of operation. 
+Tip
+: 
+To use projections outside the available projection systems in Surpac, add the desired projection system on the CRS path.
+Result
+One shapefile consisting of a `.shp', `.shx' and `.dbf' file is created for each string file in the specified range. Each shape file will have 
+ the given prefix, the relevant id and the shapefile extensions.
+For example:
+String files to convert:
+Location: site
+ID range: 0;1
+File Prefixes:
+ Point.....: point
+ Arc.......: arc
+ Polygon...: 
+ MultiPoint: multi
+The following files will be created:
+point0 (.shp,.shx,.dbf)
+arc0 (.shp, .shx, .dbf)
+multi0 (.shp, .shx, .dbf)
+from site0.str
+The following files will be created:
+point1 (.shp,.shx,.dbf)
+ar10 (.shp, .shx, .dbf)
+multi1 (.shp, .shx, .dbf)
+from site1.str
+Warning
+String 1 has intersecting segments
+For a string to convert to a valid Polygon feature, it must be no-self intersecting. That is, no segment of the string is allowed to cross itself 
+ or any other segment of the same string. Each segment must be closed and not share two or more consecutive points with any other segment of the 
+ same string. If a string does not satisfy these requirements, it will not be output as a Polygon feature.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

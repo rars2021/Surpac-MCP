@@ -1,0 +1,40 @@
+MICROSTATION PLUGIN
+Open topic with navigation
+You are here: 
+Modules
+ > 
+Plugins
+ > 
+Microstation Plugin
+GEOVIA Surpac
+Microstation plug-in
+Overview
+This plug-in supports data formats used by Bentley's software package Microstation.
+Supported File Types
+The file types that are supported by this plug-in are described in the following table.
+FILE TYPE
+EXTENSION
+DATA TYPE
+ISFF Design File
+.dgn
+String and triangulation data
+Method
+The following paragraphs describe the method used for reading and saving files using the Microstation plug-in.
+Reading
+All data in a Microstation design file is read as string or triangulation data.
+ Each simple entity (such as, lines, arcs, and shapes) in the file is displayed as a segment string. Each complex entity is displayed as a string, where each component corresponds to a separate segment. All string IDs are assigned based on the order in which entities occur in the file.
+Line objects are displayed as a segment containing two points. Shapes and Line Strings are displayed as segments containing multiple points. Ellipses, Curves and Arcs are displayed as segments containing multiple points fitting the curve. Text entities are created as single points in a segment with a text style applied.
+Saving
+All string and triangulation data are saved as Microstation design files.
+If a segment corresponds to an appropriate ellipse, curve, or arc, it is displayed as an ellipse, curve, or arc type respectively. If a segment only contains two points, it is displayed as a Line. If a segment contains more than two points and is closed, it is displayed as a shape. A segment which has more than two points but is not closed is displayed as a line string.
+Configuration
+There is no specific configuration for the Microstation plug-in.
+The Microstation plug-in has an associated default styles file named "microstation.ssi/mst", which resides in SSI_STYLES. This file can be reconfigured using Surpac's style editing tools.
+Messages
+No messages are output specifically by the Microstation plug-in.
+Limitations
+Some fonts may not match. Spline curves are not currently supported.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

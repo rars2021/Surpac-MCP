@@ -1,0 +1,177 @@
+Point cloud edit
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud edit
+GEOVIA Surpac
+Point cloud edit
+You can use this function to export a point cloud available in the active layer to 
+.asc
+ or 
+.xyz
+ file format.
+Prerequisites:
+ A point cloud file is available in 
+Graphics
+.
+To run this function:
+ Choose 
+Surfaces > Mesh tools > Point cloud edit
+, or 
+Solids > Mesh tools > Point cloud edit
+, or
+In the 
+Function Chooser
+, type CLOUD EDIT (PCED), and press ENTER.
+Fields on the 
+Point cloud edit
+ form
+Field
+Description
+Main
+Input
+Cloud layer
+Read-only. The layer in which the point cloud file is available.
+Settings
+Edit area
+The area you want to export. The available options are:
+Layer
+: The point cloud in the current layer will be exported.
+Digitise a polygon
+: The points (in a point cloud) within a closed polygon, which is digitized in the area of interest will be exported.
+Select an existing segment
+: The points (in a point cloud) within an existing closed segment, which is defined in the area of interest will be exported.
+Screen extents
+: The points (in a point cloud) within the current screen extents will be exported.
+Selection window
+: The selected subset (area) of a point cloud will be exported. You can use this option in Plan, Section, or Long section view.
+Select an existing string
+: The points (in a point cloud) within an existing closed string, which is defined in the area of interest will be exported.
+Retain points inside the polygon
+When this option is selected, the cloud points inside the polygon or selected region are retained in the output file.
+Note
+: This option is available only when the 
+Digitise a polygon
+, 
+Select an existing segment
+, 
+Selection window
+, or 
+Select an existing string
+ option is selected in the 
+Edit area
+ list.
+Retain points outside the polygon
+When this option is selected, the cloud points outside the polygon or selected region are retained in the output file.
+Note
+: This option is available only when the 
+Digitise a polygon
+, 
+Select an existing segment
+, 
+Selection window
+, or 
+Select an existing string
+ option is selected in the 
+Edit area
+ list.
+Output
+Save as new cloud
+Selected: A new point cloud along with a cache folder is created
+Cleared: The existing point cloud cache folder is overwritten and loaded in 
+Graphics
+.
+Output file
+The name of the output file to which the point cloud will be saved.
+Cloud format
+The file format of the point cloud. The available file formats are
+.asc
+ and 
+.xyz
+.
+>
+Cloud density reduction
+Reduce cloud density
+Selected: The cloud density is reduced before meshing.
+Cleared: The cloud density is not reduced. All the points are meshed.
+Note
+: This check box is available only when the 
+XY
+ option is selected in the 
+Projection plane
+ list on the 
+Main
+ tab.
+Density reduction method
+Sub-sampling
+: The cloud density is reduced based on the specified cell sizes along X and Y directions. The entire point cloud is divided into rectangular two dimensional cells of a specified size. After filtration, each cell contains a single point closest to the centroid of the cell.
+Note
+: A higher cell count results in excessive processing time.
+Deviation
+: The cloud density is reduced based on the maximum deviation and maximum distance.
+Note
+: The field is available only when the 
+Reduce cloud density
+ check box is selected.
+>
+Sub-sampling parameters
+(This section is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected)
+Cell size along X
+The cell size along the x-axis.
+Cell size along Y
+The cell size along the y-axis.
+Cell count along X
+The cell count along the x-axis.
+Cell count along Y
+The cell count along the y-axis.
+Count of points in cell
+The number of points to be considered inside a cell that will be used to reduce the cloud density. The cloud density is reduced by dividing the entire point cloud into two-rectangular cells of a specified size. After filtration, each cell contains a specified number of points that are closest to the centroid of the cell. The maximum limit of count of points in a cell is 10 points.
+Pre-calculate density reduction
+Original point count
+The point count before reducing the data density.
+Reduced point count
+The point count after reducing the data density.
+Percentage reduction
+The percentage of data density reduction.
+Calculate button
+Calculates the 
+Original point count
+, 
+Reduced point count
+, and 
+Percentage reduction
+.
+Deviation parameters
+(This section is available only when the 
+Reduce cloud density
+ check box and the 
+Deviation
+ option are selected)
+Maximum deviation
+The maximum distance for which points are retained to a local fitted plane.
+Maximum distance
+The size to fit the local plane that is used to determine which points should be retained.
+Output
+The point cloud output file is created in the 
+.asc
+ or 
+.xyz
+ file format along with a cache folder.
+Messages
+Message
+Description
+No point cloud in the active layer to process
+A point cloud file was not in the active layer.
+The selected string is not closed
+The selected string was not closed.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,334 @@
+Create Drillhole
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Drillhole Design
+ > 
+Create Drillhole
+GEOVIA Surpac
+Create Drillhole
+You can use this form to:
+create and edit a single or multiple drillholes
+select the related drillhole ID and then change the collar, toe, and survey values for a single or multiple surveys
+specify drillhole patterns for multiple drillholes, like parallel, cone, or fans
+A single drillhole is created with any one of the following:
+the specified collar and toe coordinates
+the collar and the single survey information (the toe value is calculated using survey values)
+Note
+: Single survey information includes the azimuth, dip, and hole length values. 
+the collar and the multiple survey information (the toe value is calculated using survey values)
+Note
+: Multiple survey information includes the collar azimuth and collar dip, number of intervals, hole length, and swing and lift values.
+The multiple survey option is selected when you want to create a single drillhole with multiple depth intervals.
+When you create multiple drillholes, you can name the drillholes by adding the prefix, seed, increment, and suffix values. 
+For multiple drillholes, you can create either:
+drillholes with a parallel pattern
+drillholes with a cone or fan pattern
+For multiple drillholes with a:
+parallel pattern: you can create drillholes that are equally separated by the distance that you enter in the 
+Distance
+ field and the collars of the drillholes align with the azimuth angle that you enter in the 
+Azimuth
+ field.
+cone pattern: you can create drillholes using the incremental angle or distance between toes.
+fan pattern: you can create drillholes using the horizontal increment value.
+Prerequisites:
+ If you want to create multiple drillholes, a single drillhole must be created.
+To run this function:
+ Choose 
+Design
+ > 
+Drillhole Design
+ > 
+Create Drillhole
+ or 
+In the 
+Function Chooser
+, type CREATE DRILLHOLE (CDHL), and press ENTER.
+Fields on the 
+Create drill hole parameters
+ form
+Field
+Description
+ Create drillhole 
+Single
+: A drillhole is created in the drillhole layer .
+Multiple
+: Multiple drillholes are created in the drillhole layer.
+Single
+Drillhole label
+Drillhole name
+The name of the drillhole that you want to create.
+(missing or bad snippet)
+Existing drillholes
+Hole id
+The identifier of existing drillholes.
+(missing or bad snippet)
+Drillhole data
+Collar
+X
+The x-coordinate of the collar of a drillhole.
+(missing or bad snippet)
+Y
+The y-coordinate of the collar of a drillhole.
+(missing or bad snippet)
+Z
+The z-coordinate of the collar of a drillhole.
+(missing or bad snippet)
+Select collar [button]
+Selects the collar x, y, and z-coordinates in 
+Graphics
+.
+(missing or bad snippet)
+Toe
+X
+The x-coordinate of the toe of a drillhole.
+(missing or bad snippet)
+Y
+The y-coordinate of the toe of a drillhole.
+(missing or bad snippet)
+Z
+The z-coordinate of the toe of a drillhole.
+(missing or bad snippet)
+Select Toe [button]
+Selects the toe x, y, and z-coordinates in 
+Graphics
+.
+(missing or bad snippet)
+Survey
+Single survey
+: A drillhole with a single drillhole length is created.
+Multiple survey
+: A drillhole with multiple depth intervals are created.
+(missing or bad snippet)
+Single survey
+Azimuth
+The azimuth value of the drillhole. The value must be between 0 to 360.
+(missing or bad snippet)
+Dip
+The dip value of the drillhole. The value must be between -90 to 90.
+(missing or bad snippet)
+Hole length
+The length of the drillhole.
+(missing or bad snippet)
+Multiple survey
+Collar azimuth
+The azimuth value in degrees of the first interval of the drillhole. The value must be between 0 to 360.
+(missing or bad snippet)
+Number of intervals
+The number of survey intervals that you want to create. The value must be equal to or greater than 1.
+(missing or bad snippet)
+Swing value
+The change in azimuth from one interval to the next. Starting from the collar, the azimuth of each survey interval is calculated by adding the swing value to the azimuth value of the previous survey interval.
+(missing or bad snippet)
+Collar dip
+The dip angle value in degrees of the first interval of the drillhole.
+(missing or bad snippet)
+Hole length
+The length of the drillhole that you want to create.
+(missing or bad snippet)
+Lift value
+The change in dip from one interval to the next. Starting from the collar, the dip of each survey interval is calculated by adding the lift value to the dip value of the previous survey interval.
+(missing or bad snippet)
+Calculate survey [button]
+Calculates the survey interval values and displays the data in the survey table.
+(missing or bad snippet)
+Distance
+The distance of the survey interval.
+The value is calculated by:
+(missing or bad snippet)
+Azimuth
+The azimuth value of each survey interval.
+(missing or bad snippet)
+Dip
+The dip value of each survey interval.
+(missing or bad snippet)
+Clear survey [button]
+Deletes the values in the survey table.
+(missing or bad snippet)
+Multiple
+Existing drillholes
+Hole id
+The ID of existing drillholes.
+The drillhole ID is the 
+Prefix
+, appended with 
+_
+, the 
+Seed
+ value, and the 
+Suffix
+. For the next Hole id, the 
+Seed
+ value is incremented by the 
+Increment
+ value and then appended to 
+Prefix
+ and 
+_
+.
+For example, if you enter the following values: D for 
+Prefix
+, 1 for 
+Seed
+, Z for 
+Suffix
+, and 1 for 
+Increment
+, the resultant hole ID is D_1Z. The next hole ID is D_2Z, and so on.
+Note
+: This list is available only when you select the 
+Multiple
+ drillhole option.
+Naming drillhole
+Prefix
+The prefix string of the seed. 
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole option.
+Seed
+The initial value that is appended to the 
+Prefix
+ and 
+_
+.
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole option.
+Increment
+The incremental value of the drillhole ID.
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole option.
+Suffix
+The suffix string of the drillhole ID. 
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole option.
+Specify Drillhole Pattern
+Parallel
+: Multiple parallel drillholes get created according to the specified reference drillhole.
+Cones/Fans
+: Multiple drillholes are created in a cone or fan pattern.
+Note
+: The options are available only when you select the 
+Multiple
+ drillhole option.
+Parallel
+Azimuth
+The azimuth value to be applied at the collar when creating multiple drillholes.
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole and then the 
+Parallel
+ option.
+Distance
+The distance at which the drillholes are created from each other.
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole and then the 
+Parallel
+ option.
+Maximum number of holes to create
+The value that determines the number of parallel drillholes to be created.
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole and 
+Parallel
+ option.
+Cones/Fan
+Horizontal increment
+The incremental azimuth angle value. The value must be between -360 to 360.
+If the value is greater than zero, the drillholes are created in a cone pattern.
+Note
+: This field is available only when you select the 
+Multiple
+ drillhole and 
+Cones/Fan
+ options.
+Toe spacing method
+The method to create drillholes in a fan pattern with either incremental angle or distance between toes.
+The options available in the list are:
+Angle
+Distance
+Note
+: This list is available only when you select the 
+Multiple
+ drillhole and then the 
+Cones/Fan
+ option.
+Angle at collar
+The angle between the drillholes at the collar.
+Note
+: This field is available only when you select:
+Multiple
+ drillholes and then the 
+Cones/Fan
+ option
+Angle
+ as the 
+Toe spacing method
+Distance between toes
+The distance between toes.
+Note
+: This field is available only when you select:
+Multiple
+ drillholes and then the 
+Cones/Fan
+ option
+Distance
+ as the 
+Toe spacing method
+Maximum number of holes to create
+The value that determines the number of drillholes to be created.
+Note
+: This field is available only when you select 
+Multiple
+ drillholes and then the 
+Cones/Fan
+ option.
+Rescale display
+Selected: The current view in 
+Graphics
+ is rescaled to fit all of the data after a drillhole is created.
+Cleared: The current view in 
+Graphics
+ remains unchanged.
+Note
+: By default, the check box is cleared.
+Output
+One or more drillholes are created in the drillhole layer.
+Messages
+Message
+Description
+Ensure that the difference between collar and toe coordinates is greater than 0.00005.
+The difference between collar and toe coordinate values is less. Enter valid collar and toe coordinate values.
+Ensure that the collar and toe coordinates are different.
+The collar and toe coordinates have the same values. Enter different values for collar and toe coordinates.
+Ensure that the drillhole name is alphanumeric.
+The drillhole name is not alphanumeric. Enter a valid drillhole name.
+Ensure that the hole length is greater than 0.00005.
+The drillhole length must be greater than 0.00005. Enter a valid drillhole length.
+Number of intervals should be greater than 0.
+The value for the number of intervals for the drillhole must be greater than zero .
+Ensure survey table has at least one record.
+The survey table must have at least one record.
+Ensure that you enter a value for the Hole ID field.
+The hole id field is blank. Enter a hole id value for the drillhole.
+See also
+Target drillholes
+Upload drillholes to database
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

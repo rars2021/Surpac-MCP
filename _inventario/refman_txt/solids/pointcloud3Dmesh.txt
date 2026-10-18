@@ -1,0 +1,107 @@
+Point cloud mesh
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud mesh
+GEOVIA Surpac
+Point cloud mesh
+You can use this function to create a solid mesh from point cloud data. 
+Point cloud meshing is a process of creating solid or surface mesh by triangulating the points in the cloud.
+Prerequisites:
+ A point cloud file and a string file are available in 
+Graphics
+.
+Note
+: The point cloud file must be in the active layer.
+To run this function:
+ Choose 
+Solids > Mesh tools > Point cloud mesh
+, or
+In the 
+Function Chooser
+, type CLOUD 3D MESH (PCM), and press ENTER.
+Fields on the 
+Point cloud 3D mesher
+ form
+Field
+Description
+Input
+Cloud layer
+The active layer in which the point cloud file is available.
+Note
+: This field is read-only.
+3D mesher settings
+Mesher mode
+The modes of meshing. The available options are:
+3D
+: Triangulates each point to create a solid mesh.
+3D Deviation
+: While triangulating, allows deviation to exclude some points.
+Max deviation
+ The maximum deviation allowed in meshing. A higher value results in faster triangulation and reduces accuracy.
+Note
+: This field is available only when the 
+3D Deviation
+ option is selected in the 
+Mesher mode
+ list.
+Mesh area
+The area you want to mesh. The available options are:
+Screen extents
+: The points (in a point cloud) within the current screen extents will be meshed.
+Selection window
+: The selected subset (area) of a point cloud will be meshed. You can use this option in Plan, Section, or Long section view.
+Layer
+: The point cloud in the current layer will be meshed.
+Digitise a polygon
+: The points (in a point cloud) within a closed polygon, which is digitized in the area of interest will be meshed.
+Select an existing segment
+: The points (in a point cloud) within an existing closed segment, which is defined in the area of interest will be meshed.
+Mesh auto repair
+Selected: Repairs the generated solid mesh and displays it in 
+Graphics
+.
+Cleared: Does not repair the generated solid mesh. 
+Output
+Layer options
+Overwrite existing objects
+: When this option is selected, the output solid of meshing is written or the existing object is overwritten in the active layer.
+New layer
+: When this option is selected, the output solid of meshing is written in a new layer.
+Layer name
+The new layer in which the output solid will be written.
+Note
+: This field is available only when the 
+New layer
+ option is selected.
+Output
+A solid mesh of point cloud data is created in the output layer.
+Messages
+Message
+Description
+No point cloud in the active layer to process
+A point cloud file was not in the active layer.
+<Caching data> <Meshing> 
+Meshing is in progress.
+Troubleshooting
+If...
+then...
+You see a warning message: 
+Meshing a cloud that contains more than 1,000,000 points causes longer processing time and
+consumes more memory. Click 
+Yes
+ to continue the meshing process or click 
+No
+ to abort the meshing process.
+There can be more than 1 million points in a point cloud to be meshed, which leads to excessive processing time and memory consumption. In the warning message, you can click 
+Yes
+ to continue the meshing process, or 
+No
+ to stop the meshing process.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

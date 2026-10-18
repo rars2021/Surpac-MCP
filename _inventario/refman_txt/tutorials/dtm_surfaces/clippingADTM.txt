@@ -1,0 +1,134 @@
+Clipping a DTM
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+DTM Surfaces
+ > 
+DTM Surfaces Tutorial
+ > 
+Clipping a DTM
+ > 
+Task: Clip a DTM - file-based method
+GEOVIA Surpac
+Clipping a DTM 
+Task: Clip a DTM – file-based method
+Click 
+Reset graphics
+.
+Choose 
+Surfaces > DTM File functions > Create DTM from string file
+.
+Enter the information as shown, and click
+ Apply
+.
+Note
+: In this case, you are using the same string to clip the 
+ DTM as was used to define the boundary of the DTM. Because the operation is performed directly on the input files, there is no need to save the DTM file manually.
+Close the log file generated in the previous step.
+Open 
+back1665.dtm
+ in 
+Graphics
+.
+The clipped DTM is displayed.
+Note
+: To see all of the steps performed in this task, run 
+_06a_clip_dtm_file_based.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Task: Clip a DTM – graphics-based method
+Click 
+Reset graphics
+.
+Open 
+lev1665.str
+ in 
+Graphics
+.
+Choose 
+Inquire > Segment properties
+ and select each segment.
+Note
+: The pillars are all anti-clockwise and the drives are all clockwise.
+Choose 
+Surfaces > Create DTM from layer
+.
+Enter the information as shown, and click 
+Apply
+. 
+Choose 
+Surfaces > Clip or intersect DTMs > Clip DTM with string
+.
+Select any point on the string.
+Enter the information as shown, and click 
+Apply
+.
+Save as 
+lev1665.dtm
+.
+This is one way of beginning to create a 3D model of these underground workings. 
+Note
+: To see all of the steps performed in this task, run 
+_06b_clip_dtm_graphics_based.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Task: Clip a DTM with another DTM – file-based method
+Click 
+Reset graphics
+.
+Choose 
+Surfaces > DTM File functions > Clip DTM with another DTM
+.
+Enter the information as shown, and click
+ Apply
+.
+Tip
+: In the 
+Define the DTM to be clipped
+ section, select the 
+pit3.dtm
+ file, and in the 
+Define the DTM for clipping
+ section, select the 
+topo1.dtm
+ file.
+The 
+pit3.log
+ file appears.
+Open 
+output0.dtm
+ in 
+Graphics
+.
+The resultant DTM appears.
+Task: Clip a DTM with another DTM – graphics-based method
+Click 
+Reset graphics
+.
+Open 
+pit3.dtm
+ and 
+topo1.dtm
+ in 
+Graphics
+.
+Choose 
+Surfaces > Clip or intersect DTMs > Clip DTM with another DTM
+.
+Enter the information as shown, and click
+ Apply
+.
+Select 
+topo1.dtm
+ as the trisolation that you want to clip.
+Select the object 2 in 
+pit3.dtm
+ as the trisolation that you want to use for clipping.
+The resultant trisolation appears.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

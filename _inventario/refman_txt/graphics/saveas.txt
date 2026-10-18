@@ -1,0 +1,210 @@
+Save File
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Graphics
+ > 
+Save File
+GEOVIA Surpac
+Save File
+Function Name:
+SAVE FILE AS
+This function saves the contents of the active layer to a file. The file which 
+ is created may be the same file from which the data was recalled or it 
+ may be a new file. You can specify the type of file which is to be displayed 
+ by choosing from one of the many supported file types.
+How the data is saved to the selected file name is dependent on the 
+ capability of the selected file type to record the data from the Graphics 
+ layer. Different file types have different restrictions in this regard. 
+ More information on supported file types can be found 
+here
+.
+Choose 
+File > Save as
+ to display the 
+Save File
+ form.
+Fields on the 
+Save File
+ form
+Field
+Description
+Layer name
+The layer in which the file is available.
+Note
+: This field is read-only.
+File name
+The name of the file saved. If a 
+Surpac
+ string/DTM 
+ file is created using the traditional Location and ID format, you need to enter both details in this field.
+Note
+: When you create a layer and load multiple files in 
+Graphics
+, and then save the layer, by default, the 
+File name
+ will be same as the 
+Layer name
+.
+Output format
+The list of the available file formats.
+See the 
+Data 
+ Manager
+ documentation for more detailed information on the different file types that are supported.
+Extension
+The list of the available file extensions for the selected file format.
+Options
+String range
+The range of strings to save. If this field is blank all strings are saved. This field is only relevant if you are saving a Surpac String File (
+.str
+).
+Note
+: This field is available only when the 
+Surpac String Files
+ option is selected in the 
+Output format
+ list.
+File format
+Text
+: The data in the file is saved as ASCII text. You are able to read files of this format in a text editor. Data is stored to three decimal places.
+Binary
+: The data in the file is saved in binary format. If you chose this format, the file size will be much smaller than for text format. Data is stored to six decimal places.
+Notes
+:
+Note
+: This field is available only when the 
+Surpac String Files
+ option is selected in the 
+Output format
+ list.
+By default, the files are saved in binary file format which improves precision and performance, and reduces the file size.
+You can change the default file format on the 
+Plugin Defaults
+ form.
+You can use binary or text formatted string and DTM files. The binary format files are compatible across all hardware platforms. 
+Load and save times are significantly reduced when working with large data sets in binary format.
+The default behaviour that is whether to use binary or text format files is determined by the user defined string file format parameter in 
+defaults.ssi.
+Purpose
+A description of the data in the file.
+Note
+: This field is available only when the 
+Surpac String Files
+ or 
+GEOVIA SDM Files
+ option is selected in the 
+Output format
+ list.
+Force solid validation on save
+Selected: Solids are validated before they are saved.
+Cleared: Solids are not validated when they are saved.
+Note
+: This field is available only when the 
+GEOVIA SDM Files
+ option is selected in the 
+Output format
+ list.
+Styles file name
+The name of the styles file to save.
+Note
+: This field is available only when the 
+GEOVIA SDM Files
+ option is selected in the 
+Output format
+ list.
+SDM output version
+The version of the SDM file format. The available options are:
+Version 1
+Version 2
+Notes
+:
+This field is available only when the 
+GEOVIA SDM Files
+ option is selected in the 
+Output format
+ list.
+The SDM Version 2 files are not compatible with 
+Surpac
+ 2019 or earlier.
+Write strings as point sets
+Selected: Data is saved as a point-set element.
+Cleared: Data is saved as a predefined data-set element.
+Note
+: This field is available only when the 
+GMG OMF Files
+ option is selected in the 
+Output format
+ list.
+Autocad Version
+The version of AutoCAD. This field enables you to save a file in an AutoCAD format that suits the version of AutoCAD that you are using. 
+Note
+: This field is available only when the 
+Autocad DXF / DWG Files
+ option is selected in the 
+Output format
+ list. 
+DTM/3DM Options
+Force rigid backwards compatibility
+Selected: Ensures that the saved file can be used in previous versions of 
+Surpac
+.
+Cleared: Does not force the file to meet the requirements to be compatible with previous versions of 
+Surpac
+.
+Note
+: This field is available only when the 
+Surpac String Files
+ option is selected in the 
+Output format
+ list.
+Force solid validation on save
+Selected: Solids are validated before they are saved.
+Cleared: Solids are not validated when they are saved. To make sure that the solid is not validated before saving, you must clear both this and the 
+Force rigid backwards compatibility
+ check boxes.
+Note
+: This field is available only when the 
+Surpac String Files
+ option is selected in the 
+Output format
+ list.
+Output
+Save styles
+Selected: The styles that determine the way you are currently displaying the data in 
+Graphics 
+are saved.
+Cleared: The currently displayed styles are not saved.
+Note
+: This field is available only when the 
+Surpac String Files
+ option is selected in the 
+Output format
+ list.
+Styles file name
+ The name of the styles file to save.
+Notes
+:
+If you save as a 
+.dwg
+ or 
+.dxf
+ file type the styles file is automatically saved as 
+<current layer name>
+.ssi
+.
+This field is available only when the 
+Surpac String Files
+ option is selected in the 
+Output format
+ list and the 
+Save styles
+ check box is selected.
+Result
+The data in the active layer is written to the specified file. 
+If the file already exists then you will be prompted to confirm the save with a verification form to prevent accidental overwriting of the existing file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

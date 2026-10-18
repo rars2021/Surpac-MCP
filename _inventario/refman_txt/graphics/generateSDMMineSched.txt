@@ -1,0 +1,156 @@
+Generate SDM for MineSched
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+File
+ > 
+Export
+ > 
+Generate SDM for MineSched
+GEOVIA Surpac
+Generate SDM for MineSched
+You can use this function to convert a triobject (.
+sdm
+) file to a MineSched compatible format.
+To run this function:
+ Choose 
+File > Export > Generate SDM for MineSched
+, or
+In the 
+Function Chooser
+, type GENERATE SDM FOR MINESCHED (GSFM), and press ENTER.
+Fields on the 
+Generate SDM for MineSched
+ form
+Field
+Description
+Select triobject file
+The triobject file that you select. Click the Ellipsis 
+ button to open the 
+Open a File
+ form where you can browse and select a triobject file.
+scan button
+Scans the triobject file, then displays material attributes and grade attributes on the 
+Select attributes
+ form.
+cancel button
+Closes the SDM generation process.
+Fields on the 
+Select attributes and Trisolation naming
+ form
+Field
+Description
+Select Attributes
+Select data
+Material attribute name
+The name of the material attribute in the triobject file.
+The default value of the material attribute is 
+ore
+.
+Material grade attributes
+Select all
+Selected: All check boxes are selected, so attributes are used for generating a MineSched compatible .
+sdm
+ file.
+Cleared: All check boxes are cleared. None of the attributes are used for generating a MineSched compatible .
+sdm
+ file.
+Select
+Selected: The attribute is used to generate a MineSched compatible .
+sdm
+ file.
+Cleared: No attribute is used to generate a MineSched compatible .
+sdm
+ file.
+Attribute(s)
+The attributes in the selected triobject file.
+Naming
+Rename trisolations
+Selected: The 
+Trisolation naming
+ section to create unique trisolation names is available.
+Cleared: The 
+Trisolation naming
+ section is unavailable.
+Note
+: By default, the check box is cleared.
+Trisolation naming
+Prefix
+The prefix to apply to the name of each incrementing trisolation. This field is optional.
+Note
+: The field is available if the 
+Rename trisolations
+ check box is selected.
+Start at
+The value is incremented for each trisolation name. The characters must be numeric, alphabetical, or alphanumeric. The default value is 01A.
+For example, if the 
+Start at
+ value is 01A, the next values are 01B and 01C, until 01Z, when they become 02A. Similarly, if the 
+Start at
+ value is 001, the next values are 002, 003 … 010. The 
+Start at
+ value determines the format for the rest of the values, and any character other than numeric or alphabetic is placed in the correct place. For example, “01-A” gives values of 01-Z, 02-A, with the hyphen always located in the same position in the name.
+Note
+: The field is available if the 
+Rename trisolations
+ check box is selected.
+Suffix
+The suffix to apply to incrementing trisolation name. This field is optional.
+Note
+: The field is available if the 
+Rename trisolations
+ check box is selected.
+Label separator
+The character to separate the 
+Prefix
+, 
+Start at
+, and 
+Suffix
+ fields. This field is optional and the default value is underscore.
+Note
+: The field is available if the 
+Rename trisolations
+ check box is selected.
+Output
+The selected attributes are modified to generate a MineSched compatible .
+sdm
+ file called the 
+triobject file name_mineschedCompatible.sdm
+. In the 
+triobject file name_mineschedCompatible.sdm
+ file:
+The name of the selected 
+Material grade attributes
+ is changed to the 
+Material attribute name
+ appended with the 
+Material grade attributes
+. For example, if the material attribute name is 
+ore
+ and the material grade attributes is 
+au_grade
+, the new material attribute name is 
+ore_au_grade
+.
+A user attribute STOPE_NAME is created from the internal attribute "trisolationName" of the original triobject file.
+Messages
+Message
+Description
+Ensure that the {0} file contains triobject data.
+The file must contain triobject data to generate a MineSched compatible .
+sdm
+ file.
+Ensure that the {0} file contains metadata attributes.
+The file must contain metadata attributes to generate a MineSched compatible .
+sdm
+ file.
+Select at least one attribute for SDM creation.
+An attribute was not selected to generate a MineSched compatible .
+sdm
+ file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,2724 @@
+[
+ {
+  "comando": "SclAdd",
+  "paginas": [
+   "getactiveviewport.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "setactivelayer.txt",
+   "viewportSetActiveLayer.txt"
+  ],
+  "sinopsis": "sclGraphicsLayers SclAdd $SwaHandle"
+ },
+ {
+  "comando": "SclAddAttributeValuesAndDetails",
+  "paginas": [
+   "addAttributeValuesAndDetails.txt",
+   "getAttributeDetails.txt",
+   "sclext.txt",
+   "sclGetAttributeDetails.txt"
+  ],
+  "sinopsis": "$TrisolationHandle SclAddAttributeValuesAndDetails attributeName attributeValue attributeDetails"
+ },
+ {
+  "comando": "SclBearingDistance",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclGeometry.txt",
+   "sclBearingDistance.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBearingDistance $x1 $y1 $x2 $y2 bearing distance"
+ },
+ {
+  "comando": "SclBeep",
+  "paginas": [
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "sclBeep.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBeep $OptionalMessageText"
+ },
+ {
+  "comando": "SclBlockModelAddBlockToConstraint",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelLevelIterateStart.txt",
+   "blockModelSaveConstraint.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelAddBlockToConstraint $constraintHandle $blockIndex"
+ },
+ {
+  "comando": "SclBlockModelAttributeExists",
+  "paginas": [
+   "blockModelAttributeExists.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelAttributeExists $bmHandle attributeName"
+ },
+ {
+  "comando": "SclBlockModelBlockIndexFromXYZ",
+  "paginas": [
+   "blockModelBlockIndexFromXYZ.txt",
+   "blockModelGetValues.txt",
+   "blockModelLevelIterateStart.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelBlockIndexFromXYZ $bmHandle $level $x $y $z blockStatus"
+ },
+ {
+  "comando": "SclBlockModelColumnIterateStart",
+  "paginas": [
+   "blockModelColumnIterateStart.txt",
+   "blockModelGetValues.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelColumnIterateStart $bmHandle $direction $attributeNames \"constraintFile=$constraintFileName\""
+ },
+ {
+  "comando": "SclBlockModelCreateConstraint",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelLevelIterateStart.txt",
+   "blockModelSaveConstraint.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelCreateConstraint $bmHandle"
+ },
+ {
+  "comando": "SclBlockModelDestroyConstraint",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelLevelIterateStart.txt",
+   "blockModelSaveConstraint.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelDestroyConstraint $constraintHandle"
+ },
+ {
+  "comando": "SclBlockModelGetActiveModel",
+  "paginas": [
+   "setActive_blockmodel.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclBlockModelGetAttributes",
+  "paginas": [
+   "blockModelGetAttributes.txt",
+   "blockModelGetCurrentModel.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelGetAttributes $bmHandle attributeNames attributeTypes attributeDecimals attributeBackgroundValues attributeDescriptions"
+ },
+ {
+  "comando": "SclBlockModelGetCurrentModel",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelAttributeExists.txt",
+   "blockModelBlockIndexFromXYZ.txt",
+   "blockModelColumnIterateStart.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelGetAttributes.txt",
+   "blockModelGetCurrentModel.txt",
+   "blockModelGetParameter.txt",
+   "blockModelGetValues.txt",
+   "blockModelIterateEnd.txt",
+   "blockModelIterateNext.txt",
+   "blockModelIterateStart.txt",
+   "blockModelLevelIterateStart.txt",
+   "blockModelRotateCoordinates.txt",
+   "blockModelSaveConstraint.txt",
+   "blockModelSetValues.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelGetCurrentModel"
+ },
+ {
+  "comando": "SclBlockModelGetParameter",
+  "paginas": [
+   "blockModelGetParameter.txt",
+   "blockModelLevelIterateStart.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelGetParameter $bmHandle $parameterName param1 param2 param3"
+ },
+ {
+  "comando": "SclBlockModelGetValues",
+  "paginas": [
+   "blockModelGetValues.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclBlockModelIndexFromXYZ",
+  "paginas": [
+   "blockModelBlockIndexFromXYZ.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclBlockModelIterateEnd",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelColumnIterateStart.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelIterateEnd.txt",
+   "blockModelIterateNext.txt",
+   "blockModelIterateStart.txt",
+   "blockModelLevelIterateStart.txt",
+   "blockModelSaveConstraint.txt",
+   "blockModelSetValues.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelIterateEnd $iterator"
+ },
+ {
+  "comando": "SclBlockModelIterateNext",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelColumnIterateStart.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelGetValues.txt",
+   "blockModelIterateEnd.txt",
+   "blockModelIterateNext.txt",
+   "blockModelIterateStart.txt",
+   "blockModelLevelIterateStart.txt",
+   "blockModelSaveConstraint.txt",
+   "blockModelSetValues.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelIterateNext $iterator attributeValues blockStatus"
+ },
+ {
+  "comando": "SclBlockModelIterateStart",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelColumnIterateStart.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelIterateEnd.txt",
+   "blockModelIterateNext.txt",
+   "blockModelIterateStart.txt",
+   "blockModelLevelIterateStart.txt",
+   "blockModelSaveConstraint.txt",
+   "blockModelSetValues.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelIterateStart $bmHandle $attributeNames \"constraintFile=$constraintFileName\""
+ },
+ {
+  "comando": "SclBlockModelLevelIterateStart",
+  "paginas": [
+   "blockModelGetValues.txt",
+   "blockModelLevelIterateStart.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelLevelIterateStart $bmHandle $level $attributeNames \"constraintfile=$constraintFile\""
+ },
+ {
+  "comando": "SclBlockModelRotateCoordinates",
+  "paginas": [
+   "blockModelRotateCoordinates.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelRotateCoordinates $bmHandle $rotateCommand $xin $yin $zin xout yout zout"
+ },
+ {
+  "comando": "SclBlockModelSaveConstraint",
+  "paginas": [
+   "blockModelAddBlockToConstraint.txt",
+   "blockModelCreateConstraint.txt",
+   "blockModelDestroyConstraint.txt",
+   "blockModelSaveConstraint.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelSaveConstraint $constraintHandle $constraintFileName"
+ },
+ {
+  "comando": "SclBlockModelSetActiveModel",
+  "paginas": [
+   "setActive_blockmodel.txt"
+  ],
+  "sinopsis": "SclBlockModelSetActiveModel $databaseName"
+ },
+ {
+  "comando": "SclBlockModelSetValues",
+  "paginas": [
+   "blockModelSetValues.txt",
+   "proxyScl.txt",
+   "proxySclBlockModel.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclBlockModelSetValues $bmHandle $blockIndex $attributeNames $attributeValues"
+ },
+ {
+  "comando": "SclCloseDatabase",
+  "paginas": [
+   "closedatabase.txt",
+   "drillholemaxdepth.txt",
+   "drillholexyz.txt",
+   "opendatabase.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclCloseDatabase DatabaseHandle"
+ },
+ {
+  "comando": "SclCommands",
+  "paginas": [
+   "expr.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclConstant",
+  "paginas": [
+   "constantvariable.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclConstant ConstantName $Value"
+ },
+ {
+  "comando": "SclConstraint",
+  "paginas": [
+   "constraint.txt",
+   "delete.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "update.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$QueryHandle SclConstraint $ConstraintEXpression"
+ },
+ {
+  "comando": "SclCountItems",
+  "paginas": [
+   "closedatabase.txt",
+   "constraint.txt",
+   "countitems.txt",
+   "createpoint.txt",
+   "createsegment.txt",
+   "databases.txt",
+   "delete.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "drillholemaxdepth.txt",
+   "drillholeselect.txt",
+   "drillholexyz.txt",
+   "getattributeindex.txt",
+   "getitem.txt",
+   "getiterator.txt",
+   "getstrings.txt",
+   "gettriobjects.txt",
+   "getvaluebyindex.txt",
+   "graphicslayers.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "python.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "sclSwas.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt",
+   "update.txt",
+   "updateRow.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": "$ContainerObjectHandle SclCountItems"
+ },
+ {
+  "comando": "SclCreateGuido",
+  "paginas": [
+   "macrotoscl.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclCreateGuidoCommand",
+  "paginas": [
+   "createguido.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclCreateGuidoForm",
+  "paginas": [
+   "createguido.txt",
+   "gettype.txt",
+   "guidochart.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "python.txt",
+   "runguido.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclCreateGuidoForm GuidoObjectHandleVariable $GuidoScriptName Body"
+ },
+ {
+  "comando": "SclCreatePoint",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$SegmentHandle SclCreatePoint PointHandle $PointPosition"
+ },
+ {
+  "comando": "SclCreateSegment",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "draw.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclext.txt",
+   "sclIntersectSegments.txt",
+   "SclTriangulateInside.txt",
+   "sclTriangulateSegments.txt"
+  ],
+  "sinopsis": "$StringHandle SclCreateSegment SegmentHandle $SegmentPosition"
+ },
+ {
+  "comando": "SclCreateString",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "draw.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "sclIntersectSegments.txt",
+   "SclTriangulateInside.txt",
+   "sclTriangulateSegments.txt",
+   "swaexists.txt"
+  ],
+  "sinopsis": "$SwaHandle SclCreateString StringHandle $StringNumber"
+ },
+ {
+  "comando": "SclCreateSwa",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "draw.txt",
+   "getactiveviewport.txt",
+   "getid.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "sclIntersectSegments.txt",
+   "SclTriangulateInside.txt",
+   "sclTriangulateSegments.txt",
+   "setactivelayer.txt",
+   "swaexists.txt",
+   "swaopenfile.txt",
+   "viewport.txt",
+   "viewportSetActiveLayer.txt"
+  ],
+  "sinopsis": "SclCreateSwa SwaHandle $SwaName"
+ },
+ {
+  "comando": "SclCreateTriangle",
+  "paginas": [
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$TrisolationHandle SclCreateTriangle TriangleHandle $TriangleNumber"
+ },
+ {
+  "comando": "SclCreateTribobject",
+  "paginas": [
+   "createtriobject.txt"
+  ],
+  "sinopsis": "$SwaHandle SclCreateTribobject TriobjectHandle $TriobjectNumber"
+ },
+ {
+  "comando": "SclCreateTriobject",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "swaexists.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclCreateTrisolation",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt"
+  ],
+  "sinopsis": "$TriobjectHandle SclCreateTrisolation TrisolationHandle $TrisolationNumber"
+ },
+ {
+  "comando": "SclCreatestring",
+  "paginas": [
+   "getid.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDSLSIdentifierId",
+  "paginas": [
+   "sclext.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDatabases",
+  "paginas": [
+   "databases.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDelete",
+  "paginas": [
+   "constraint.txt",
+   "delete.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclDelete DeleteHandle $TableName"
+ },
+ {
+  "comando": "SclDeleteAttribute",
+  "paginas": [
+   "deleteAttribute.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$TrisolationHandle SclDeleteAttribute attributeName"
+ },
+ {
+  "comando": "SclDestroy",
+  "paginas": [
+   "constraint.txt",
+   "createguido.txt",
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "delete.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "drillholemaxdepth.txt",
+   "getiterator.txt",
+   "guidochart.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "macrotoscl.txt",
+   "process.txt",
+   "progress.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "python.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "rangecount.txt",
+   "rangeexp.txt",
+   "rangeget.txt",
+   "rangeinclude.txt",
+   "runguido.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "sclIntersectSegments.txt",
+   "SclTriangulateInside.txt",
+   "sclTriangulateSegments.txt",
+   "status.txt",
+   "swaexists.txt",
+   "update.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "SclDestroy ObjectHandle"
+ },
+ {
+  "comando": "SclDestroyHandle",
+  "paginas": [
+   "destroy.txt",
+   "destroyHandle.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDigitise",
+  "paginas": [
+   "digitise.txt",
+   "inside.txt",
+   "line.txt",
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclDigitise $PromptText xvar yvar zvar $MarkerStyle"
+ },
+ {
+  "comando": "SclDragLine",
+  "paginas": [
+   "line.txt",
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclDragLine $PromptText x1 y1 z1 x2 y2 z2"
+ },
+ {
+  "comando": "SclDragPoint",
+  "paginas": [
+   "line.txt",
+   "macrotoscl.txt",
+   "point.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt",
+   "segment.txt",
+   "startundo.txt",
+   "string.txt"
+  ],
+  "sinopsis": "SclDragPoint $PointHandle $PromptText delx dely delz"
+ },
+ {
+  "comando": "SclDragPointConstrained",
+  "paginas": [
+   "macrotoscl.txt",
+   "point.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDragPointSclDragPointConstrained",
+  "paginas": [
+   "point.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDragRectCenterCorner",
+  "paginas": [
+   "macrotoscl.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDragRectCentreCorner",
+  "paginas": [
+   "centrecorner.txt",
+   "cornercorner.txt",
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclDragRectCentreCorner $prompt x1 y1 z1 x2 y2 z2"
+ },
+ {
+  "comando": "SclDragRectCornerCorner",
+  "paginas": [
+   "centrecorner.txt",
+   "cornercorner.txt",
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclDragRectCornerCorner $prompt x1 y1 z1 x2 y2 z2"
+ },
+ {
+  "comando": "SclDragSegment",
+  "paginas": [
+   "line.txt",
+   "macrotoscl.txt",
+   "point.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt",
+   "segment.txt",
+   "string.txt"
+  ],
+  "sinopsis": "SclDragSegment SegmentHandle $PromptText delx dely delz"
+ },
+ {
+  "comando": "SclDragSegmentConstrained",
+  "paginas": [
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt",
+   "segment.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDragSegmentSclDragSegmentConstrained",
+  "paginas": [
+   "segment.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDragString",
+  "paginas": [
+   "line.txt",
+   "macrotoscl.txt",
+   "point.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt",
+   "segment.txt",
+   "string.txt"
+  ],
+  "sinopsis": "SclDragString StringHandle $PromptText delx dely delz"
+ },
+ {
+  "comando": "SclDragStringConstrained",
+  "paginas": [
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt",
+   "string.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDragStringSclDragStringConstrained",
+  "paginas": [
+   "string.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclDraw",
+  "paginas": [
+   "draw.txt",
+   "getactivelayer.txt",
+   "getactiveviewport.txt",
+   "overview.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "setactivelayer.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt",
+   "startundo.txt",
+   "swaopenfile.txt"
+  ],
+  "sinopsis": "$ParentObjectHandle SclDraw"
+ },
+ {
+  "comando": "SclDrillholeMaxDepth",
+  "paginas": [
+   "drillholemaxdepth.txt",
+   "drillholexyz.txt",
+   "proxyScl.txt",
+   "proxySclDrillhole.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclDrillholeMaxDepth $holeid maxdepth"
+ },
+ {
+  "comando": "SclDrillholeSelect",
+  "paginas": [
+   "drillholeselect.txt",
+   "proxyScl.txt",
+   "proxySclDrillhole.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclDrillholeSelect $SelectionPrompt $DisplayDetails $MarkerLocation HoleID HoleDepth"
+ },
+ {
+  "comando": "SclDrillholeXYZ",
+  "paginas": [
+   "drillholexyz.txt",
+   "proxyScl.txt",
+   "proxySclDrillhole.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclDrillholeXYZ $holeid $depth xpos ypos zpos azimuth dip"
+ },
+ {
+  "comando": "SclErase",
+  "paginas": [
+   "destroy.txt",
+   "draw.txt",
+   "erase.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "proxySclSwa.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$ParentObjectHandle SclErase"
+ },
+ {
+  "comando": "SclExpr",
+  "paginas": [
+   "expr.txt",
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGeometry.txt",
+   "sclBearingDistance.txt",
+   "sclext.txt",
+   "startundo.txt"
+  ],
+  "sinopsis": "SclExpr $Expression"
+ },
+ {
+  "comando": "SclFindTriangle",
+  "paginas": [
+   "gettriangleintersections.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt"
+  ],
+  "sinopsis": "$TrisolationHandle SclFindTriangle SeedTriangleIndex $x $y z Description"
+ },
+ {
+  "comando": "SclFrame",
+  "paginas": [
+   "sclframe.txt"
+  ],
+  "sinopsis": "SclFrame"
+ },
+ {
+  "comando": "SclFunction",
+  "paginas": [
+   "draw.txt",
+   "function.txt",
+   "getactivelayer.txt",
+   "getactiveviewport.txt",
+   "macrotoscl.txt",
+   "modifyingSCLscript.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "python.txt",
+   "recordingSCLscript.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "setactivelayer.txt",
+   "swaopenfile.txt",
+   "systemoption.txt",
+   "viewport.txt"
+  ],
+  "sinopsis": "SclFunction $FunctionName $FunctionBody"
+ },
+ {
+  "comando": "SclFuntion",
+  "paginas": [
+   "macrotoscl.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGetActiveDatabase",
+  "paginas": [
+   "activeDatabase_name.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "setActive_database.txt"
+  ],
+  "sinopsis": "SclGetActiveDatabase"
+ },
+ {
+  "comando": "SclGetActiveLayer",
+  "paginas": [
+   "addAttributeValuesAndDetails.txt",
+   "countitems.txt",
+   "deleteAttribute.txt",
+   "erase.txt",
+   "getactivelayer.txt",
+   "getAttributeDetails.txt",
+   "getAttributeNames.txt",
+   "getHandleNameList.txt",
+   "getid.txt",
+   "getitem.txt",
+   "getstrings.txt",
+   "gettriobjects.txt",
+   "getvaluebyname.txt",
+   "iterate.txt",
+   "proxyScl.txt",
+   "proxySclViewport.txt",
+   "sclext.txt",
+   "setNamedAttributeValue.txt",
+   "swaopenfile.txt",
+   "swasavedtmfile.txt",
+   "swasavestringfile.txt"
+  ],
+  "sinopsis": "$ViewportHandle SclGetActiveLayer SwaHandle"
+ },
+ {
+  "comando": "SclGetActiveViewport",
+  "paginas": [
+   "addAttributeValuesAndDetails.txt",
+   "countitems.txt",
+   "deleteAttribute.txt",
+   "destroyHandle.txt",
+   "erase.txt",
+   "getactivelayer.txt",
+   "getactiveviewport.txt",
+   "getAttributeDetails.txt",
+   "getAttributeNames.txt",
+   "getHandleNameList.txt",
+   "getid.txt",
+   "getitem.txt",
+   "getstrings.txt",
+   "gettriobjects.txt",
+   "getvaluebyname.txt",
+   "iterate.txt",
+   "proxyScl.txt",
+   "proxySclViewport.txt",
+   "python.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "setactivelayer.txt",
+   "setNamedAttributeValue.txt",
+   "swaopenfile.txt",
+   "swasavedtmfile.txt",
+   "swasavestringfile.txt",
+   "viewportViewToWorld.txt"
+  ],
+  "sinopsis": "SclGetActiveViewport ViewportHandle"
+ },
+ {
+  "comando": "SclGetAttributeDetails",
+  "paginas": [
+   "getAttributeDetails.txt",
+   "sclext.txt",
+   "sclGetAttributeDetails.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGetAttributeIndex",
+  "paginas": [
+   "getattributeindex.txt",
+   "getvaluebyindex.txt",
+   "getvaluebyname.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt"
+  ],
+  "sinopsis": "$ObjectHandle SclGetAttributeIndex $AttributeName"
+ },
+ {
+  "comando": "SclGetAttributeNames",
+  "paginas": [
+   "getAttributeNames.txt",
+   "getvaluebyname.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "set names $TrisolationHandle SclGetAttributeNames"
+ },
+ {
+  "comando": "SclGetAttributedetails",
+  "paginas": [
+   "getAttributeDetails.txt",
+   "sclGetAttributeDetails.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGetGuidoValue",
+  "paginas": [
+   "macrotoscl.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGetHandleNameList",
+  "paginas": [
+   "getHandleNameList.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGetId",
+  "paginas": [
+   "closedatabase.txt",
+   "constraint.txt",
+   "countitems.txt",
+   "createswa.txt",
+   "databases.txt",
+   "delete.txt",
+   "erase.txt",
+   "getattributeindex.txt",
+   "getAttributeNames.txt",
+   "getid.txt",
+   "getitem.txt",
+   "getparent.txt",
+   "getstrings.txt",
+   "gettriobjects.txt",
+   "gettype.txt",
+   "getvaluebyindex.txt",
+   "getvaluebyname.txt",
+   "graphicslayers.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "isswagraphicslayer.txt",
+   "iterate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "sclext.txt",
+   "sclSwas.txt",
+   "update.txt",
+   "viewportGetActiveLayer.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": "$ObjectHandle SclGetId"
+ },
+ {
+  "comando": "SclGetItem",
+  "paginas": [
+   "closedatabase.txt",
+   "constraint.txt",
+   "countitems.txt",
+   "databases.txt",
+   "delete.txt",
+   "drillholemaxdepth.txt",
+   "drillholeselect.txt",
+   "drillholexyz.txt",
+   "erase.txt",
+   "function.txt",
+   "getattributeindex.txt",
+   "getitem.txt",
+   "getiterator.txt",
+   "getstrings.txt",
+   "gettriobjects.txt",
+   "getvaluebyindex.txt",
+   "graphicslayers.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "sclSwas.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt",
+   "update.txt",
+   "updateRow.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": "$ParentHandle SclGetItem ChildHandle $Position"
+ },
+ {
+  "comando": "SclGetIterator",
+  "paginas": [
+   "constraint.txt",
+   "delete.txt",
+   "drillholemaxdepth.txt",
+   "getiterator.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "update.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$QueryHandle SclGetIterator IteratorHandle"
+ },
+ {
+  "comando": "SclGetParent",
+  "paginas": [
+   "erase.txt",
+   "getattributeindex.txt",
+   "getid.txt",
+   "getparent.txt",
+   "gettype.txt",
+   "getvaluebyindex.txt",
+   "getvaluebyname.txt",
+   "inside.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt",
+   "startundo.txt"
+  ],
+  "sinopsis": "$ChildObjectHandle SclGetParent ParentObjectHandle"
+ },
+ {
+  "comando": "SclGetStrings",
+  "paginas": [
+   "countitems.txt",
+   "createswa.txt",
+   "draw.txt",
+   "erase.txt",
+   "getactivelayer.txt",
+   "getactiveviewport.txt",
+   "getitem.txt",
+   "getstrings.txt",
+   "iterate.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "setactivelayer.txt",
+   "swaopenfile.txt"
+  ],
+  "sinopsis": "$SwaHandle SclGetStrings StringsHandle"
+ },
+ {
+  "comando": "SclGetTriangleIntersections",
+  "paginas": [
+   "gettriangleintersections.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$triangleHandle SclGetTriangleIntersections $x1 $y1 $z1 $x2 $y2 $z2 xint yint zint"
+ },
+ {
+  "comando": "SclGetTriobjects",
+  "paginas": [
+   "addAttributeValuesAndDetails.txt",
+   "deleteAttribute.txt",
+   "draw.txt",
+   "erase.txt",
+   "getAttributeDetails.txt",
+   "getAttributeNames.txt",
+   "getHandleNameList.txt",
+   "gettriobjects.txt",
+   "getvaluebyname.txt",
+   "iterate.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "setNamedAttributeValue.txt",
+   "swaopenfile.txt"
+  ],
+  "sinopsis": "$SwaHandle SclGetTriobjects TriobjectsHandle"
+ },
+ {
+  "comando": "SclGetType",
+  "paginas": [
+   "gettype.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$ObjectHandle SclGetType"
+ },
+ {
+  "comando": "SclGetValueByIndex",
+  "paginas": [
+   "getattributeindex.txt",
+   "getvaluebyindex.txt",
+   "getvaluebyname.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt",
+   "setvaluebyindex.txt"
+  ],
+  "sinopsis": "$ObjectHandle SclGetValueByIndex $AttributeIndex"
+ },
+ {
+  "comando": "SclGetValueByName",
+  "paginas": [
+   "constraint.txt",
+   "drillholemaxdepth.txt",
+   "getAttributeDetails.txt",
+   "getiterator.txt",
+   "getvaluebyindex.txt",
+   "getvaluebyname.txt",
+   "iterate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "setvaluebyname.txt",
+   "startundo.txt",
+   "updateRow.txt",
+   "viewport.txt",
+   "viewportAction.txt",
+   "viewportGetActive.txt",
+   "viewportGetById.txt",
+   "viewportSplitOrientation.txt"
+  ],
+  "sinopsis": "$ObjectHandle SclGetValueByName $AttributeName"
+ },
+ {
+  "comando": "SclGraphics",
+  "paginas": [
+   "deletebykey.txt",
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertellipticalarc.txt",
+   "insertmarker.txt",
+   "insertpolygon.txt",
+   "insertpolyline.txt",
+   "insertshellfromtrisolation.txt",
+   "inserttext.txt",
+   "overview.txt"
+  ],
+  "sinopsis": "SclGraphicsDeleteByKey $key"
+ },
+ {
+  "comando": "SclGraphicsClose",
+  "paginas": [
+   "deletebykey.txt",
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertellipticalarc.txt",
+   "insertmarker.txt",
+   "insertpolygon.txt",
+   "insertpolyline.txt",
+   "insertshellfromtrisolation.txt",
+   "inserttext.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setcolour.txt",
+   "setedgepattern.txt",
+   "setedgeweight.txt",
+   "setfacepattern.txt",
+   "setheuristics.txt",
+   "setlinepattern.txt",
+   "setlineweight.txt",
+   "setmarkersize.txt",
+   "setmarkersymbol.txt",
+   "settextalignment.txt",
+   "settextfont.txt",
+   "settextpath.txt",
+   "setvisibility.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsClose"
+ },
+ {
+  "comando": "SclGraphicsCloseSegment",
+  "paginas": [
+   "opensegment.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGraphicsDeleteByKey",
+  "paginas": [
+   "deletebykey.txt",
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertellipticalarc.txt",
+   "insertmarker.txt",
+   "insertpolygon.txt",
+   "insertpolyline.txt",
+   "insertshellfromtrisolation.txt",
+   "inserttext.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setheuristics.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsDeleteByKey $key"
+ },
+ {
+  "comando": "SclGraphicsInsert",
+  "paginas": [
+   "deletebykey.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGraphicsInsertCircle",
+  "paginas": [
+   "insertcircle.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertCircle $x1 $y1 $z1 $x2 $y2 $z2 $x3 $y3 $z3"
+ },
+ {
+  "comando": "SclGraphicsInsertCircularArc",
+  "paginas": [
+   "insertcirculararc.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertCircularArc $x1 $y1 $z1 $x2 $y2 $z2 $x3 $y3 $z3"
+ },
+ {
+  "comando": "SclGraphicsInsertCircularWedge",
+  "paginas": [
+   "insertcircularwedge.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertCircularWedge $x1 $y1 $z1 $x2 $y2 $z2 $x3 $y3 $z3"
+ },
+ {
+  "comando": "SclGraphicsInsertEllipse",
+  "paginas": [
+   "insertellipse.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertEllipse $xcen $ycen $zcen $xmajor $ymajor $zmajor $xminor $yminor $zminor"
+ },
+ {
+  "comando": "SclGraphicsInsertEllipticalArc",
+  "paginas": [
+   "insertellipticalarc.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertEllipticalArc $xcen $ycen $zcen $xmajor $ymajor $zmajor $xminor $yminor $zminor $startangle $endangle"
+ },
+ {
+  "comando": "SclGraphicsInsertMarker",
+  "paginas": [
+   "deletebykey.txt",
+   "insertmarker.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setheuristics.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertMarker $x $y $z"
+ },
+ {
+  "comando": "SclGraphicsInsertPolygon",
+  "paginas": [
+   "deletebykey.txt",
+   "insertpolygon.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertPolygon $xlist $ylist $zlist"
+ },
+ {
+  "comando": "SclGraphicsInsertPolyline",
+  "paginas": [
+   "deletebykey.txt",
+   "insertpolyline.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertPolyline $xlist $ylist $zlist"
+ },
+ {
+  "comando": "SclGraphicsInsertShellFromTrisolation",
+  "paginas": [
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertShellFromTrisolation $trisolationHandle"
+ },
+ {
+  "comando": "SclGraphicsInsertText",
+  "paginas": [
+   "deletebykey.txt",
+   "inserttext.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclGraphicsInsertText $x $y $z $text"
+ },
+ {
+  "comando": "SclGraphicsLayers",
+  "paginas": [
+   "graphicslayers.txt",
+   "proxyScl.txt",
+   "proxySclViewport.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGraphicsOpen",
+  "paginas": [
+   "deletebykey.txt",
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertellipticalarc.txt",
+   "insertmarker.txt",
+   "insertpolygon.txt",
+   "insertpolyline.txt",
+   "insertshellfromtrisolation.txt",
+   "inserttext.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setcolour.txt",
+   "setedgepattern.txt",
+   "setedgeweight.txt",
+   "setfacepattern.txt",
+   "setheuristics.txt",
+   "setlinepattern.txt",
+   "setlineweight.txt",
+   "setmarkersize.txt",
+   "setmarkersymbol.txt",
+   "settextalignment.txt",
+   "settextfont.txt",
+   "settextpath.txt",
+   "setvisibility.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsOpen $nodeName"
+ },
+ {
+  "comando": "SclGraphicsRotateObject",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "sclext.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsRotateObject $xrot $yrot $zrot"
+ },
+ {
+  "comando": "SclGraphicsScaleObject",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsScaleObject $xrot $yrot $zrot"
+ },
+ {
+  "comando": "SclGraphicsSetColour",
+  "paginas": [
+   "deletebykey.txt",
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertellipticalarc.txt",
+   "insertmarker.txt",
+   "insertpolygon.txt",
+   "insertpolyline.txt",
+   "insertshellfromtrisolation.txt",
+   "inserttext.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setcolour.txt",
+   "setheuristics.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsSetColour $colourSpec"
+ },
+ {
+  "comando": "SclGraphicsSetEdgePattern",
+  "paginas": [
+   "insertcircle.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertpolygon.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "setedgepattern.txt"
+  ],
+  "sinopsis": "SclGraphicsSetEdgePattern $pattern"
+ },
+ {
+  "comando": "SclGraphicsSetEdgeWeight",
+  "paginas": [
+   "insertcircle.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertpolygon.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "setedgeweight.txt"
+  ],
+  "sinopsis": "SclGraphicsSetEdgeWeight $weight"
+ },
+ {
+  "comando": "SclGraphicsSetFacePattern",
+  "paginas": [
+   "insertcircle.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertpolygon.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "setfacepattern.txt"
+  ],
+  "sinopsis": "SclGraphicsSetFacePattern $pattern"
+ },
+ {
+  "comando": "SclGraphicsSetHeuristics",
+  "paginas": [
+   "deletebykey.txt",
+   "insertmarker.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setheuristics.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsSetHeuristics $heuristics"
+ },
+ {
+  "comando": "SclGraphicsSetLInePattern",
+  "paginas": [
+   "insertellipticalarc.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGraphicsSetLinePattern",
+  "paginas": [
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertellipticalarc.txt",
+   "insertpolyline.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "setlinepattern.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsSetLinePattern $pattern"
+ },
+ {
+  "comando": "SclGraphicsSetLineWeight",
+  "paginas": [
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertellipticalarc.txt",
+   "insertpolyline.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "setlineweight.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsSetLineWeight $weight"
+ },
+ {
+  "comando": "SclGraphicsSetMarkerSize",
+  "paginas": [
+   "deletebykey.txt",
+   "insertmarker.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setheuristics.txt",
+   "setmarkersize.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsSetMarkerSize $size"
+ },
+ {
+  "comando": "SclGraphicsSetMarkerSymbol",
+  "paginas": [
+   "deletebykey.txt",
+   "insertmarker.txt",
+   "opensegment.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setheuristics.txt",
+   "setmarkersymbol.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsSetMarkerSymbol $symbol"
+ },
+ {
+  "comando": "SclGraphicsSetTextAlignment",
+  "paginas": [
+   "inserttext.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "settextalignment.txt"
+  ],
+  "sinopsis": "SclGraphicsSetTextAlignment $alignmentCode"
+ },
+ {
+  "comando": "SclGraphicsSetTextFont",
+  "paginas": [
+   "inserttext.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "settextfont.txt"
+  ],
+  "sinopsis": "SclGraphicsSetTextFont fontSpecification"
+ },
+ {
+  "comando": "SclGraphicsSetTextPath",
+  "paginas": [
+   "inserttext.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "sclext.txt",
+   "settextpath.txt"
+  ],
+  "sinopsis": "SclGraphicsSetTextPath $xpath $ypath $zpath"
+ },
+ {
+  "comando": "SclGraphicsSetTextpath",
+  "paginas": [
+   "settextpath.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclGraphicsSetVisibility",
+  "paginas": [
+   "insertcircle.txt",
+   "insertellipse.txt",
+   "insertpolygon.txt",
+   "insertpolyline.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "setvisibility.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsSetVisibility $visibilitySpecification"
+ },
+ {
+  "comando": "SclGraphicsTranslateObject",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsTranslateObject $xtran $ytran $ztran"
+ },
+ {
+  "comando": "SclGraphicsUnSetModellingMatrix",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt"
+  ],
+  "sinopsis": "SclGraphicsUnSetModellingMatrix"
+ },
+ {
+  "comando": "SclGraphicsUpdateDisplay",
+  "paginas": [
+   "deletebykey.txt",
+   "insertcircle.txt",
+   "insertcirculararc.txt",
+   "insertcircularwedge.txt",
+   "insertellipse.txt",
+   "insertellipticalarc.txt",
+   "insertmarker.txt",
+   "insertpolygon.txt",
+   "insertpolyline.txt",
+   "insertshellfromtrisolation.txt",
+   "inserttext.txt",
+   "opensegment.txt",
+   "overview.txt",
+   "proxyScl.txt",
+   "proxySclGraphicsDrawing.txt",
+   "rotateobject.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "sclGraphicsClose.txt",
+   "setheuristics.txt",
+   "translateobject.txt",
+   "unsetmodellingmatrix.txt",
+   "updatedisplay.txt"
+  ],
+  "sinopsis": "SclGraphicsUpdateDisplay"
+ },
+ {
+  "comando": "SclInsert",
+  "paginas": [
+   "insert.txt",
+   "insertupdate.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclInsert InsertHandle $TableName"
+ },
+ {
+  "comando": "SclInsertUpdate",
+  "paginas": [
+   "insertupdate.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclInsertUpdate $Tablename"
+ },
+ {
+  "comando": "SclInside",
+  "paginas": [
+   "inside.txt",
+   "proxyScl.txt",
+   "proxySclGeometry.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$segmentHandle SclInside $x $y"
+ },
+ {
+  "comando": "SclIntersectSegments",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclGeometry.txt",
+   "sclext.txt",
+   "sclIntersectSegments.txt"
+  ],
+  "sinopsis": "SclIntersectSegments $Segment1Handle $Operation $Segment2Handle $ResultSwaHandle $ResultStringId"
+ },
+ {
+  "comando": "SclIsAccessDatabaseCompatible",
+  "paginas": [
+   "accessDatabaseCompatible.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclIsAccessDatabaseCompatible databaseVersion"
+ },
+ {
+  "comando": "SclIsRoleEnabled",
+  "paginas": [
+   "sclext.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclIsSecurityClassEnabled",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclSuperseded.txt",
+   "sclext.txt",
+   "securityclass.txt"
+  ],
+  "sinopsis": "SclIsSecurityClassEnabled <security class name>"
+ },
+ {
+  "comando": "SclIsSwaGraphicsLayer",
+  "paginas": [
+   "isswagraphicslayer.txt",
+   "proxyScl.txt",
+   "proxySclViewport.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$SwaHandle SclIsSwaGraphicsLayer"
+ },
+ {
+  "comando": "SclIterate",
+  "paginas": [
+   "iterate.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt"
+  ],
+  "sinopsis": "$ParentObjecthandle SclIterateFirst IteratorHandle"
+ },
+ {
+  "comando": "SclIterateFirst",
+  "paginas": [
+   "addAttributeValuesAndDetails.txt",
+   "constraint.txt",
+   "createswa.txt",
+   "delete.txt",
+   "deleteAttribute.txt",
+   "getAttributeDetails.txt",
+   "getAttributeNames.txt",
+   "getHandleNameList.txt",
+   "gettype.txt",
+   "getvaluebyname.txt",
+   "graphicslayers.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "isswagraphicslayer.txt",
+   "iterate.txt",
+   "process.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "sclSwas.txt",
+   "setNamedAttributeValue.txt",
+   "update.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": "$ParentObjecthandle SclIterateFirst IteratorHandle"
+ },
+ {
+  "comando": "SclIterateLast",
+  "paginas": [
+   "graphicslayers.txt",
+   "iterate.txt",
+   "sclext.txt",
+   "sclSwas.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclIterateNext",
+  "paginas": [
+   "addAttributeValuesAndDetails.txt",
+   "constraint.txt",
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "delete.txt",
+   "deleteAttribute.txt",
+   "drillholemaxdepth.txt",
+   "getAttributeDetails.txt",
+   "getAttributeNames.txt",
+   "getHandleNameList.txt",
+   "getiterator.txt",
+   "getvaluebyname.txt",
+   "graphicslayers.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "isswagraphicslayer.txt",
+   "iterate.txt",
+   "process.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "sclSwas.txt",
+   "setNamedAttributeValue.txt",
+   "update.txt",
+   "updateRow.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclIteratePrev",
+  "paginas": [
+   "graphicslayers.txt",
+   "iterate.txt",
+   "sclext.txt",
+   "sclSwas.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclIteratorCommands",
+  "paginas": [
+   "iterate.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclLicenseManager",
+  "paginas": [
+   "licensemanager.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "sclext.txt",
+   "securityclass.txt",
+   "version.txt"
+  ],
+  "sinopsis": "SclLicenseManager"
+ },
+ {
+  "comando": "SclLicenseManger",
+  "paginas": [
+   "licensemanager.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclLineIntersect",
+  "paginas": [
+   "lineint.txt",
+   "proxyScl.txt",
+   "proxySclGeometry.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclLineIntersect $x1 $y1 $x2 $y2 $x3 $y3 $x4 $y4 xint yint"
+ },
+ {
+  "comando": "SclLogical",
+  "paginas": [
+   "logical.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "sclext.txt",
+   "translate.txt"
+  ],
+  "sinopsis": "SclLogical"
+ },
+ {
+  "comando": "SclMemoryUsage",
+  "paginas": [
+   "sclMemoryUsage.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclMessage",
+  "paginas": [
+   "message.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclMessage"
+ },
+ {
+  "comando": "SclOpenDatabase",
+  "paginas": [
+   "closedatabase.txt",
+   "databaseoverview.txt",
+   "drillholemaxdepth.txt",
+   "drillholexyz.txt",
+   "opendatabase.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclOpenDatabase DatabaseHandle $DatabaseDefinitionFile $DatabaseType"
+ },
+ {
+  "comando": "SclPause",
+  "paginas": [
+   "deletebykey.txt",
+   "draw.txt",
+   "insertmarker.txt",
+   "macrotoscl.txt",
+   "pause.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "scaleobject.txt",
+   "sclext.txt",
+   "viewportDelete.txt",
+   "viewportMaximise.txt",
+   "viewportRestore.txt"
+  ],
+  "sinopsis": "SclPause $Period"
+ },
+ {
+  "comando": "SclProcess",
+  "paginas": [
+   "constraint.txt",
+   "delete.txt",
+   "drillholemaxdepth.txt",
+   "getiterator.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "update.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$QueryHandle SclProcess"
+ },
+ {
+  "comando": "SclProcessn",
+  "paginas": [
+   "query.txt",
+   "querycolumn.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclProgressFeedback",
+  "paginas": [
+   "progress.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclProgressFeedback"
+ },
+ {
+  "comando": "SclPythonExecutor",
+  "paginas": [
+   "python.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclQuery",
+  "paginas": [
+   "constraint.txt",
+   "delete.txt",
+   "drillholemaxdepth.txt",
+   "getiterator.txt",
+   "getvaluebyname.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "update.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclQuery QueryHandle $TableName"
+ },
+ {
+  "comando": "SclQueryColumn",
+  "paginas": [
+   "constraint.txt",
+   "delete.txt",
+   "drillholemaxdepth.txt",
+   "getiterator.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "query.txt",
+   "querycolumn.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "update.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$QueryHandle SclQueryColumn $ColumnName1 $ColumnName2 $ColumnName3 ..."
+ },
+ {
+  "comando": "SclQueryOrder",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "queryorder.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$QueryHandle SclQueryOrder $ColumnName $Order"
+ },
+ {
+  "comando": "SclQueryUpdate",
+  "paginas": [
+   "constraint.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclQueryUpdate QueryHandle $TableName"
+ },
+ {
+  "comando": "SclRangeExpand",
+  "paginas": [
+   "gettype.txt",
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclRange.txt",
+   "rangecount.txt",
+   "rangeexp.txt",
+   "rangeget.txt",
+   "rangeinclude.txt",
+   "sclext.txt",
+   "status.txt"
+  ],
+  "sinopsis": "SclRangeExpand RangeHandle $RangeExpression"
+ },
+ {
+  "comando": "SclRangeGet",
+  "paginas": [
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclRange.txt",
+   "rangecount.txt",
+   "rangeexp.txt",
+   "rangeget.txt",
+   "rangeinclude.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclRangeGetCount $RangeHandle"
+ },
+ {
+  "comando": "SclRangeGetCount",
+  "paginas": [
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclRange.txt",
+   "rangecount.txt",
+   "rangeexp.txt",
+   "rangeget.txt",
+   "rangeinclude.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclRangeGetCount $RangeHandle"
+ },
+ {
+  "comando": "SclRangeIncludes",
+  "paginas": [
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclRange.txt",
+   "rangecount.txt",
+   "rangeexp.txt",
+   "rangeget.txt",
+   "rangeinclude.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "SclRangeIncludes $RangeHandle $Value $Epsilon"
+ },
+ {
+  "comando": "SclRun",
+  "paginas": [
+   "createguido.txt",
+   "guidochart.txt",
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "python.txt",
+   "runguido.txt",
+   "sclext.txt"
+  ],
+  "sinopsis": "$GuidoFormHandle SclRun Body"
+ },
+ {
+  "comando": "SclRunGuido",
+  "paginas": [
+   "macrotoscl.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclSelectPoint",
+  "paginas": [
+   "erase.txt",
+   "getattributeindex.txt",
+   "getid.txt",
+   "getparent.txt",
+   "gettype.txt",
+   "getvaluebyindex.txt",
+   "getvaluebyname.txt",
+   "inside.txt",
+   "macrotoscl.txt",
+   "message.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt",
+   "selectpoint.txt",
+   "selecttriangle.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt"
+  ],
+  "sinopsis": "SclSelectPoint PointHandle $PromptText Layer StringId SegmentNum PointNum X Y Z PointDesc"
+ },
+ {
+  "comando": "SclSelectTriangle",
+  "paginas": [
+   "erase.txt",
+   "getid.txt",
+   "getparent.txt",
+   "gettype.txt",
+   "macrotoscl.txt",
+   "proxyScl.txt",
+   "proxySclGraphicalSelection.txt",
+   "sclext.txt",
+   "selectpoint.txt",
+   "selecttriangle.txt"
+  ],
+  "sinopsis": "SclSelectTriangle TriangleHandle $PromptText Layer TriobjectId TrisolationId TriangleNum"
+ },
+ {
+  "comando": "SclSentinelId",
+  "paginas": [
+   "sclext.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclSetActiveBlockmodel",
+  "paginas": [
+   "setActive_blockmodel.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclSetActiveDatabase",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "setActive_database.txt"
+  ],
+  "sinopsis": "SclSetActiveDatabase $databaseName"
+ },
+ {
+  "comando": "SclSetActiveLayer",
+  "paginas": [
+   "destroyHandle.txt",
+   "proxyScl.txt",
+   "proxySclViewport.txt",
+   "python.txt",
+   "sclext.txt",
+   "setactivelayer.txt",
+   "swaopenfile.txt"
+  ],
+  "sinopsis": "$ViewportHandle SclSetActiveLayer $SwaHandle"
+ },
+ {
+  "comando": "SclSetGudioValue",
+  "paginas": [
+   "macrotoscl.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclSetGuidoValue",
+  "paginas": [
+   "macrotoscl.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclSetNamedAttributeValue",
+  "paginas": [
+   "getAttributeNames.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt",
+   "setNamedAttributeValue.txt"
+  ],
+  "sinopsis": "$TrisolationHandle SclSetNamedAttributeValue attributeName attributeValue"
+ },
+ {
+  "comando": "SclSetTextAlignment",
+  "paginas": [
+   "settextalignment.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclSetValueByIndex",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "sclext.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$ObjectHandle SclSetValueByIndex $AttributeIndex $Value"
+ },
+ {
+  "comando": "SclSetValueByName",
+  "paginas": [
+   "constraint.txt",
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "insert.txt",
+   "insertupdate.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclObjectManipulation.txt",
+   "python.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "setvaluebyindex.txt",
+   "setvaluebyname.txt",
+   "startundo.txt",
+   "update.txt",
+   "updateRow.txt",
+   "viewport.txt",
+   "viewportAction.txt",
+   "viewportGetActive.txt",
+   "viewportGetById.txt",
+   "viewportSplitOrientation.txt"
+  ],
+  "sinopsis": "$ObjectHandle SclSetValueByName $AttributeName $Value"
+ },
+ {
+  "comando": "SclStartUndo",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "startundo.txt"
+  ],
+  "sinopsis": "SclStartUndo $undoFunctionName"
+ },
+ {
+  "comando": "SclSwaExists",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "python.txt",
+   "sclext.txt",
+   "swaexists.txt"
+  ],
+  "sinopsis": "SclSwaExists $swaname"
+ },
+ {
+  "comando": "SclSwaOpenFile",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "draw.txt",
+   "getactivelayer.txt",
+   "getactiveviewport.txt",
+   "insertshellfromtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclAdd.txt",
+   "sclext.txt",
+   "sclFindTriangle.txt",
+   "sclIntersectSegments.txt",
+   "SclTriangulateInside.txt",
+   "sclTriangulateSegments.txt",
+   "setactivelayer.txt",
+   "swaexists.txt",
+   "swaopenfile.txt"
+  ],
+  "sinopsis": "$SwaHandle SclSwaOpenFile $FileName $Option1 | $Option2 |..."
+ },
+ {
+  "comando": "SclSwaSaveDtmFile",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "SclTriangulateInside.txt",
+   "sclTriangulateSegments.txt",
+   "swaexists.txt",
+   "swasavedtmfile.txt"
+  ],
+  "sinopsis": "$SwaHandle SclSwaSaveDtmFile $FileName \"$Options\""
+ },
+ {
+  "comando": "SclSwaSaveStringFile",
+  "paginas": [
+   "createpoint.txt",
+   "createsegment.txt",
+   "createstring.txt",
+   "createswa.txt",
+   "createtriangle.txt",
+   "createtriobject.txt",
+   "createtrisolation.txt",
+   "destroy.txt",
+   "destroyHandle.txt",
+   "getvaluebyname.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "sclIntersectSegments.txt",
+   "setvaluebyname.txt",
+   "swaexists.txt",
+   "swasavedtmfile.txt",
+   "swasavestringfile.txt"
+  ],
+  "sinopsis": "$SwaHandle SclSwaSaveStringFile $FileName \"$Options\""
+ },
+ {
+  "comando": "SclSwas",
+  "paginas": [
+   "graphicslayers.txt",
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclSwas.txt"
+  ],
+  "sinopsis": ""
+ },
+ {
+  "comando": "SclSystemOption",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclSystem.txt",
+   "sclext.txt",
+   "systemoption.txt"
+  ],
+  "sinopsis": "SclSystemOption <sub option><optional parameters>"
+ },
+ {
+  "comando": "SclTranslate",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclSuperseded.txt",
+   "sclext.txt",
+   "translate.txt"
+  ],
+  "sinopsis": "SclTranslate $logical_pathname $optional_slash_character"
+ },
+ {
+  "comando": "SclTriangulateInside",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "SclTriangulateInside.txt",
+   "sclTriangulateSegments.txt"
+  ],
+  "sinopsis": "$SegmentHandle SclTriangulateInside $ObjectId $TrisolationId"
+ },
+ {
+  "comando": "SclTriangulateSegments",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclSwa.txt",
+   "sclext.txt",
+   "sclTriangulateSegments.txt"
+  ],
+  "sinopsis": "$Segment1Handle1 SclTriangulateSegments $Segment2Handle $ObjectId $TrisolationId"
+ },
+ {
+  "comando": "SclUpdate",
+  "paginas": [
+   "constraint.txt",
+   "process.txt",
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "update.txt"
+  ],
+  "sinopsis": "$DatabaseHandle SclUpdate $Tablename"
+ },
+ {
+  "comando": "SclUpdateRow",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclDatabase.txt",
+   "queryUpdate.txt",
+   "sclext.txt",
+   "updateRow.txt"
+  ],
+  "sinopsis": "$QueryHandle SclUpdateRow"
+ },
+ {
+  "comando": "SclVersionId",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclSuperseded.txt",
+   "sclext.txt",
+   "version.txt"
+  ],
+  "sinopsis": "SclVersionId"
+ },
+ {
+  "comando": "SclViewport",
+  "paginas": [
+   "getvaluebyname.txt",
+   "proxyScl.txt",
+   "proxySclViewport.txt",
+   "sclext.txt",
+   "setvaluebyname.txt",
+   "viewport.txt",
+   "viewportAction.txt",
+   "viewportDelete.txt",
+   "viewportGetActive.txt",
+   "viewportGetActiveLayer.txt",
+   "viewportGetById.txt",
+   "viewportGetCameraPosition.txt",
+   "viewportGetCameraUpVector.txt",
+   "viewportGetExtents.txt",
+   "viewportGetPixelSize.txt",
+   "viewportGetTargetPosition.txt",
+   "viewportGetViewScale.txt",
+   "viewportMaximise.txt",
+   "viewportRestore.txt",
+   "viewportSetActive.txt",
+   "viewportSetActiveLayer.txt",
+   "viewportSetCameraPosition.txt",
+   "viewportSetCameraUpVector.txt",
+   "viewportSetExtents.txt",
+   "viewportSetTargetPosition.txt",
+   "viewportSetViewScale.txt",
+   "viewportSplitOrientation.txt",
+   "viewportViewToWorld.txt"
+  ],
+  "sinopsis": "SclViewport <sub option> <optional parameters>"
+ },
+ {
+  "comando": "SclViewports",
+  "paginas": [
+   "proxyScl.txt",
+   "proxySclViewport.txt",
+   "viewports.txt"
+  ],
+  "sinopsis": ""
+ }
+]

@@ -1,0 +1,164 @@
+pbdefaults.ssi
+Open topic with navigation
+You are here: 
+System Configuration
+ > 
+System Defaults
+ > 
+File: pbdefaults.ssi
+GEOVIA Surpac
+pbdefaults.ssi
+Settings for 
+3D
+EXPERIENCE are defined in the 
+SSI_ETC:pbdefaults.ssi
+ file and is a text file that can be edited with any text editor. 
+This file is like the 
+defaults.ssi
+ file. 
+SSI_ETC:
+ is a logical name (defined in the 
+translate.ssi
+ file), which is translated to the physical path name where the 
+pbdefaults.ssi
+ file is located. 
+This file has a particular syntax that is outlined below.
+An example 
+pbdefaults.ssi
+ file:
+# An extract from a 
+POWER'BY
+ defaults file
+# Power' By defaults
+# Display the Power' By panels
+# Should we show the 3DEXPERIENCE list of granted and missing roles?
+PWDBY_SHOW_ROLES=true
+# Report console output from Power' By calls as debug messages
+PWDBY_CONSOLE_OUTPUT=off
+# Server URL
+PWDBY_IMPLICITMODELLING_WEBSERVER=
+# 3DSpace Cache director
+PWDBY_3DSPACE_CACHE=
+# Naming conventions for creating names of downloaded objects. This specifier is currently not in use.
+PWDBY_NAMING_CONVENTION[]=
+# Proxy settings to connect through system proxy
+PWDBY_IMPLICITMODELLING_USE_PROXY=
+PWDBY_IMPLICITMODELLING_USE_PROXY_URL=
+PWDBY_IMPLICITMODELLING_PROXY_URL=
+PWDBY_IMPLICITMODELLING_PROXY_USER=
+# Hide recursive sync warning
+PWDBY_HIDE_SYNC_WARNING=false
+#Re-sync the 3DSpace tree when logging in?
+PWDBY_3DSPACE.ResyncAtLogin=
+The lines beginning with the # character are ignored and treated as comments.
+Following is a description of all possible specifiers stored in this file.
+PWDBY_SHOW_ROLES
+Setting this specifier displays or hides the 
+My Roles
+ form after you log in to the 
+3D
+EXPERIENCE platform. Valid options are:
+true: The 
+My Roles
+ form appears after you log in to the 
+3D
+EXPERIENCE platform.
+false: The 
+My Roles
+ form does not appear after you log in to the 
+3D
+EXPERIENCE platform.
+PWDBY_CONSOLE_OUTPUT
+Setting this specifier displays the console messages from the 
+3D
+EXPERIENCE operations in the message window. Valid options are:
+on: Displays the console messages from the 
+3D
+EXPERIENCE operations in the message window. 
+off: Does not display the console messages from the 
+3D
+EXPERIENCE operations in the message window. 
+PWDBY_IMPLICITMODELLING_WEBSERVER
+This specifier is the URL of the server that was last used. You can configure this specifier on the 
+3DEXPERIENCE Settings
+ form.
+PWDBY_3DSPACE_CACHE
+This specifier maps to the 
+Local cache location
+ field in the 
+Default Settings
+ form. The default value for this specifier is blank. 
+PWDBY_IMPLICITMODELLING_USE_PROXY
+This specifier sets the proxy for connectivity. Valid options are:
+Y: Uses a proxy to connect to the 
+3D
+EXPERIENCE platform.
+N: Does not use a proxy to connect to the 
+3D
+EXPERIENCE platform.
+This specifier maps to the 
+Use system proxy server
+ check box on the 
+3DEXPERIENCE Settings
+ form.
+PWDBY_IMPLICITMODELLING_USE_PROXY_URL
+This specifier sets the type of proxy server to use. Valid options are:
+Y: Uses a specified proxy server address.
+N: Uses the Windows proxy server address.
+This specifier maps to the 
+Proxy Settings
+ options on the 
+3DEXPERIENCE Settings
+ form.
+PWDBY_IMPLICITMODELLING_PROXY_URL
+The address of the proxy server when you are not using the Windows proxy. The address must include the protocol, IP address or path, and port number.
+This specifier maps to the 
+Address
+ field on the 
+3DEXPERIENCE Settings
+ form.
+Example
+PWDBY_IMPLICITMODELLING_PROXY_URL=http://myproxy.com:800
+PWDBY_IMPLICITMODELLING_PROXY_USER
+The user name for the proxy server account when a proxy is used to connect to the 
+3D
+EXPERIENCE server.
+This specifier maps to the 
+Username
+ field on the 
+3DEXPERIENCE Settings
+ form.
+PWDBY_HIDE_SYNC_WARNING
+Set this specifier to display or hide the 
+Confirmation
+ form when you recursively synchronize objects in the 
+Enterprise Collaboration
+ tree. Valid options are:
+false: The 
+Confirmation
+ form appears when you recursively synchronize objects in the 
+Enterprise Collaboration
+ tree.
+true: The 
+Confirmation
+ form does not appear when you recursively synchronize objects in the 
+Enterprise Collaboration
+ tree.
+PWDBY_3DSPACE.ResyncAtLogin
+Set this specifier to immediately synchronize objects that are currently synchronized in expanded folders in the 
+Enterprise Collaboration
+ tree the next time you log in. Valid options are:
+on: Objects currently synchronized in expanded folders in the 
+Enterprise Collaboration
+ tree will immediately synchronize the next time you log in.
+off: Workspaces and folders are not synchronized the next time you log in. You will have to manually 
+synchronize
+ or 
+recursively synchronize
+ the 
+Enterprise Collaboration
+ tree.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

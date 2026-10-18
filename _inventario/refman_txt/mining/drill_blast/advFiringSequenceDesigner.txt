@@ -1,0 +1,153 @@
+Advanced firing sequence designer
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Blast design
+ > 
+Firing sequence
+ > 
+Advanced firing sequence designer
+GEOVIA Surpac
+Advanced firing sequence designer
+The function 
+FIRING SEQUENCE DESIGNER OPEN
+ lets you graphically design a firing sequence for a given blast pattern.
+You can use this feature to graphically:
+Create a blast hole pattern
+Create a blast firing sequence
+Tie/untie blast holes
+Edit the blast parameters such as the initiation sequence, blast delay, or firing sequence
+To run this function
+: Choose 
+Design > Blast design > Firing sequence > Advanced firing sequence designer
+, or...
+In the Function Chooser, type 
+FIRING SEQUENCE DESIGNER OPEN
+, and press 
+ENTER
+.
+Fields on the 
+Advanced firing sequence designer
+ panel
+Field
+Description
+Buttons
+Tie holes
+Enables you to specify the start hole and end hole that joins the blast holes in a firing sequence. The direction is along the propagation of a shock wave, and the start hole is used as the initiation hole.
+Untie holes
+Enables you to specify the start hole and end hole that need to be untied. 
+Untie all holes
+Unties all holes that are tied, and resets the initiation hole.
+Validate firing sequence
+Checks that the initiation point is defined, and that the firing sequence does not have any dangling holes. It also lists any holes that are not tied.
+Display firing sequence
+Displays the detonation time (in milliseconds) for each hole, and below the line connecting the two holes, the inter hole delay.
+Hide firing sequence
+Hides the firing sequence from the graphics canvas.
+Save firing sequence
+Saves the firing sequence parameters created for a blast pattern. The extension of the file where the parameters are saved is 
+.seq
+.
+Load firing sequence
+Loads the sequence parameters from a 
+.seq
+ file to the active blast pattern.
+Edit inter-hole delay
+Enables you to edit the parameters for the inter-hole delay.
+Select the start hole and end hole along the direction of propagation of shock wave. The delay detonators of all holes whose offset from the line is less than a given tolerance are considered to be replaced with a inter-hole delay detonator between each hole. The offset for a hole is the perpendicular distance from the line that connects the start and end holes. The default tolerance value is 0.01.
+Firing sequence generation template
+The template used to generate the firing sequence.
+Diagonal pattern
+: Click and drag the diagonal line to generate a diagonal firing pattern. You can choose to create a 
+Regular
+ diagonal pattern or a 
+Zigzag
+ diagonal pattern.
+V pattern
+: Define the apex base line and diagonal lines to generate a V-firing pattern.
+Centrelift pattern
+: Define the centre line from which to generate a centrelift firing pattern.
+Note
+: For more information about firing patterns, see 
+Generate automatic firing sequence
+.
+Undo
+Reverts the sequence back to its previous state.
+Redo
+Reverses the last undo.
+Design rectangular grid of blast holes
+Enables you to design a rectangular grid of blast holes.
+Create single holes
+Opens the 
+Single hole parameters
+ form so that you can create a single blast hole.
+Delete a group of holes
+Deletes a group of holes.
+Delete a single hole
+Deletes a single hole.
+Move a group of holes
+Moves a group of holes from one point to another.
+Move a single hole
+Moves a single hole from one point to another.
+Reinitialise
+Reinitialises the blast firing sequence manager so that changes made to the blast hole layer data are applied.
+Note
+: The blast firing sequence manager must be reinitialised whenever a change has been made to the blast hole layer data.
+Blast pattern
+The blast patterns available for the current blast hole layer.
+ Detonator delays
+Initiation hole delay
+The time delay (in milliseconds) on the initiation blast hole.
+The delay names that are displayed in the list are from the blast defaults.
+Inter-hole delay
+The time delay (in milliseconds) while tying two blast holes.
+The delay names that are displayed in the list are from the blast defaults.
+Inter-row delay
+The time delay (in milliseconds) while designing a sequence using the predefined templates. For example, the 
+Diagonal-pattern
+, 
+V-pattern
+, or 
+Centrelift-pattern
+.
+The delay names that are displayed in the list are from the blast defaults.
+ Animation
+Speed Factor
+Determines the speed of the blast animation. You can increase or decrease the speed of animation by adjusting the speed factor (a higher value results in a slower animation). By default, the speed factor is 1.0.
+Start blast firing animation
+: Animates the blast firing sequence by drawing a marker at each blast hole position using the timing from the delays to simulate the timing of the blast.
+Animation slider
+: You can use this slider to step-through the blast animation.
+ Options
+Snap tolerance
+The distance within which a blast hole snaps to a firing row.
+All holes whose perpendicular offset from the digitized firing base line are less than this value are considered to be on the same firing row.
+Vertical offset
+The distance (in object relative units) between the blast hole and the labels for the hole_id, detonation time, and inter-hole delay.
+If the value is positive, then the detonation time is displayed below the blast hole marker, and the inter-hole delay (typically in millisecond) is displayed below the line connecting the two holes. 
+If the value is negative, then the detonation time is displayed above the blast hole marker and the inter-hole delay (typically in milliseconds) is displayed above the line connecting the two values. 
+Direction arrow size
+The size of the arrow (in object relative units) that shows the direction of propagation of shock wave joining two blast holes.
+ Plot & Chart
+Plot layer name
+The name of the graphics layer that displays the firing sequence. This layer can be used for auto plot, or can be saved as a string file.
+Display for auto plotting
+This button displays the firing sequence in a nominated graphics layer, which can be used to auto plot or can be saved as a string file.
+Chart
+Displays a bar chart that illustrates the cumulative average or aggregate values between the 
+Detonation time (ms)
+ (X-axis) and 
+No. of holes blasted
+ (Y-axis).
+Firing sequence length
+The length (in object relative units) of the firing sequence for the current blast pattern.
+See also
+Create blast pattern (graphically)
+Create firing sequence (graphically)
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

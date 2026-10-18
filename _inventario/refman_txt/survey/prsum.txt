@@ -1,0 +1,141 @@
+Summary
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Survey
+ > 
+Prism summary
+GEOVIA Surpac
+Prism summary
+Function Name:
+PRISM SUMMARY 
+With this function you can display an on screen summary of the results for the last recorded measurements to each of the selected prisms. 
+ For each prism and each measured attribute the data which are displayed includes:
+total change in the measured attribute
+the change from the second last to the last measurement
+the velocity determined at the last measurement
+the acceleration determined at the last measurement
+Reports containing either a summary for the last measurement to each prism only or details of all measurements to each of the selected prisms may be created with this function. 
+ The report is saved to a .NOT file for later printing and perusal.
+If a report file is created then a string file is also created with the summary data for the last measurement to each prism which is displayed in the summary.
+From the 
+Survey
+menu, select 
+Stability monitoring
+, then
+ Prism summary report 
+to invoke the function.
+Report content
+Choose the type of report which is to be created, if any, by entering either 
+no report
+, 
+detail report
+ or 
+summary report
+. 
+ The type of output created by this function is dependant on the entry in this field.
+no report 
+Produces neither a .NOT file nor a string file
+detail report 
+Produces a .NOT file containing details of all measurements to each prism. 
+ A string file is also created to enable plotting of maps with the prism locations and annotations showing the values of the various attributes which have been extracted.
+summary report 
+Produces a .NOT file containing details for the last measurement to each prism. 
+ A string file is also created to enable plotting of maps with the prism data. 
+ The string file is identical to the one created using the 
+detail report
+ option.
+Examples of the detail report, summary report and string files which can be created are included at the end of this section.
+Location and ID number
+If either the 
+detail report
+ or 
+summary report
+ options are chosen then the file which is to be created must be defined by entering a location and ID number.
+Report fields
+If either the 
+detail report
+ or 
+summary report
+ options are chosen then the attributes which are to be included in the report .NOT file and in the string file for plotting must be chosen from the list of available attributes. 
+ Typically only those attributes which describe the maximum amount of movement of the prisms will be chosen to be included in the report.
+In the string file which is created the description fields contain the following data:
+Field
+Contains
+X
+X value of last measurement to the prism
+Y
+Y value of last measurement to prism
+Z
+Z value of last measurement to prism
+D1
+Prism ID
+D2
+Date/time of last measurement to prism
+D3
+First selected attribute for reporting
+D4, D5, ...
+Second, third, etc. selected attribute for reporting
+Complete the 
+MONITORING PRISM SUMMARY
+ form and choose 
+Apply
+ to create the required .NOT and .STR files.
+Example of summary report
+Surpac STABILITY MONITORING PRISMS REPORT 22-Apr-97
+Velocities and Accelerations expressed in time units of: weeks
+----------------------------------------------------------------------------------------------
+prism_id prism_date x - delta cum. disp. - delta cum. disp. - velo. 
+----------------------------------------------------------------------------------------------
+PRISM1 1997-01-10 0 0.002236 0.01615 
+PRISM2 1997-01-10 0.003 0.005099 0.03221 
+PRISM3 1997-01-10 0.001 0.002236 0.02055 
+Example of detail report
+Surpac STABILITY MONITORING PRISMS REPORT 22-Apr-97
+Velocities and Accelerations expressed in time units of: weeks
+----------------------------------------------------------------------------------------------
+prism_id prism_date x - delta cum. disp. - delta cum. disp. - velo. 
+----------------------------------------------------------------------------------------------
+PRISM1 1997-01-01 0 0 0 
+ 1997-01-02 0 0.002236 0 
+ 1997-01-03 0.001 0.002449 0 
+ 1997-01-04 0 0.002236 0.01615 
+ 1997-01-05 0.001 0.002449 0.01665 
+ 1997-01-06 0 0.002236 0.01615 
+ 1997-01-07 0.001 0.002449 0.01665 
+ 1997-01-08 0 0.002236 0.01615 
+ 1997-01-09 0.001 0.002449 0.01665 
+ 1997-01-10 0 0.002236 0.01615 
+PRISM2 1997-01-01 0 0 0 
+ 1997-01-02 0 0.005385 0 
+ 1997-01-03 0.003 0.003317 0 
+ 1997-01-04 0.002 0.003 0.0273 
+ 1997-01-05 0.001 0.004583 0.02543 
+ 1997-01-06 0.002 0.003742 0.02642 
+ 1997-01-07 0.002 0.003 0.02642 
+ 1997-01-08 0.002 0.004123 0.02535 
+ 1997-01-09 0.002 0.004583 0.02731 
+ 1997-01-10 0.003 0.005099 0.03221 
+PRISM3 1997-01-01 0 0 0 
+ 1997-01-02 0 0.004123 0 
+ 1997-01-03 0 0.003162 0 
+ 1997-01-04 0 0.003162 0.02438 
+ 1997-01-05 0.006 0.008246 0.034 
+ 1997-01-06 0.004 0.006403 0.04156 
+ 1997-01-07 0.002 0.006 0.04818 
+ 1997-01-08 0 0.004123 0.03856 
+ 1997-01-09 0.002 0.002449 0.02934 
+ 1997-01-10 0.001 0.002236 0.02055 
+Example of string file
+a, 22-Apr-97, Stability monitoring prisms,
+0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0
+1, 1025.000, 2512.000, 325.000, PRISM1, 1997-01-10, 0, 0.002236, 0.01615, 
+1, 1035.000, 2530.000, 330.000, PRISM2, 1997-01-10, 0.003, 0.005099, 0.03221, 
+1, 1045.000, 2540.000, 320.000, PRISM3, 1997-01-10, 0.001, 0.002236, 0.02055, 
+0, 0.000, 0.000, 0.000,
+0, 0.000, 0.000, 0.000, END
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

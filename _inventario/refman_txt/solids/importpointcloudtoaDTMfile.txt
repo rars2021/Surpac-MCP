@@ -1,0 +1,78 @@
+Point cloud to a DTM file
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud file functions
+ > 
+Point cloud to a DTM file
+GEOVIA Surpac
+Point cloud to a DTM file
+You can use this function to create a solid or surface mesh from point cloud data, and then save it in the output DTM or SDM file.
+Tip
+: This function is multithreaded for 2D meshing on the XY plane. To get results quickly, you can use multiple CPU cores while meshing by changing the 
+System.Multithread Count
+ flag in the 
+defaults.ssi
+ file.
+To run this function:
+ Select 
+Surfaces > Mesh tools > Point cloud to a DTM file
+, or 
+Solids > Mesh tools > Point cloud to a DTM file
+, or...
+In the 
+Function Chooser
+, type CLOUD FILE MESH (PCFM), and press ENTER.
+Fields on the 
+Point cloud file mesher
+ form
+Field
+Description
+Input
+Point cloud file
+The name and location of the point cloud file (with the file extension) you want to use to generate the solid or surface mesh.
+Mesher settings
+Mesher mode
+The modes of meshing. The available options are:
+3D
+: Triangulates each point to create a solid mesh.
+3D Deviation
+: While triangulating, allows deviation to exclude some points.
+2D
+: Creates a surface mesh.
+Projection plane
+The plane on which the surface will be created by meshing the projected points of the point cloud. The available options are:
+XY
+YZ
+ZX
+Note
+: This field is available only when the 
+2D
+ option is selected in the 
+Mesher mode
+ list.
+Max deviation
+ The maximum deviation allowed in meshing. A higher value results in faster triangulation and reduces accuracy.
+Note
+: This field is available only when the 
+3D Deviation
+ option is selected in the 
+Mesher mode
+ list.
+Output
+Output file name
+The name of the output DTM or SDM file, which stores the output solid or surface mesh of point cloud data.
+Output
+A solid or surface mesh of point cloud data is created and saved in the output DTM or SDM file. The output file is generated in the specified path. If only the file name is specified, the output file is generated in the current working directory.
+Messages
+Message
+Description
+<Processing surpac_cloud.dspc> <Total point count is XXX> <Caching data> <Meshing> 
+Meshing is in progress.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

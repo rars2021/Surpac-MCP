@@ -1,0 +1,47 @@
+Tcl Built-In Commands - flush manual page
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+TCL
+ > 
+TCL Commands
+ > 
+F - J
+ > 
+flush
+GEOVIA Surpac
+flush
+NAME
+flush - Flush buffered output for a channel
+SYNOPSIS
+flush
+channelId
+DESCRIPTION
+Flushes any output that has been buffered for 
+channelId
+. 
+ChannelId
+ must be a channel identifier such as returned by a previous 
+open
+ or 
+socket
+ command, and it must have been opened for writing. If the channel is in blocking mode the command does not return until all the buffered output has been flushed to the channel. If the channel is in nonblocking mode, the command may return before all buffered output has been flushed; the remainder will be flushed in the background as fast as the underlying file or device is able to absorb it.
+SEE ALSO
+open
+, 
+socket
+KEYWORDS
+blocking, buffer, channel, flush, nonblocking, output
+Copyright
+ © 1993 The Regents of the University of California.
+Copyright
+ © 1994-1996 Sun Microsystems, Inc.
+Copyright
+ © 1995-1997 Roger E. Critchlow Jr.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

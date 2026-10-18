@@ -1,0 +1,54 @@
+How to triangulate using centreline and profile
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+Solids
+ > 
+How to triangulate using centreline and profile
+GEOVIA Surpac
+How to triangulate using centreline and profile
+This function allows you to create a 3DM of a given profile along a specified string.
+1. From the 
+Solids > Triangulate
+ menu, select 
+Using centreline & profile
+ to display the 
+Triangulate Centre Line and Profile
+ form. 
+2. Select a string in the graphics window to choose the centre line string. 
+ The profile is taken from a string file. 
+3. In order for the profile to be correctly applied to a centre line, the centre bottom point of the profile needs to have coordinates of X = 0, Y = 0. 
+ From the File tools menu, select Transformations, then 2D transformation of string file to do this
+The two old points will be the coordinates of the lower left and lower right corners of the profile. 
+ The two new points are the coordinates of the transformed profile resulting in an origin (0, 0) at the bottom centre of the profile. 
+4. Open the centre line of a decline. 
+ From the 
+Solids > Triangulate
+ menu, select 
+Using centre line & profile
+ to display the 
+Triangulate Centre Line and Profile
+ form. 
+5. Select the centre line. The profile string is applied perpendicularly at each point in the centre line and then these profiles are stitched together to form the object. 
+6. 
+Erase
+ the object and 
+Draw Lines
+ to see how the solid has been created. 
+7. 
+Window In
+ and 
+Orbit
+ around a few times to make the solid easier to visualise. 
+8. If you want the file saved you should specify a new file name. 
+ Remember to save the file type as a DTM.
+Note: The output from this function will be named according to the string number of the profile. 
+ Thus, profile String 4 will result in Object 4.1. 
+ If the same profile is applied to another centre line string, a new trisolation is created with the next trisolation number ie. 4.2
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

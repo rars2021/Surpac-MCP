@@ -1,0 +1,286 @@
+Menu and Toolbar Customisation
+Open topic with navigation
+You are here: 
+System Configuration
+ > 
+Customise menus/toolbars
+GEOVIA Surpac
+Customise menus and toolbars
+You can use this function to modify the layout of menus and toolbars of the interface.
+To run this function:
+Customise > Customise menus/toolbars
+.
+You can edit menus and toolbars using the buttons on the right side of the 
+Modify Menus and Toolbars
+ form or by right-clicking the item you want to edit.
+Fields on the 
+Modify Menus and Toolbars
+ form
+Field
+Description
+Surpac Menus/Toolbars
+Lists all the system menus and toolbars. 
+ You cannot modify these items. 
+ However, you can copy them into the 
+User Menus/Toolbars
+ folder and modify them there.
+User Menus/Toolbars
+Lists all your custom menus and toolbars. 
+ You can customise items in this folder.
+Menubars
+Lists the menu bars. 
+ If you select 
+Menubars
+ in the 
+User menus/Toolbars
+ section, all the commands are available. 
+ If you select 
+Menubars
+ in the 
+Surpac Menus/Toolbars
+ section, only the 
+Copy
+ command is available.
+You can create a custom menu under a menu bar by clicking the 
+New
+ button. 
+ You can create a custom menu item under a menu. 
+ When you click 
+New
+ to create a menu item, the 
+Create Menu Item
+ form appears.
+Toolbars
+Lists the toolbars. 
+ For the 
+User menus/Toolbars
+ section, all the commands are available. 
+ For the 
+Surpac Menus/Toolbars
+ section, only the 
+Copy
+ command is available.
+You can create a custom toolbar item under a custom toolbar. 
+ When you click the 
+New
+ button to create a toolbar item, the 
+Create Toolbar Item
+ form appears.
+New
+Creates a new menu bar, menu, menu item, toolbar, or toolbar item, depending on which folder or item is selected. 
+ The keyboard shortcut to add a new item is INSERT.
+Edit
+You can edit the properties of any new item you have created in the 
+User
+ section. 
+ You can rename an item, but names should not contain a space or any of the following characters: / \ : * ? < > | "
+Delete
+Removes the selected item from the 
+User
+ section. 
+ The keyboard shortcut to delete is DELETE.
+Cut
+Removes a menu item or toolbar item, and keeps in memory so you can paste it. 
+ The keyboard shortcut is CTRL-X.
+Copy
+Copies the selected item to memory. 
+ To change an existing menu or toolbar, copy it from the 
+Surpac
+ section, or the already-modified 
+User
+ section, and paste it into another part of the 
+User
+ section. 
+ The keyboard shortcut to copy is CTRL-C. 
+Paste
+Pastes the copied item from memory. 
+ The keyboard shortcut to paste is CTRL-V. 
+Up
+Moves the selected menu item or toolbar item to a higher position in the menu or toolbar.
+Down
+Moves the selected menu item or toolbar item to a lower position in the menu or toolbar.
+Save Profile As
+Saves the profile you have made as the current profile, as an existing profile, or as a new profile. 
+ Type the name of the profile if you want to save to a new profile.
+Note
+: After you click 
+Apply
+ in the 
+Modify Menus and Toolbars
+ form, if your current profile is 
+<no profile>
+, you are prompted to save your changes to a profile. 
+ Later, a message informs you that you must restart Surpac for your changes to take effect. 
+ The 
+Customise Menus/Toolbars
+ command is disabled until Surpac is restarted. 
+ However, when you have a current profile, you can run 
+Customise Menus/Toolbars
+ as many times as you like. 
+ Your changes are saved to this profile and they are effective immediately.
+Make default profile
+Sets the profile to which you are saving as the default profile. 
+ The default profile is loaded next time you start Surpac.
+After you have clicked 
+New
+ to create a new menu item, the 
+Create Menu Item
+ form is displayed. 
+ After you have clicked 
+New
+ to create a new toolbar item, the 
+Create Toolbar Item
+ form is displayed. 
+ Many of the controls in these forms are the same, so both forms are described in the following table. 
+ Some fields are displayed only in specific circumstances, which are stated in the table.
+Fields on the 
+Create Menu Item
+ form or the 
+Create Toolbar Item
+ form
+Field
+Description
+Menu type
+Item
+ - This type of item allows you to add a function or script to a menu or toolbar. 
+ When you select this option, it makes the items on the 
+Type
+ drop-down available.
+Label
+ - A text label that does not run any command, function, or script. Menu items only.
+Separator
+ - A line separating menu items or toolbar items. 
+ This helps you group related items together.
+Radio
+ - An option button, sometimes called a 'radio button'. 
+ Menu items only.
+Submenu
+- A submenu. 
+ You can then specify its name. Menus only.
+Toggle
+ - This is the same type as 
+Item
+, except that when a user selects the item, it switches on or off. 
+ Toolbar items only.
+Default and Selected
+When you create a toolbar item, of menu type: 
+Toggle
+, you can select both of these options.
+Default
+ - Sets the function or script to run when the toolbar item is in the default or non-selected state, for example when it first appears.
+Selected
+ - Sets the function or script to run when the toolbar item is in the 'selected' state, for example when you click it for the first time.
+Label
+The text label for an item of menu type 
+Label
+.
+Type
+Client 
+- The client type performs various tasks on the user interface. 
+ This type is not documented in detail because it is not intended to be a feature for the user to implement. 
+Customise Menus/Toolbars
+, 
+Exit
+, and 
+Close
+ are examples of client commands. 
+ They are commands that you cannot record in a macro, and which operate only on the user interface. 
+ Changing the language from English to French is another example of a client command.
+The type 
+Client
+ is included because some functions have client commands embedded in their execution.
+Client script 
+- Use the ellipsis button at the end of the 
+Command
+ field to select the client script to run when you select this menu item. 
+ Client script functions are Surpac functions that have been implemented using the client/server architecture.
+Function 
+- Use the 
+Command
+ field to select a Surpac function to run when you select this menu item.
+For example, if you wanted an icon to represent the function 
+SECTION DTM
+, you would select that function name from the list of functions.
+CMD/Tcl script 
+- Use the 
+Command
+ field to specify the location of your macro.
+For example, if you had a Tcl script in the 
+c:\scripts
+ directory, you could use the file browser to select the file from that directory. 
+CMD/TCL scripts that are executed from toolbar buttons or menu items in this way are executed in fast motion playback by default. 
+ This means that the forms are not displayed unless they have been modified to accept the entry of values.
+If you want to see all forms displayed when the script runs, you should add 
+|-s
+ after the name of the CMD or TCL file. 
+ This instructs the system to execute the script in slow motion, causing the forms to be displayed for a brief period before continuing.
+Command
+The script to run when you click the menu item or toolbar item.
+Image
+Several Surpac icons are available for the toolbar item. 
+ Alternatively, you can import your own. 
+ The images you can select are stored in the 
+SSI_RESOURCE:\icons
+ directory. 
+ You can also import images from other directories. 
+ If you import an image from an external directory, when the toolbar is saved, a copy of the image is created in the 
+SSI_PROFILES:\
+<profileName>
+\resource\icons\custom
+ directory.
+Note
+: To help you create your own images, editors are available for download from the Internet. 
+ For example, the image editor MicroAngelo is available at 
+www.impactsoft.com
+. 
+Selected
+When the menu type is 
+Radio
+, you can set the item to be 
+Selected
+ by default.
+Name
+When the menu type is 
+Submenu
+, you type the name of the submenu here.
+Tool Tip
+You can type a ToolTip for a toolbar item. 
+ The ToolTip appears when you move the pointer over the toolbar item.
+Output
+The menu bars and toolbars are modified in the way that you specified. 
+ The profile that you selected is current.
+Notes
+: 
+Showing or hiding menus and toolbars
+You can hide or show any of the menu bars or toolbars. 
+ To do so, right-click a menu bar or toolbar, and use the submenus to select the menus or toolbars you want to see.
+Floating toolbars
+You can make a toolbar 'float' by clicking anywhere on the toolbar you want to float, and dragging it out of its current docked place. 
+ When you save your profile, Surpac will remember the position of this toolbar when you restart Surpac. 
+ You can dock a floating toolbar by dragging the toolbar into the docking area under the menu bars. 
+ You can close a toolbar by clicking the cross in its top right corner.
+If you have a custom menu bar or toolbar hidden, or a floating toolbar, and you use 
+Customise Menus/Toolbars
+, after the settings are applied, these floating toolbars and hidden menu bars and toolbars are docked and visible respectively. 
+ This only occurs for the custom menus and toolbars. 
+ You can right-click to hide them again, or drag to make them float, and then save your profile.
+Importing custom menus and toolbars
+When you install a new version of Surpac, and you still have an older version of Surpac installed on the computer, you are prompted to retrieve settings from the older installation. 
+ If you retrieve the older setings, the custom menus or toolbars from the older installation are imported into the new version of Surpac.
+Messages
+Message
+Description
+Auto save window layout is active. Setting this profile will override this. Continue?
+Auto save window layout
+ and 
+Customise menus and toolbars
+ are intended to be two mutually exclusive ways of modifying a profile. 
+Auto save window layout
+ is on, so you are effectively trying to modify the profile using both methods at the same time.
+The changes you make to the profile in the 
+Modify Menus and Toolbars
+ form will take effect. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

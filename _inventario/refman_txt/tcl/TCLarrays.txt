@@ -1,0 +1,111 @@
+TCL Arrays
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+TCL
+ > 
+TCL arrays
+GEOVIA Surpac
+Tcl arrays
+Another way of grouping data in Tcl is to use arrays. Arrays are simply collections of items in which each item is given a unique index by which 
+ it may be accessed. As with all other Tcl variables, arrays need not be declared before they are used, and, unlike arrays in C, their size need 
+ not be specified either.
+An individual element of an array may be referred to by using the array name, followed immediately by the index of the element, enclosed in parentheses. 
+ Array elements are treated much like any other Tcl variables. They are created by means of the 
+set
+ command, 
+ and their values can be substituted using the dollar sign ("$"), as is the case with other variables.
+Example 7.1:
+set myarray(0) "Zero"
+set myarray(1) "One"
+set myarray(2) "Two"
+for {set i 0} {$i < 3} {incr i 1} {
+ puts $myarray($i)
+}
+Output:
+Zero
+One
+Two
+In Example 7.1, an array called "myarray" is created and initialized. Note that no special code is required to create the array because it is 
+ created by the 
+set
+ statement that assigns a value to its first element. The 
+for
+-loop 
+ simply prints out the value stored in each element of the array. Note the use of variable substitution in the array index and the array name.
+Example 7.2:
+set person_info(name) "Fred Smith"
+set person_info(age) "25"
+set person_info(occupation) "Plumber"
+foreach thing {name age occupation} {
+ puts "$thing == $person_info($thing)"
+}
+Output:
+name == Fred Smith
+age == 25
+occupation == Plumber
+Example 7.2 illustrates one of the unique features of Tcl arrays: array indices need not be integers. In fact, array indices can take on any string 
+ value. In this case, the array "person_info" is created with three elements. The indices for the elements are "name", "age", and "occupation". The 
+foreach
+-loop 
+ simply displays each of the elements in the array.
+Using arrays with named indices is one of the ways to abstract objects in Tcl. In Example 7.2, the "person_info" array can be thought 
+ of as an "object" describing a person. Each of the elements in the array then describes a fundamental attribute of the object.
+One problem with using named indices with arrays is that one needs to remember the names of all the elements in order to traverse the array. 
+ In Example 7.2, for example, the names of all the elements had to be listed explicitly. In a case such as this one, in which there are only three 
+ elements, this does not present much of a problem. However, if the array contained many more elements, explicitly listing them each time the array 
+ had to be traversed would lead to very messy code. The 
+array
+ Tcl command, illustrated in Example 7.3, provides a means to get around 
+ this problem.
+Example 7.3:
+set person_info(name) "Fred Smith"
+set person_info(age) "25"
+set person_info(occupation) "Plumber"
+foreach thing [array names person_info] {
+ puts "$thing == $person_info($thing)"
+}
+Output:
+occupation == Plumber
+age == 25
+name == Fred Smith
+Example 7.3 produces essentially the same result as Example 7.2, but it makes use of the 
+array
+ command 
+ to obtain the names of the elements in the array, instead of listing them explicitly. The array elements are displayed in a different order than 
+ they were in Example 7.2, simply because the 
+array
+ command returns the names of the elements in a different order than the 
+ one in which they were explicitly listed previously.
+The general purpose of the 
+array
+ command is to retrieve various pieces of information about an array (such 
+ as its size or the names of its elements), and perform other operations (such as searching) on it. The general syntax of the 
+array
+ command is:
+array option arrayName ?arg arg ...?
+The 
+option
+ argument specifies which array operation to perform. In the case of Example 7.3, the 
+option
+ argument is given the 
+ value "names", which causes the 
+array
+ command to return a list of the names of the elements in the array given 
+ by the 
+arrayName
+ argument. For a complete list of the allowed values of the 
+option
+ argument, and well as a description of the 
+ corresponding operations, refer to the 
+manual page
+ for the 
+array
+ command.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

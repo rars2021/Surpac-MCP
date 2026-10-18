@@ -1,0 +1,137 @@
+Before Running Interpolator
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Interpolator
+ > 
+Interpolator Tutorial
+ > 
+Task: View the data
+GEOVIA Surpac
+Before running Interpolator
+Before running Interpolator
+Task: View the data
+Connect to 
+sanitised.mdl
+.
+Choose 
+Display > Display block model
+.
+Enter the information as shown, and click 
+Apply
+.
+Open 
+ore_zone1.con
+ in 
+Graphics
+.
+The constrained block model is displayed.
+Open 
+ore_comp_int_zone1.str
+ in 
+Graphics
+.
+Choose 
+Display > Hide Strings > As 
+ Lines
+.
+Enter the information as shown, and click
+Apply
+.
+Choose 
+Display > Points > Markers
+.
+Enter the information as shown, and click
+Apply
+.
+Click 
+Toggle faces
+ to turn block model faces off.
+The composites that will be used to estimate blocks within this constraint are displayed.
+Click 
+Toggle faces
+ to turn block model faces back on.
+Choose 
+Constraints > Remove all graphical constraints
+.
+The entire block model is displayed.
+Repeat all of the previous steps with each of the following constraints to familiarise yourself with each constraint and data set.
+Run
+String file
+Constraint
+1
+ore_comp_int_zone1.str
+ore_zone1.con
+2
+ore_comp_int_zone2.str
+ore_zone2.con
+3
+ore_comp_int_zone3.str
+ore_zone3.con
+4
+ore_comp_int_zone4.str
+ore_zone4.con
+5
+ore_comp_int_zone5.str
+ore_zone5.con
+Task: Set up Interpolator 
+Choose 
+Interpolator > Setup
+.
+Enter the information as shown, and click 
+Apply.
+Note
+: Interpolator requires the name of a file with a 
+.ipar
+ extension, which contains all information required for an Interpolator “run”. In this case, you are telling Interpolator to use the existing file 
+sanitised.ipar
+, which contains a set of information for this data set. You will modify a few parameters, which Setup will save to the output file 
+modified.ipar
+. You can use the same name for the input and output files, if you want to overwrite the original file with new data. The 
+.ipar
+ files are in text format, and you can view them with any text editor. However, you should only modify them through Interpolator, not using a text editor. 
+On the 
+Interpolator 
+form, click each of the tabs and use the scroll bar at the bottom to review the information in the tables.
+For this example, you will change the descretisation parameters from X: 1 Y: 4 Z: 4 to X: 1 Y: 2 Z: 2
+Click the 
+Interpolation Parameters
+ tab.
+Note
+: The descretisation parameters are set to: X: 1 Y: 4 and Z: 4.
+Click in each of the fields, and modify them as shown.
+Click 
+Apply
+.
+Note
+: You are perfoming this task as an exercise to demonstrate how you can change the parameters and store them in a new 
+.ipar
+ file. In this case, 
+modified.ipar
+ will contain the new values for descretisation points in the Y and Z dimensions, as well as all other data previously stored in 
+sanitised.ipar
+.
+Task: Validate parameters
+Choose 
+Interpolator > Validate
+.
+Enter the information as shown, and click 
+Apply
+.
+Surpac will verify that all information in 
+modified.ipar
+ is valid.
+When validated, the following message displays in the 
+message window
+: 
+"Check modified.xls for validation results"
+Open the file in Miscrosoft Excel to review the results.
+Note
+: You must close the spreadsheet before performing any subsequent validation checks on this 
+.ipar
+ file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

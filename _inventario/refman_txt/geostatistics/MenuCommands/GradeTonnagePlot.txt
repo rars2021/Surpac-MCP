@@ -1,0 +1,104 @@
+Grade Tonnage Plot
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Grade Tonnage Plot
+GEOVIA Surpac
+Grade Tonnage Plot
+You can use this function to summarize the mineral inventory information and to assess how a change in the cut-off affects the tonnes and grades of a deposit. 
+To run this function:
+ Choose 
+Block model > Geostatistics > Grade Tonnage Plot
+, or...
+In the 
+Function Chooser
+, type BM GRADE TON, and press ENTER.
+Fields on the 
+Grade Tonnage Plot
+ form
+Field
+Description
+Output Report File Name
+The name of the output file (without the file extension) to which you want to output the report to. 
+Output Report File Format
+The file format of the report. The available options are:
+.html/htm
+ (Hyper Text Markup Language): The standard format for viewing with a Web browser.
+.rtf
+ (Rich Text Format): This format is used in many word processors, especially Microsoft Word.
+.pdf
+ (Adobe Acrobat, Portable Document Format): A common format for reports and documents.
+.ps
+ (PostScript): Some printers can handle this format, so sending this file directly to the printer results in consistent printouts.
+.not
+ (
+Surpac
+ Note File): The original text-based note file output.
+.csv
+ (Comma Separated Values): This file format can be imported into a spreadsheet or database program.
+Report description
+The header for the report. The header can be of any length and can include line breaks and tabs.
+Remove lines with zero volume?
+Selected: Lines with zero volume are not included in the report.
+Cleared: Lines with zero volume are included in the report.
+Report volume and tonnes to
+The number of decimal places reported for volume and tonnage.
+Volume adjustment
+Use volume adjustment?
+Selected: You can use a pre-determined volume adjustment for the blocks. A volume adjustment should be made if the physical volume of a block is different to that implied by the blocks' dimensions in the model. For example, an expansion factor for excavated material, or if differential dilution and reduction has been applied.
+Cleared: No adjustment is made to the blocks.
+Attribute
+The attribute that contains the volume adjustment factor, expressed as a ratio.
+Note
+: This option is available only if the 
+Use Volume adjustment?
+ option is selected.
+Density adjustment
+None
+If this option is selected, only volume is included in the report.
+Attribute
+The name of the attribute, in the block model, that contains the specific gravity. Volume and mass are included in the report.
+Value
+The constant value for specific gravity. Volume and mass are included in the report. 
+Apply constraint
+Selected: The block model is constrained, and a portion of the block model, controlled by the settings in the constraint file, is loaded into 
+Surpac
+.
+Cleared: The block model is not constrained, and the entire block model is loaded into 
+Surpac
+.
+Report attributes
+The attributes included in the final report. For each attribute listed, the report width is extended by another column of results. 
+Cutoff Numeric range
+ The range of the attributes value shown in the report.
+Open Chart?
+Selected: The 
+Basic Statistics
+ window appears with the grade tonnage chart for the selected attributes.
+Cleared: The 
+Basic Statistics
+ window does not appear. 
+Output
+The grade tonnage plot and report is created.
+Messages
+Message
+Description
+Error generating report for attribute <<attribute name >>
+There is an error while generating the grade tonnage report.
+Error Validating attribute for Grade Tonnage report <<attribute name >>
+There is an error while validating the parameters.
+Error generating report
+There is an error while creating a report file.
+Attribute <<attribute name >> does not exist
+The attribute used to generate grade tonnage report does not exist in the model file.
+The Specific Gravity attribute was not found
+The name of the attribute that contains the specific gravity is invalid.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

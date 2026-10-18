@@ -1,0 +1,115 @@
+Display SDM using metadata
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Display
+ > 
+Display SDM using metadata
+GEOVIA Surpac
+Display SDM using metadata
+You use this function to filter and display segments or trisolations based on their metadata values. Using this advanced visualization you can graphically identify trisolations/ segments in an SDM file.The advanced visualisation features are:
+Filter and display trisolations present in an SDM active in Graphics based on the given filter criteria set on attributes values, operation type ( =, <, <=).
+Filter and display segments present in an SDM active in Graphics based on the given filter criteria set on attributes values, operation type ( =, <, <=).
+Prerequisites:
+ A surface or solid must be open.
+To run this function:
+ Choose 
+ Display > SDM using metadata
+, or...
+In the 
+Function Chooser
+, type DRAW SDM, and press ENTER.
+Fields on the 
+Surface or solid colour banding
+ form
+Field
+Description
+Data type
+This radio buttons are only for selecting the data type on which user is operating on.
+String/ Object range
+The string or triobject range to draw in 
+Graphics
+. The range must be a standard range specifier. You can leave this field blank to draw all objects in the active layer.
+Segment/ Trisolation Range
+Enter the segment or trisolation range to draw in 
+Graphics
+. The range must be a standard range specifier. You can enter the range in the following format: start, end, step, or ID_1; ID_2. If the field is blank, all segments / trisolations are selected.
+Display
+This tab allows us to specify attribute names whose values will be displayed in 
+Graphics
+.
+Field
+Description
+Attribute
+The name of the attribute displayed on the 
+Graphics
+. The drop down list contains the attribute list present in data loaded in graphics. You can add rows in the table and select multiple attributes to be displayed.
+Position
+ The position to place the label relative to centroids or first point or triangle location of the object or trisolation number in an object. The available options are- above, below, left, right, and, centre.
+If multiple labels are drawn at a particular position they will be placed top to bottom matching the order defined in this table.
+Font
+The font style for the text.
+Size
+Define the size of the text you want to display in the 
+Graphics
+.
+Units
+The size of the text in the specified unit to be drawn. Options are:
+oru
+: Object relative units. The text becomes larger as you zoom in and smaller as you zoom out.
+sru
+: Subscreen relative units is a percentage of screen height. The text stays the same size as you zoom in and out.
+Display attribute names
+You can select this check box to display the attribute name along with the value. 
+Consider the first point or triangle as the relative position
+You can select this check box to consider the first point or triangle as a relative position for displaying the labels. If unselected, the centroid will be considered as the relative position.
+Display text in front
+Use this check box to display the text in front. This option is useful when text entities are not visible as they are drawn inside a solid or behind a surface. 
+Filter
+Filter criteria 
+You can use this section to filter the Filter Strings /Triobjects.
+Field
+Description
+Attribute
+The name of the attribute used for filtering objects. You can also select the attribute from the list available in each cell of this column.
+Operator
+The Boolean operator used for constructing the constraint. You can also select the operator from the list available in each cell of this column.
+Value
+The value of the attribute used for constructing the constraint which is displayed on the 
+Graphics
+. You can also use wildcard characters (
+*
+, 
+!
+, 
+[]
+, 
+-
+, and 
+?
+) for text attributes, to display some specific data on the 
+Graphics
+.
+Min
+The minimum integer attribute value available.
+Max
+The maximum integer attribute value available.
+Text values
+The text values available for an attribute. This field contains a drop down list which populates all the available text attributes in the loaded string/ triobject.
+Constraint combination
+ Each cell in the table describes a component of the constraint. These components are identified by unique alphabets- Tags. The Tags must be combined in logical expressions to define the result of the constraint. You can also combine different operators by using parentheses "(a AND b) OR (c AND d) OR (d and e) ...".
+If this field is left blank the Tags are combined by the AND operator, for example: "a AND b AND c".
+Apply cumulative constraint
+Selected: Surpac applies previously and currently defined constraints.
+Cleared: Surpac applies the new constraint only.
+Constraint file name
+Enter the constraint file name to save the constraints. When you load the saved file, the constraints load.
+Note
+: The constraint file name is saved with a 
+.scon
+ extension.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

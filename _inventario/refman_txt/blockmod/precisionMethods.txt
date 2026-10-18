@@ -1,0 +1,53 @@
+Default preferences
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Block model
+ > 
+User Defined Reblocking
+ > 
+Precision methods
+GEOVIA Surpac
+Precision methods
+You can choose to run single precision or double precision mode, when using the reblocking engine. Depending on the size of your data set and the scale of your coordinates, the choice of precision mode affects both performance and accuracy.
+The 
+Enable double precision
+ setting controls the trade-off between the calculation speed and numeric accuracy for the reblocking engine.
+Double precision mode:
+has higher accuracy.
+stores numbers, approximately up to 15 to 16 digits of accuracy.
+is recommended for models with very large coordinates, for example, Universal Transverse Mercator (UTM) or when the mode is critical to avoid rounding errors in cumulative calculations.
+Single precision mode:
+has faster performance.
+uses less memory.
+stores numbers approximately up to 7 digits of accuracy.
+is recommended for models where coordinates are of moderate scale and speed is more important than maximum precision.
+An example comparing the single precision and double precision modes:
+Single precision mode
+Double precision mode
+1234.560
+1234.560
+1234.567
+1234.567
+12345.678
+12345.678
+123456.789
+123456.789
+1234567.875
+1234567.891 
+12345679.000
+12345678.965 
+123456792.000
+123456789.543 
+123456792.000
+123456789.000 
+As shown in the example, you can use single precision mode when you have a data set with the value of coordinates up to 1,000,000. The coordinates value greater than 1,000,000 is less suitable, when using the single precision mode. You can use the double precision mode for coordinate values greater than 1,000,000.
+See more
+Default preferences
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

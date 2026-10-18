@@ -1,0 +1,102 @@
+Import CSV file
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Block model
+ > 
+Import
+ > 
+CSV file
+GEOVIA Surpac
+Import CSV file
+You use this function to import block-centroid based data from a CSV file to the current block model. 
+ Each line of the input file must contain one point (with x, y, and z coordinates). The attributes for the new block are taken from the header of the mapped CSV columns. You can also specify the type, background value, description, and number of decimal place. Values for attributes for each block are populated using the data in the input CSV file. This function is useful for importing data that has been exported to a CSV file from another block model.
+To run this function:
+ Choose 
+Block model > Block model > Import > CSV file
+, or...
+In the 
+Function Chooser
+, type BM IMPORT CSV, and press ENTER.
+Fields on the 
+Create block model from CSV
+ form
+Field
+Description
+Input File Properties
+Input file
+The CSV file from which the data is loaded.
+Number of header lines
+The number of lines at the top of the file that you want to ignore.
+For example, CSV files contain one line for the column header and one line for the description, so if you are loading a CSV file, you would enter 1 to ignore the description records and the header is taken as the column (attribute) name.
+Comment characters
+Lines that begin with any character listed in this field are ignored. 
+ If you are loading from a CSV file, you would usually enter a zero (0) in this field, because generic CSV files do not contain additional lines that hold information which should be ignored. 
+Delimiter
+The character that separates each column of data in a delimited CSV file. 
+Model Rotation
+Bearing (rotation around Z)
+The number of degrees the data is rotated in the Z plane.
+Dip (rotation around Y)
+The number of degrees the data is rotated in the Y plane.
+Plunge (rotation around X)
+The number of degrees the data is rotated in the X plane.
+User block size
+Y
+The user defined size of the block cell in the Y direction.
+X
+The user defined size of the block cell in the X direction.
+Z
+The user defined size of the block cell in the Z direction.
+Output log parameters
+Location
+Report file name
+The name of the log file that is produced. 
+ Leave the field blank if you do not want to create a log file.
+Note
+: The report file lists the number of rows loaded and rejected and the reasons for any rejections. It also provides a record of the parameters used for the import.
+Format
+The file format in which the log file is saved. Options are;
+ .not
+, 
+.csv
+,
+ .htm
+, 
+.html
+,
+ .rtf
+,
+ .pdf
+, 
+.ps
+, and 
+.log
+.
+Errors reported
+The maximum number of errors to be written to the log file. Leave this field blank to limit the number of error messages reported to 100.
+After you apply the settings on the 
+Create block model from CSV
+ form, the 
+Define attributes
+ form appears, so that you can specify the columns of data that you want to load into the block model.
+Note
+: If you map all the three values of the block sizes on the 
+Define attributes
+ form, the mapped values override the 
+User block size
+ values.
+If you are loading data from a delimited file, the form contains the first few lines of data from the input file. You use the 
+Attribute for column #
+ table to specify the attribute to which each column is imported. You must specify an attribute for the columns that contain the X, Y, and Z coordinates.
+Output
+A 
+Surpac
+ block model, with the defined attributes, is created in the specified location.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

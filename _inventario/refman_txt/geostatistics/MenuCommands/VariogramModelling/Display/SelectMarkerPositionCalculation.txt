@@ -1,0 +1,48 @@
+Select Marker Position Calculation
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Indicator variogram modelling
+ > 
+Display
+ > 
+Select marker position calculation
+GEOVIA Surpac
+Select marker position calculation
+Overview
+You can use this function to change the way in which the X value of points along an experimental variogram are calculated.
+Procedure
+Choose 
+ Display > Select marker position calculation
+. 
+You will see the 
+Marker position
+ form.
+Form Feature
+Description
+Evenly spaced
+The X value of points along an experimental 
+ variogram is calculated as the midpoint of the lag 
+ interval.
+Weighted spacing
+The X value of points along an experimental 
+ variogram is calculated as the average separation 
+ distance for all points falling within the lag 
+ interval. This is the recommended setting.
+Select a value on the 
+Marker position
+ form.
+Click 
+Apply
+.
+The X value of each point on the experimental variogram is recalculated using the specified option.
+Note: For any given lag distance, the first lag interval has half that width: 0 -> lag distance / 2. All other lag intervals are the width of the specified lag distance. This means that the centre of the nth lag interval is (n - 1) * lag distance for n > 1. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,81 @@
+Rotate blast pattern
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Blast design
+ > 
+Move
+ > 
+Rotate blast pattern
+GEOVIA Surpac
+Rotate blast pattern
+You can use this function to move a blast pattern, displayed as points, to a new position by rotating them around a point. This function rotates all strings in the active layer — not only those points that make up a blast pattern.
+When snap mode is set to 
+Point
+ or 
+Line
+, the points rotate around the 
+existing
+ point that you select. When snap mode is set to 
+Plane
+ or 
+Triangle
+, the points rotate around the location where you click in 
+Graphics
+.
+Tip
+: Rotation is performed in Plan view, Section view, or Long Section view. It is easier to understand the rotation that you see in 
+Graphics
+ if you change to Plan view, Section view, or Long Section view before you run this function.
+Prerequisites:
+ At least one point that you want to rotate is displayed in 
+Graphics
+.
+To run this function:
+ Choose 
+Edit > String > Rotate
+, or 
+Design > Blast design > Move > Rotate blast pattern
+, or
+In the 
+Function Chooser
+, type STRING MOVE ROTATE, and press ENTER.
+You are prompted to digitise a rotation point, and then to select the string to rotate. The string that is selected is the string of the point that is closest to the location where you clicked. After you select a string, hold down the mouse button and move it to rotate points, the 
+String move rotate
+ form is displayed.
+Fields on the 
+String move rotate
+ form
+Field
+Description
+String
+The string number of the selected string.
+Note
+: This field is read-only.
+X
+The X coordinate of the pivot point.
+Note
+: If required, you can modify this value.
+Y
+The Y coordinate of the pivot point.
+Note
+: If required, you can modify this value.
+Z
+The Z coordinate of the pivot point.
+Note
+: If required, you can modify this value.
+Angle
+The angle of rotation in decimal degrees.
+Note
+: If required, you can modify this value.
+Output
+All points in the active layer that have the same string number as the point you selected to rotate, are rotated in 
+Graphics
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

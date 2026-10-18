@@ -1,0 +1,379 @@
+Ordinary Kriging
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Geostatistics
+ > 
+Geostatistics tutorial
+ > 
+2D case study: grade control
+ > 
+Overview
+GEOVIA Surpac
+Ordinary kriging
+Overview
+An important end product of a geostatistical evaluation is a “model”, or a set of points in space which contain estimated values. One of the methods for estimating values at points in a model is known as ordinary kriging. The main advantage of ordinary kriging is that it uses a variogram in its estimation, where inverse distance estimation does not.
+You will learn about: 
+the impact of the nugget effect
+the impact of the range
+the impact of block descretisation
+Requirements
+In order to understand this information, you should understand the following concepts:
+Surpac string files
+Surpac block models
+isotropy and anisotropy
+anisotropy ellipsoid 
+the parameters which define an anisotropy ellipsoid
+Impact of the nugget
+When you use ordinary kriging to estimate values in a block model, the relative percentage of the nugget can have a significant impact on the end result. For example, the four models shown below were created from the same data set, but different nugget effects were used.
+zero nugget
+25% nugget
+50% nugget
+100% nugget
+Task: Perform ordinary kriging estimation using a zero nugget
+Open 
+4points1.str
+ in 
+Graphics
+.
+Choose 
+Display > Point > Markers
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Display > Point > Attributes
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Display > Hide strings > As lines
+.
+Enter the information as shown, and click 
+Apply
+.
+The points are displayed as follows.
+ Right-click in the empty area to the right of the menus and choose 
+Menus > Block Model
+.
+Note
+: All menu commands below here refer to the 
+Block Model
+ menu bar.
+Open the model 
+20x20x1.mdl
+.
+Choose 
+Display > Clear model colours
+.
+Choose 
+Display > Display block model
+.
+Enter the information as shown, and click 
+Apply
+.
+The model and data are displayed:
+Choose 
+Estimation > Ordinary kriging
+.
+Enter the information as shown, and click 
+Apply
+, on each of the following five forms.
+Note
+: All parameters on this form are optional.
+Note
+: By setting both anisotropy ratios to 1, an 
+isotropic
+ estimation will be performed.
+Note
+: The "nugget" effect is the ratio of the nugget / (total 
+ of all sill data). In this case, 0/1 = 0 nugget.
+Choose 
+Display > Colour model by attribute
+.
+In the 
+Attribute to colour by
+ field, select 
+ok_zero_nugget
+ , and click 
+Scan
+, then enter the 
+Ranges for colour selection
+ of 
+30,70,5
+ and click 
+Refresh
+.
+Click 
+Apply
+.
+The model, as estimated by ordinary kriging using a zero nugget effect, is displayed.
+Choose 
+Block Model > Close.
+On the Exit block model form, click 
+Save and exit
+, and then click 
+Apply
+.
+To see all of the steps performed in this task:
+Note
+: 
+Run 
+2d_09a_ordinary_kriging_nugget.tcl
+.
+Use the 
+Macro playback
+ button and select 
+Slow motion playback
+ to display each form.
+Effect of the range
+When using ordinary kriging to estimate values in a block model, the range of the variogram relative to sample spacing can have a significant impact on the end result. 
+Task: View the effect of the range
+Open the model 
+20x20x1.mdl
+.
+Choose 
+Estimation > Ordinary kriging
+.
+Enter the information on each form as in step 14 of the previous task, except for the last form, where you enter a 
+Range 
+of 20, and click 
+Apply
+.
+Display the model coloured by the 
+ok_zero_nugget
+ attribute, as described in steps 15 to 17 of the previous task
+Repeat steps 2, 3, and 4 using ranges of 10, 5, and 2.5.
+Range = 20
+(2x sample spacing)
+Range = 10
+(1x sample spacing)
+Range = 5
+(0.5x sample spacing)
+Range = 2.5
+(0.25x sample spacing)
+Note
+: To see all of the steps performed in this task:
+Run 
+2d_09b_ordinary_kriging_range.tcl
+.
+Use the 
+Macro playback
+ button and select 
+Slow motion playback
+ to display each form.
+Effect of descretisation
+When using ordinary kriging to estimate values in a block model, the number of descretisation points can have a significant impact on kriging variance. Kriging variance is inversely proportional to the quality of the estimate. That is, high kriging variance = low quality, and low kriging variance = higher quality.
+Task: View the effect of descretisation
+Open the model 
+20x20x1.mdl
+.
+Choose 
+Estimation > Ordinary kriging
+.
+Enter the information on each form as for step 14 in the first task, except for the last form where you enter
+ Number of descretisation points
+ as X:3 Y:3 Z:3, and click 
+Apply
+.
+Choose 
+Display > Colour by Attribute
+.
+In the 
+Attribute to colour by
+ field, select 
+krig_var
+ , and click 
+Scan
+, then set the 
+Range for colour selection
+ to 
+0,1,0.1
+, and click 
+Refresh
+.
+Click 
+Apply
+.
+Repeat steps 2, 3, and 4 using descretisation of 1x1x1, 2x2x1 and 2x2x2. 
+1x1x1
+2x2x1
+2x2x2
+3x3x3
+Choose 
+Block model > Close
+.
+On the 
+Exit block model 
+form, click 
+Exit without save
+, and then click 
+Apply
+.
+Click 
+Reset graphics
+.
+Note
+: To see all of the steps performed in this task:
+Run 
+2d_09c_descretisation.tcl
+.
+Use the 
+Macro playback
+ button and select 
+Slow motion playback
+ to display each form.
+Task: Perform ordinary kriging estimation on grade control data
+Open 
+gc_zone1_cut130.str
+ in 
+Graphics
+.
+Choose 
+Display > Point > Markers
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Display > Hide strings > As lines
+.
+Enter the information as shown, and click 
+Apply
+.
+Open 
+gc130.mdl
+. 
+Open 
+gc_orezone1.con
+ in 
+Graphics
+.
+Choose 
+Display > Block model
+.
+Enter the information as shown, and click 
+Apply
+.
+Click 
+Faces off
+.
+The data and model are displayed, as shown.
+Choose 
+Estimation > Ordinary Kriging
+.
+Enter the information as shown, and click 
+Apply
+, on each of the following six forms.
+Note
+: All parameters on this form are optional.
+Note
+: The major axis and anisotropy ratios from the primary variogram map exercise are used here. The major/minor ratio must be equal to or greater than the major/semi-major ratio, even for 2D estimation.
+Note
+: In order to restrict the blocks a domain of "Zone 1", the 
+Constrain interpolation
+ box must be selected.
+Choose 
+Display > Colour model by attribute
+.
+In the 
+Attribute to colour by
+ field, select 
+gold_ok
+, and click 
+Scan
+, then enter the 
+Range for colour selection
+ of 
+0,15,1
+ and click 
+Refresh
+.
+Click 
+Apply
+.
+Display the legend on the 
+Legend 
+tab.
+The data and model are displayed, as shown:
+Choose 
+Attributes > View attributes for one block
+.
+Click any block.
+The value estimated for the block is displayed. Any other attributes previously estimated will also be displayed.
+Click 
+Apply
+.
+Choose 
+Block Model > Close
+.
+On the 
+Exit block model 
+form, click 
+Save and exit
+, and then click 
+Apply
+.
+Note
+: To see all of the steps performed in this task, run 
+2d_09d_ordinary_kriging.tcl
+.
+Impact of edge effect
+Task: Colour the block model by kriging variance to show edge effect
+Click 
+Reset graphics
+.
+Open 
+gc130.mdl
+.
+Choose
+ Display > Block model
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Constraints > New graphical constraint
+.
+Enter the information as shown, and click 
+Apply
+. 
+Choose 
+Display > Colour model by attribute
+.
+In the 
+Attribute to colour by
+ field, select 
+krig_var
+, and click 
+Scan
+, then set the 
+Ranges for colour selection
+ to 
+0,1,0.1
+, and click 
+Refresh
+.
+Click 
+Apply
+.
+The model will display as follows.
+Choose 
+Attribute > View attributes for one block
+.
+Select blocks at the outer edge of the model and then blocks internal to the model, to compare the values for krig_var.
+Press ESC.
+Choose 
+Block Model > Close
+.
+Note
+: To see all of the steps performed in this task run 
+2d_09e_edge_effect.tcl
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

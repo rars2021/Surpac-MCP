@@ -1,0 +1,197 @@
+Stope shape optimization in bulk
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Stope shape optimizer
+ > 
+Stope shape optimization in bulk
+GEOVIA Surpac
+Stope shape optimization in bulk
+You can use this form to create and run multiple stope shape optimizer project files (
+.xml
+) based on a selected parameter. 
+Prerequisites:
+The stope shape optimizer project file (
+.xml
+) you want to use as input is available.
+The associated block model is available.
+Any associated stope control files are available.
+Note
+: If a stope control file is used by a surface, then the DTM and string file for the surface are required. If a stope control file is used by a model, then the block model is required.
+To run this function:
+ Choose 
+Block model > Block model > Stope shape optimization in bulk
+ or 
+Design > Stope shape optimizer > Stope shape optimization in bulk
+, or
+In the 
+Function Chooser
+, type STOPE SHAPE OPTIMIZATION IN BULK or SSOB, and press ENTER.
+Fields on the 
+Stope shape optimization in bulk
+ form
+Field
+Description
+Project file name
+The name of the input stope shape optimizer project file (
+.xml
+).
+Tip
+: To select the file, in the 
+Project file name
+ field, click the ellipsis, browse to the correct folder, and then select the file.
+Scenario generation parameter
+The parameter that will be used to generate multiple stope shape optimizer project files (
+.xml
+). The available options are:
+Cutoff
+Head grade
+Min pillar width
+Slice interval
+Current value of parameter
+In the input stope shape optimizer project file (
+.xml
+), the current value of the parameter that you selected as the 
+Scenario generation parameter
+. 
+Note
+: This field is read-only.
+Minimum value of parameter
+The minimum value for the parameter that you selected as the 
+Scenario generation parameter
+.
+Maximum value of parameter
+The maximum value for the parameter that you selected as the 
+Scenario generation parameter
+.
+Increment value
+The increment by which the values of the parameter that you selected as the 
+Scenario generation parameter
+ increase. For each value, a stope shape optimizer project file (
+.xml
+) is generated. For example:
+The 
+Minimum value of parameter
+ is 1.
+The 
+Maximum value of parameter
+ is 3.
+The 
+Increment value
+ is 0.25.
+Nine stope shape optimizer project files are created, one for each value: 1, 1.25, 1.5, 1.75, 2, 2.25, 2.5, 2.75, 3.
+Generate button
+Creates multiple stope shape optimizer project files (
+.xml
+) based on the selected parameter and entered values.
+The new files are named using the input stope shape optimizer project file (
+.xml
+) with the 
+Scenario generation parameter
+ and the value as a suffix. For example:
+The input stope shape optimizer project file is 
+demo.xml
+.
+The 
+Scenario generation parameter
+ is 
+Cutoff
+.
+The 
+Minimum value of parameter
+ is 2.0.
+The 
+Maximum value of parameter
+ is 3.0.
+The 
+Increment value
+ is 0.5.
+Three stope shape optimizer project files (
+.xml
+) are generated:
+demo_Cutoff_2.xml
+demo_Cutoff_2.5.xml
+demo_Cutoff_3.xml
+ If a file with the same name already exist, the new file name is appended with a number, for example
+, demo_Cutoff_2_1.xml
+. Each result file has the same filename as the stope shape optimizer project file (
+.xml
+) it is associated with. 
+Project file definition
+Project file name
+The names of the input stope shape optimizer project files (
+.xml
+) that will be run. These files are generated when you click 
+Generate
+.
+Run all button
+Runs all of the stope shape optimizer project files (
+.xml
+).
+Terminate all button
+Terminates all stope shape optimizer project files (
+.xml
+) that are currently running.
+Get running files button
+Lists all stope shape optimizer project files (
+.xml
+) that are currently running.
+Cancel button
+Closes the form.
+Output
+The 
+.xml
+, 
+.sdm
+, and 
+.csv
+ output files are generated in the current working directory.
+Messages
+Message
+Description
+The SSOB function cannot create more than 100 stope shape optimizer (*.xml) project files. To generate 100 or lesser number of files, adjust the minimum, maximum, and increment values.
+The SSOB function can generate a maximum of 100 stope shape optimiser project files (
+.xml
+). Existing settings for the 
+Minimum value of parameter
+, 
+Maximum value of parameter
+, and 
+Increment value
+ requests that Surpac generate more than 100 stope shape optimiser project files (
+.xml
+). You must adjust your values so that fewer stope shape optimiser project files (
+.xml
+) are generated.
+Enter a 'Minimum value of parameter' which is less than the 'Maximum value of parameter'.
+You must enter a 
+Minimum value of parameter
+ that is lower than the 
+Maximum value of parameter
+. 
+The 'Increment value' is invalid. Enter a lower 'Increment value'.
+The 
+Increment value
+ you entered is larger than the parameter value range defined by the 
+Minimum value of parameter
+ and the 
+Maximum value of parameter
+. You must enter an 
+Increment value
+ that is smaller than the parameter value range. For example, if the 
+Minimum value of parameter
+ is three and the 
+Maximum value of parameter
+ is four, the 
+Increment value
+ cannot be more than one.
+See also
+Stope Shape Optimizer (SSO)
+Stope shape optimizer multiple (SSOM)
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

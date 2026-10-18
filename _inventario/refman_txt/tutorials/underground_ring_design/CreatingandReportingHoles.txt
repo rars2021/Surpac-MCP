@@ -1,0 +1,186 @@
+Creating and Reporting Holes
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Underground Ring Design
+ > 
+Underground Ring Design Tutorial
+ > 
+Task: Create and edit holes
+GEOVIA Surpac
+Creating and reporting holes
+Task: Create and edit holes
+Note
+: To perform the steps in this task, you must have either:
+ completed the previous task 
+Moving the mast
+run macro 
+04_move_mast.tcl
+Choose 
+Create holes > At current mast orientation
+.
+Choose 
+View > Hole IDs 
+four times, until you see the number "1" for the second time.
+The hole is displayed. 
+Choose 
+Create holes > Parallel to an existing hole
+.
+Click 
+hole number 1
+.
+Enter the information as shown, and click 
+Apply
+.
+Three holes are displayed.
+Assume that after looking at this result, you decide that you would rather drill hole number 3 and all remaining holes with the rig at the centreline point.
+Choose 
+Edit > Delete one hole
+.
+Click 
+hole number 3
+.
+Hole number 3 is removed.
+Choose 
+Move mast > By coordinates
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Setup > Drilling Parameters
+.
+Enter the information as shown, and click 
+Apply
+.
+Choose 
+Create holes > Offset from existing hole
+.
+Click 
+hole number 2
+.
+Enter the information as shown, and click 
+Apply
+.
+Hole number 3 is created to the left of hole number 2, using the AECI algorithm, and a toe spacing distance of 1.5. 
+Choose 
+Create holes > At selected location
+. 
+Click a location on the left stope wall to create a hole similar to that shown in the following.
+Choose 
+Edit > Rotate hole
+.
+Click hole 
+4
+, then release to select hole number 4.
+Click hole 
+4
+ again and drag it to the lower stope limit, or footwall as displayed.
+Choose 
+Edit > Edit hole length graphically
+.
+At the prompt, click and drag the toe, or end of the hole, to the new position.
+When you release the mouse, the length of the hole will be reset to that position. This function is not an exact means of setting a hole length.
+Choose 
+Edit > Set length of one hole
+.
+Click 
+hole number 4
+.
+Enter the information as shown, and click 
+Apply
+.
+Press 
+ESC
+.
+Choose 
+Create holes > Between two holes
+.
+Click 
+hole 3
+, and then 
+hole 4
+.
+Enter the information as shown, and click 
+Apply
+.
+The holes will be created between holes 3 and 4. Notice that several holes which came near, or would have intersected the upper drive, were shortened. When holes would normally terminate at a surveyed opening, they are shortened by the break-through tolerance value. In this case, the tolerance was set to 0.75m on the 
+Drilling Parameters
+ form.
+Choose 
+Edit > Renumber holes
+.
+Enter the information as shown, and click 
+Apply
+.
+Click hole 
+4
+.
+The holes are renumbered clockwise from 1 upwards, starting at the footwall.
+Task: Save holes
+Choose 
+Ring design > Save holes
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+The string file 
+1055_4nw_holes9.str
+ is created in the working directory.
+Task: Report holes
+Choose 
+Reports > Drilling report
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: To add rows to the table, right click in the blank area beneath the table, and select 
+Add
+. You can then select the fields from a drop down list.
+Enter the information as shown, and click 
+Apply
+.
+The drilling report is written to the file 
+1055_4nw9.not
+. If you double-click this file in the Navigator it opens in your default text editor.
+Task: Save default values
+Choose 
+Ring design > Save ring design settings
+.
+Enter the information as shown, and click 
+Apply
+.
+Note
+: In practice, you would usually want to use the default file of 
+ssi_etc:rings.ssi
+. You are saving 
+rings.ssi
+ in the local directory for training purposes only.
+Note
+: To see all of the steps performed in this chapter, run 
+05a_create_holes.tcl
+ and
+ 05b_report_holes.tcl
+. 
+ You need to click 
+Apply
+ on any 
+ forms presented in each of these macros.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

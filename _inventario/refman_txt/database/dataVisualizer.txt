@@ -1,0 +1,298 @@
+Data visualizer
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Database
+ > 
+Structural suite
+ > 
+Data visualizer
+GEOVIA Surpac
+Data visualizer
+You can use this function to visualize oriented structural data from a 
+Surpac
+ database using different symbols, colours, and constraints. This function is the core feature of the Structural Suite. 
+Prerequisites:
+ A database is open.
+To run this function:
+ Select 
+Database > Structural suite > Data visualizer
+.
+The tabs on the 
+Structural Suite - Visualize structural data
+ form are:
+Data source tab
+You can use this tab to select the database orientation information.
+Fields on the 
+Data source
+ tab
+Field
+Description
+Data table
+Table name
+The database table that contains orientation information. For example, dip and dip direction.
+The 
+Data visualizer
+ function supports POINT and DISCRETE type database tables. Interval tables are not currently supported. 
+Note
+: This field is mandatory.
+Direction notation
+Dip / Dip direction
+When this option is selected, the direction convention can be dip or dip direction.
+Dip / Strike (right handed)
+When this option is selected, the direction convention can be dip or strike.
+Alpha/Beta
+When this option is selected, the direction convention can be alpha or beta.
+Input fields
+Dip field
+The database field name for the dip angle. The angle stored in this field should be in decimal degrees and between 0° and 90°.
+Note
+: This field is available only when the 
+Dip / Dip direction
+ option is selected.
+Direction field
+The database field name for the dip direction angle. The angle stored in this field should be in decimal degrees and between 0° and 360°.
+Note
+: This field is available only when the 
+Dip / Dip direction
+ option is selected.
+Fields
+Dip field
+The database field name for the dip angle. The angle stored in this field should be in decimal degrees and between 0° and 90°.
+Note
+: This field is available only when the 
+Dip / Strike (right handed)
+ option is selected.
+Strike field
+The database field name for the strike angle. The angle stored in this field should be in decimal degrees and between 0° and 360°.
+Note
+: This field is available only when the 
+Dip / Strike (right handed)
+ option is selected.
+Alpha field
+The database field name for the alpha angle. The angle stored in this field should be in decimal degrees and between 0° and 90°.
+Note
+: This field is available only when the 
+Alpha/Beta
+ option is selected.
+Beta field
+The database field name for the beta angle. The angle stored in this field should be in decimal degrees and between 0° and 360°.
+Note
+: This field is available only when the 
+Alpha/Beta
+ option is selected.
+Beta ref angle (180 = bottom mark)
+The angle of the reference line for the beta value. The angle is given in decimal degrees and lies between 0° and 360°. The top of the core angle is 0° and the bottom angle is 180° for the reference line.
+Note
+: This field is available only when the 
+Alpha/Beta
+ option is selected.
+Description fields
+Select all button
+Selects all the rows in the 
+Include
+ Column.
+Unselect all button
+Deselects any selected rows in the 
+Include
+ Column.
+Table
+Include
+Selected: The description fields are used for display and colouring.
+Cleared: The description fields are not used for display and colouring.
+Field
+ The description fields that are used for display and colouring.
+Constraints tab
+You can use this tab to constrain data by drillhole collar table fields or data table fields.
+This tab contains two tables: 
+Collar table constraints
+Data table constraints
+If the data table is a point table, you can constrain data by both collar table fields and selected data table fields. If the selected data table is a discrete table, collar table constraints are not available as the discrete tables are not associated with any drilhole.
+Fields on the 
+Constaints
+ tab
+Field
+Description
+Define constraints
+Selected: You can enter collar table and data table constraints.
+Cleared: You cannot enter collar table and data table constraints.
+Collar table and data table constraints
+Field
+The collar table field or data table field that contains the data you want to use for constraining. If this field is blank, all records in the table are selected.
+Operator
+The mathematical operation that defines the constraint. The operators are:
+= = equal to
+< less than
+> greater than
+<= less than or equal to
+>= greater than or equal to
+!= not equal to
+Value
+The value you want to use as a constraint. 
+Press TAB to add a second row or right-click in the left column to add or remove constraint rows. 
+When you have multiple constraint rows, 
+Surpac
+ returns only the records that pass 
+all of the constraints
+. The only exception is that you can you use the hole_id field and the = operator to return multiple rows. In that situation, an OR operator is used between the two constraints. For example, the following constraint would return two records:
+hole_id = = WRC075
+hole_id = = WRC044
+Examples
+:
+For a surveying example, to select all the survey stations with a specific status, you could add a constraint:
+status = = C
+The 
+Constraint value
+ for this constraint is C.
+To select drillholes or survey stations in a particular area, you could add three constraints:
+y < 9010.000
+x > 2450.000
+z >= 705.000
+To select all of the holes where the collar is on a specific bench of an open pit, you could enter two constraints like these:
+z > 149
+z < 151
+Symbol styles tab
+You can use this tab to draw your own specified symbols. The orientation symbols can be generated with either simple or advanced styling. The simple styling produces all data with the same symbol type and the advanced styling produces different symbols based on a stored database field, such as structure type or dip.
+Simple symbol styles
+You can use the simple symbol styles to draw data using a selected symbol, and scaling the symbol by some database field. To use simple styling, check that the data source and desired constraints are defined. 
+Advanced symbol styles
+You can use the advanced symbol styles to specify different symbol based on the values in a database field. These symbols can also be scaled and offset separately along the X, Y, and Z axis, using database fields, constants, or mathematical expressions.
+Fields on the 
+Symbol styles
+ tab
+Field
+Description
+Create symbols
+Selected: The symbols that are created are displayed in 
+Graphics
+.
+Cleared: The symbols that are created are not displayed in 
+Graphics
+.
+Simple styling button
+Displays the required fields for simple styling.
+Symbol
+The simple string files that represent structural features. For example, joint, circle, or octagon.
+Scale by field
+The description field selected from a database table that you want to use to scale the symbol.
+Symbol scale
+A fixed multiplier scale to display the resulting symbols. For example, 10 represents 10 units in size in 
+Graphics
+.
+ If a database field is used to scale the symbols, the value in this field is also used in case of zero, negative, or missing points.
+Symbol mode
+The mode in which you want to draw the symbol. The available options are:
+3D symbols: The symbol is rotated in both the dip and dip directions.
+2D symbols: The symbol is rotated only in the XY plane. This option is useful when producing geological maps and printed plots.
+Advanced styling button
+Displays the required fields for advanced styling.
+Symbol style field
+The database field used for expression calculations. For example, dip > 45 scale expression * 20.
+The value of this field is compared with any expressions you have enetered in the 
+Expression
+ column.
+Enabled
+Selected: The table rows can be defined and are enabled.
+Cleared: The table rows cannot be defined and are disabled.
+Expression
+The expression operator for the 
+Symbol style field
+. 
+Symbol
+The symbol to be represented in 
+Graphics
+. For example, horizontal, vertical, or inclined joint.
+Scale expression
+The scale multiplier to change the symbol size.
+Offset expression
+The amount of offset to be modified from the recorded data location.
+2D
+Selected: 2D symbols are displayed in the XY plane.
+Cleared: 3D symbols are displayed in the plane of orientation.
+Colouring styles tab
+You can use this tab to customize colours for the calculated values from the fields specified in the 
+Data source
+ tab. This option is useful when displaying the magnitude of the dip or length of the structure.
+Fields on the 
+Colouring styles
+ tab
+Field
+Description
+Use colouring
+Selected: You can use custom colours for symbols.
+Cleared: You cannot use custom colours for symbols.
+Colour by
+The database field by which you want to colour.
+Minimum value
+The minimum acceptable value in the selected field.
+Maximum value
+The maximum acceptable value in the selected field.
+Autostyle
+The style of the automatic colour ranges. For example, Rainbow, Hot to cold, and so on.
+Reverse colour order
+Selected: The table order is reversed.
+Cleared: The table order is not reversed.
+Replace colours button
+Replaces the colour in the table with the selection in the 
+Autostyle
+ list.
+Table
+Enabled
+Selected: The table rows can be defined and are enabled.
+Cleared: The table rows cannot be defined and are disabled.
+Expression
+The range of colours calculated for the database fields selected in the 
+Colour by
+ field.
+Colour
+The colour you want to use for the expression range.
+Beside each colour row, click 
+ to display the 
+Colour
+ dialog. On the 
+Colour
+ dialog, you can select a colour from a swatch or define a colour using HSV, HSL, RGB, CMYK, or Crayola values.
+Preferences tab
+You can use this tab to:
+ show or hide the bounding box layer
+show or hide the point layer
+ enter the name of the symbol layer
+Fields on the 
+Preferences
+ tab
+Field
+Description
+Layer display options
+Display bounding box layer
+Selected: The bounding box layer is displayed in 
+Graphics
+.
+Cleared: The bounding box layer is not displayed in 
+Graphics
+.
+Display point layer
+Selected: The point layer is displayed in 
+Graphics
+.
+Cleared: The point layer is not displayed in 
+Graphics
+.
+Customize symbol layer name
+Selected: You can enter the customized name of the symbol layer in the 
+Symbol Layer name
+ field.
+Cleared: You cannot enter the customized name of the symbol layer in the 
+Symbol Layer name
+ field.
+Symbol layer name
+The name of the symbol layer.
+Note
+: This field is available only when the 
+Customize symbol layer name
+ check box is selected.
+The order of the first four tabs represents the workflow used to create data visualization.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

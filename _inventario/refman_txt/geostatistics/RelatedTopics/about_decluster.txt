@@ -1,0 +1,26 @@
+Declustering
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Geostatistics
+ > 
+Declustering
+GEOVIA Surpac
+Declustering
+Surpac uses the declustering data pre-processing technique to distribute spatial data within a data set. Declustering removes artificially created bias (often an increase in average grade) caused by preferentially sampling high grade portions of the ore body. This is done to clearly delineate the most economic zones but can cause statistical overweighting.
+When a sampling method is uneven, or it has too many samples close together, it can lead to biased results. Declustering can determine the amount of bias, either by comparing the clustered and declustered diagrams, or by using the weights in basic statistics to calculate a less biased result (declustered mean).
+You can use declustering to:
+Calculate the weight for each sample to mitigate the effects of clustered samples.
+Determine the average declustered grade of all points within a single domain. This is a useful validation check against the average kriged grade of a domain.
+Choose the optimum cell size for use in resource estimation.
+Obtain weighted samples that can be used as an input to subsequent downstream calculations; inverse distance estimation, variogram modelling, swath graphs, conditional simulation.
+Validate block model grades against declustered composite values for a domain.
+Declustering process
+Geological data are often spatially clustered, that is, surrounded by many other points. Declustering is a widely accepted method of alleviating the clustering effect in data that has been collected in a non-representative manner. Weights are assigned depending on how close each point is to other points in the data set. Points that are clustered are assigned lower weights by the declustering process. Points that are not clustered are assigned higher weights. Declustering of irregularly sampled data may be useful to remove bias, especially when samples are taken in high grade zones.
+Cell weighting method
+Surpac uses the cell weighting technique for declustering. In addition to being the most widely accepted and supported methods in geostatistics, the cell weighting technique is also more robust; and unlike the polygonal and kriging weight declustering methods, cell weighting is sensitive to the cell size rather than the boundary locations.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,93 @@
+How to create a blast report
+Open topic with navigation
+You are here: 
+Other topics
+ > 
+Procedures
+ > 
+Drill and blast
+ > 
+How to create a blast report
+GEOVIA Surpac
+How to create a blast report
+1. Recall the pit pickup string file and blast pattern 
+First recall the pit pickup, by dragging it into graphics.
+From the 
+Database
+ menu select 
+Display
+ and then 
+Display 
+ loaded blastholes
+.
+Note: – make sure you are using the blast database menu, and not the 
+ geological database menu.
+On the 
+Select Database
+ form, 
+ select blast_tutorial.ddb and A
+pply
+ the form
+On the 
+Draw holes
+ form, make 
+ sure
+ Add constraint to holes
+ is 
+ ticked and 
+Apply
+ the form
+Next fill out the 
+Define Query Constraints
+ form and 
+Apply
+ the form.
+2. Generate a blast summary report
+From the 
+Report
+ menu select 
+Blast summary
+ and then fill in 
+ the form.
+Note:
+ There 
+ are three options for report type. Generally the consolidated report is 
+ the best option to select, as it will still produce a report in most situations 
+ even if some information is not available. For 
+ example if the blast pattern contains two rock classifications, but the 
+ blast solid contains only one object/trisolation, then a detailed report 
+ can not be produced because there is no way to determine what proportion 
+ of the volume belongs to which rock classification. In this case the consolidated 
+ report will still produce a report using the total combined volume.
+Apply
+ the 
+Modify 
+ Blast Solid Details
+ form without changing anything.
+Note:
+ The 
+ option Override blast solid details allows you to temporally override 
+ the blast solid details when producing a blast report. The idea here is 
+ that the blast solid detail entries for Blast pattern, and Rock mass Classification, 
+ must match the information stored in the database for the specified blast 
+ pattern, in order that a complete blast report can be generated. By ticking 
+ this option a second panel is enabled, from which you can select values 
+ to temporarily use to generating the blast report.
+You should now have a blast summary report displayed.
+3. Generate a blast work order report
+From the 
+Report
+ menu select 
+Blast summary
+ and then fill in 
+ the form.
+Apply
+ the 
+Modify 
+ Blast Solid Details
+ form without changing anything.
+You should now have a blast work order report displayed.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

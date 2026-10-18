@@ -1,0 +1,116 @@
+Swath Plot
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Swath Plot
+GEOVIA Surpac
+Swath Plot
+You can use this function to compare the trends of sampled data and estimated blocks to determine whether the estimation is accurate. The determination of the accurate estimate is done by averaging the sample data within a slice of data and comparing it with the averaged estimation data in the same spatial slice. You can then decide whether you need to re-estimate the block model.
+Swath plots can be used to compare multiple block model attributes with multiple composite (sample) types. This data is graphed for each slice in addition to the sample count for the slice. Some samples may not be indicative of an accurate or inaccurate estimation. Slices are determined by starting coordinates, ending coordinates, and an interval which determines the width of slices.
+To run this function:
+ Choose 
+Block model > Geostatistics > Swath Plot
+, or...
+In the 
+Function Chooser
+, type BM SWATH (BMSW), and press ENTER.
+Fields on the 
+Swath Plot
+ form
+Field
+Description
+Composite String File
+Composite file
+The input string file that contains sample data.
+String
+String(s) to be considered for creating swath plot and report.
+Do you want to ignore null values
+Selected: Ignores null values during calculations.
+Cleared: Treats null values as zero and includes the sample data in calculations.
+D-field Parameters
+D-field
+The description field to define the data from the string file(s) used for estimation.
+Label
+The name of the description field for reporting and display purposes. The 
+Label
+ is also applied to the output report, and appears as column header(s).
+Weighting
+The data in the description field is used for weighting. The value is multiplied with the sample value to give a result that is less influencing on the dataset. The weighting values are generally created by declustering your sample data. For more information, refer the function BM GSLIB DECLUS.
+Block Model
+SG attribute
+The attribute, in the block model, that holds the specific gravity or constant value that is used to create an attributes tonnage. 
+Apply constraint
+Selected: The block model is constrained, and a portion of the block model, controlled by the settings in the constraint file, is loaded into 
+Surpac
+.
+Cleared: The block model is not constrained, and the entire block model is loaded into 
+Surpac
+.
+Attribute Parameter
+Estimated attribute
+ The attribute that contains the estimated data.
+Label
+The name of the estimated attribute for reporting and display purposes. The 
+Label
+ is also applied to the output report, and appears as column header(s).
+Swath Options
+Orientation
+The direction in which the slicing occurs. For example: Northing, Easting, or Elevation.
+Slice Parameters
+Min. Coordinate
+The coordinates of the point where the slice starts.
+Max Coordinate
+The coordinates of the point where the slice ends.
+Interval
+The distance between two slices. 
+Output
+Output file
+The location in which the swath report is saved.
+Report format
+The file format of the report. The available options are:
+.html/htm
+ (Hyper Text Markup Language): The standard format for viewing with a Web browser.
+.rtf
+ (Rich Text Format): This format is used in many word processors, especially Microsoft Word.
+.pdf
+ (Adobe Acrobat, Portable Document Format): A common format for reports and documents.
+.ps
+ (PostScript): Some printers can handle this format, so sending this file directly to the printer results in consistent printouts.
+.not
+ (
+Surpac
+ Note File): The original text-based note file output.
+.csv
+ (Comma Separated Values): This file format can be imported into a spreadsheet or database program.
+Output
+The swath plot and report are created.
+Note
+: If there are multiple D-field parameters and the composite count is different for each D-field, the composite count of the first 
+D-field
+ in the 
+D-Field Parameters
+ table is displayed in the report and graph.
+Messages
+Message
+Description
+Error processing blockmodel
+There is an error in the block model or parameters provided.
+Description field <field> does not exist in point<x> <y> <z>
+The D-field is not found.
+Error generating swaths
+There is an error while generating swath plot, due to issues with data.
+Error loading file <file>
+There is an error while loading the string file.
+No strings found to process
+The string file is empty.
+Invalid range
+The range provided is invalid.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,372 @@
+Getting Started
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Introduction
+ > 
+Introduction tutorial
+ > 
+Setting up for this tutorial
+ > 
+Modifying the Surpac desktop icon
+ > 
+Task: Install Surpac
+GEOVIA Surpac
+Getting started
+Installing 
+Surpac
+ from a DVD
+Task: Install 
+Surpac
+Insert the DVD into your computer’s DVD drive.
+The installation menu appears.
+Note
+: If the installation menu does not appear, use Windows Explorer to navigate to the DVD and double-click 
+Setup.exe
+. 
+Click 
+Install Surpac
+.
+The 
+GEOVIA
+Surpac
+ Setup Wizard
+ appears.
+Click 
+Next
+.
+Choose to accept the license agreement, and click 
+Next
+.
+Note
+: You 
+must
+ accept the terms of the license agreement or the installation will not continue.
+Click 
+Next 
+to accept the default directory, or click 
+Change 
+to select and installation directory.
+Note
+: 
+GEOVIA
+ recommends that you use the default locations.
+To participate in the product development program, leave the
+ I would like to participate 
+and 
+Provide contact information
+ check boxes selected, and click 
+Next
+.
+Note
+: 
+GEOVIA
+ would appreciate your participation to help us improve 
+Surpac
+. This feature only collects details of the functions you use. Information about your data is 
+not 
+recorded.
+Click 
+Install
+.
+Note
+: If Microsoft .NET Framework 4 or Direct X 9.0c are not installed on your computer, the installer for the missing component appears at the end of the 
+Surpac
+ installation.
+When 
+Surpac
+ is installed, click 
+Finish
+.
+After the installation is completed, it is recommended that you restart the system to consider the environment variables added with 
+Surpac
+ to improve positioning of 3D objects with geolocation support.
+Note
+: From 
+Surpac
+ 2019 onwards, 
+Surpac
+ is only available in 64-bit. 
+Surpac
+ will no longer be available in 32-bit.
+Starting 
+Surpac
+Task: Start 
+Surpac
+Start 
+Surpac
+, using either of these methods:
+Double-click the 
+Surpac
+ icon on your desktop.
+Click 
+Start
+, select 
+All Programs
+, and 
+GEOVIA
+, and 
+GEOVIA
+Surpac
+2026
+.
+Licensing 
+Surpac
+Dassault Systèmes
+ licensing
+Before you start, you must have one of the following license:
+Nodelock
+Server
+If you do not have a valid license, contact your local support office.
+Task: Use DS licensing
+If you have a nodelock license, complete the following steps. Otherwise, use the server configuration feature that is described in the second procedure.
+License 
+Surpac
+ using a nodelock license
+Start 
+Surpac
+.
+On the 
+Dassault Systèmes
+ Licensing
+ form, click the 
+Enroll license from file
+ icon.
+The 
+Open a File
+ form appears.
+ On the form, browse and select a 
+.lic
+ file and click 
+Open
+.
+The license appears in the 
+Available Licenses
+ pane.
+In this pane, select the 
+Active
+ check box to acquire the license.
+The license is acquired and a green check mark appears in the 
+Granted
+ column for the selected role in the 
+Granted Roles
+ pane.
+Click 
+Close
+.
+To review the license details:
+Choose 
+File > Licensing > Change/Inspect license
+.
+After reviewing or updating the license details, click 
+Close
+.
+License 
+Surpac
+ using server configuration
+Note
+: You must have an active Internet connection to use the server configuration feature
+Start 
+Surpac
+.
+ On the 
+Dassault Systèmes
+ Licensing
+ form, click 
+Open server configuration
+.
+On the 
+Surpac
+ Licensing Servers
+ form, click 
+Add
+.
+On 
+Surpac
+ Licensing Server
+ form, select a 
+Server Type
+ for the new license server.
+In the 
+Server Name
+ and 
+Port Number
+ field, enter the name of the new license server and port number, respectively.
+Click 
+Apply
+.
+The new license server name is added with the entered values and the server name appears on the 
+Surpac
+ Licensing Servers
+ form. A green check mark appears in the 
+Running
+ column for the server.
+Note
+: If the 
+Server Name
+ and 
+Port Number
+ are invalid, a red cross appears in the 
+Running
+ column.
+Select the new server and click 
+Close
+.
+The license appears in the 
+Available Licenses
+ pane. If you select the 
+Active
+ check box beside the role, the license is acquired and a green check mark appears in the 
+Granted
+ column for the selected role in the 
+Granted Roles
+ pane.
+Click 
+Close
+.
+Tip
+: To update an existing server, on the 
+Surpac
+ Licensing Servers
+ form in the 
+Edit
+ column, click 
+ to update the server configuration for a license server.
+Take licenses offline
+When you have acquired a license from the server, you can take the license offline for a period defined on the 
+Dassault Systèmes
+ Licensing
+ form.
+On the 
+Surpac
+ Licensing Servers
+ form, enter the date in the field next to the 
+Take Offline
+ button.
+A calendar appears.
+Select the date until which you can take the license offline.
+Note
+: You can only select available dates which are within the maximum offline period defined for the role on the DS License Server.
+Click 
+Take Offline
+.
+ In the 
+Available Licenses
+ pane, the selected license is read-only.
+Tip
+: To return the license, click 
+Return Online
+.
+In the 
+Available Licenses
+ pane, the selected license is available.
+Setting the work directory
+A work directory is the default directory for saving 
+Surpac
+ files. Files used in this tutorial are stored in the folder 
+<shared_files>
+\demo_data\tutorials\introduction
+.
+Where 
+<shared_files>
+ is the directory in which the 
+Surpac
+ shared files were installed.
+The default path is: 
+C: \Users\Public\GEOVIA\Surpac\
+<version>
+\demo_data\tutorials\introduction
+.
+Task: Set the work directory
+In the 
+Surpac
+ Navigator, right-click the 
+introduction
+ folder.
+Select 
+Set as work directory
+.
+The name of the work directory appears in the title bar of the 
+Surpac
+ window.
+Exiting 
+Surpac
+Task: Exit 
+Surpac
+Exit 
+Surpac
+, using either of these two methods:
+Choose 
+File > Exit
+.
+Click 
+ at the top right corner of the 
+Surpac
+ window.
+Modifying the 
+Surpac
+ desktop icon
+All of the files in this tutorial are stored in a specific directory. Each time you start 
+Surpac
+, you will need to have the working directory set to that folder. The following steps describe how to create an icon that automatically sets the working directory when you start 
+Surpac
+.
+Tip
+: 
+ You can create multiple 
+Surpac
+ desktop icons with different properties
+.
+Task: Modify the 
+Surpac
+ icon so that the work directory is set automatically
+Move the pointer over the 
+Surpac
+ icon on your desktop.
+Hold down the right mouse button, drag and release.
+From the shortcut menu, select 
+Copy Here
+.
+A copy of the original icon is created.
+Right-click the new 
+Surpac
+ icon, and select 
+Properties
+.
+In the 
+Start in
+ field on the 
+Shortcut
+ tab, enter 
+<shared_files>
+\demo_data\tutorials\introduction 
+where 
+<shared_files>
+ is the folder where the 
+Surpac
+ shared files are installed.
+Click 
+OK
+.
+Right-click the icon you have just modified, and select 
+Rename
+.
+Alternatively, you can use the
+ F2
+ key as a shortcut.
+Type 
+Surpac
+ Introduction
+, and press ENTER.
+The icon will appear with the new name.
+Double-click this icon to start 
+Surpac
+.
+The work directory is automatically set when 
+Surpac
+ starts up.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

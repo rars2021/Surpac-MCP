@@ -1,0 +1,61 @@
+Clip DTM with another DTM
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Surfaces
+ > 
+Clip or intersect DTMs
+ > 
+Clip DTM with another DTM
+GEOVIA Surpac
+Clip DTM with another DTM
+You can use this graphics-based function to create a resultant trisolation by intersecting the triangles from two selected trisolations. The resultant trisolation contains triangles inside or outside the lines of intersection between the selected trisolations.
+Prerequisites:
+ Two trisolations are available in same or different layers.
+To run this function:
+ Choose 
+Surfaces > Clip or intersect DTMs > Clip DTM with another DTM
+, or
+In the 
+Function Chooser
+, type TRISOLATION DTM/DTM CLIP, and press ENTER.
+Fields on the 
+Dtm/dtm clip results storage
+ form
+Field
+Description
+Graphics layer name
+The name of the graphics layer in which the resultant trisolation will be saved. This name must be unique, and cannot be the same as any existing layers.
+Object number
+The number of the object in which the resultant trisolation will be saved.
+Retain inside triangles
+Selected: Saves the triangles that are inside the lines of intersection, in the resultant trisolation.
+Cleared: Does not save the triangles that are inside the lines of intersection, in the resultant trisolation.
+Complete the 
+Dtm/dtm clip results storage
+ form, and click 
+Apply
+.
+Select the trisolations as per the following messages:
+Select the trisolation that you want to clip
+Select the trisolation that you want to use for clipping
+Output
+The first trisolation is clipped by the second trisolation, and the resultant trisolation appears in 
+Graphics
+.
+Messages
+Message
+Description
+All the lines of intersection of the selected trisolations are open. Unable to perform the clipping operation.
+The clipping operation was not performed because all the lines of intersection were open.
+Some lines of intersection of the selected trisolations are not closed. The clipping operation uses only the closed lines of intersection of the selected trisolations.
+Some lines of intersection were open, and only the closed lines of intersection were used for the clipping operation.
+Triangulation data is unavailable in graphics.
+The triangulation data was not available in 
+Graphics
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,90 @@
+Point cloud cleaner
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud clean
+GEOVIA Surpac
+Point cloud cleaner
+You can use this function to remove outlier points that act as noise when you generate a 2D or 3D solid. These outlier points can be generated in many ways, for example, a drone scanner picking up dust above the surface, and this data should not be considered during meshing. This function provides a method to find and remove outlier points that are far from the larger collection.
+Points are removed by creating a fitting plane in a collection of points, and then performing a distance test to a plane. For each point, a fit plane is created based on the points found within a given radius, or its nearest neighbours. If the distance between a plane and a point is greater than the outlier distance, the point is removed. This process is repeated for every point.
+Prerequisites:
+ A point cloud file is loaded in 
+Graphics
+.
+To run this function:
+ Choose 
+Surfaces > Mesh tools > Point cloud clean
+, or 
+Solids > Mesh tools > Point cloud clean
+, or
+In the 
+Function Chooser
+, type CLOUD CLEAN (PCC), and press ENTER.
+Fields on the 
+Point cloud cleaner
+ form
+Field
+Description
+Input
+Cloud layer
+The active layer in which the point cloud file is available.
+Note
+: This field is read-only.
+Settings
+Outlier distance
+ The maximum allowable distance of a point in the plane. If a point is further away than this distance, the point will be removed. 
+Plane Search Method
+The plane search method you want to use. The available options are:
+Radius
+Nearest neighbour
+Rescale view to show entire cloud
+Selected: The output point cloud data is available only in the XY plane. The rotated or zoomed view of the data is no longer available in 
+Graphics
+.
+Cleared: The output point cloud data is retained in the same plane as before you performed this function.
+Note
+: By default, this check box is selected.
+Search Parameters
+Search Radius
+The search distance for points in the plane. The search distance must be large enough to capture at least six points.
+Note
+: This field is available only when the 
+Radius
+ option is selected in the 
+Plan Search Method
+ field.
+Number of points
+The number of neighbours around each point in the plane.
+Note
+: This field is available only when the 
+Nearest neighbour
+ option is selected in the 
+Plan Search Method
+ field.
+Output
+Save as new cloud
+Selected: Saves the output as a new point cloud in the preferred location.
+Cleared: Overwrites the point cloud that is in the active layer. 
+Location
+The location where you want to save the new point cloud.
+Note
+: This field is available only when the 
+Save as new cloud
+ option is selected.
+Output
+The outlier points that act as noise are removed when you generate a 2D or 3D solid.
+Note
+: Both the new layer and old (non-cleaned) layer will be visible. Use the 
+Show
+ or 
+Hide
+ feature in the 
+Layers Manager
+ to compare and view the resultant point cloud.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

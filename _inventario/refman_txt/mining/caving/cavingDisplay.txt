@@ -1,0 +1,360 @@
+Caving Display
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Project
+ > 
+Caving Display
+GEOVIA Surpac
+Caving Display
+You can use the caving display function to customize the display of:
+labels
+vertical columns
+sub-level caving (SLC) rings
+You must define the parameters on the 
+Caving display
+ forms (Label, vertical columns, or rings) first, before changing the attributes from the 
+Display attributes
+ section. You can select and change attributes using the display attributes check boxes only when the parameters are already defined on the 
+Caving display
+ forms by clicking the buttons in the 
+Display options
+ section.
+To run this function
+: Choose 
+Project
+ > 
+Display panel
+ or...
+In the 
+Function Chooser
+, type CAVING DISPLAY, and press ENTER.
+Fields on the 
+Caving display
+ form
+Field
+Description
+Display attributes
+Active
+Selected: The display attribute item is available.
+Cleared: The display attribute item is unavailable.
+Item
+Label1
+Label2
+Vertical column
+Ring
+Status
+The status of the selected item. Loaded or Empty.
+Attribute
+The stored attribute to display from the draw point file.
+Select attribute [button]
+Selects the display attribute for the chosen item.
+Clear attribute [button]
+Clears the display attribute for the chosen item.
+Display options
+Label [button]
+Opens the display options for labels.
+Vertical column [button]
+Opens the display options for vertical columns.
+Ring [button]
+Opens the display options for rings.
+Plotting options
+Plot [button]
+Saves the current view to an image file.
+Use offsets when displaying data
+Selected: The position in 
+Graphics
+ of the ring (or draw point) is translated according to offsetx, offsety, and offsetz values.
+Cleared: The offset fields are not used to calculate the position in 
+Graphics
+.
+View neighbour details of rings
+Selected: The neighbour details of rings appear for a single point.
+Cleared: The neighbour details of rings does not appear for a point.
+Transfer attribute to and from Excel in MAP format
+Draw points
+The .
+sdm
+ file of the draw points that you want to view.
+ [Refresh button]
+Loads the form values for any changes in the file.
+Data type
+ The stored attribute label from the draw point file to export.
+Excel file
+The spreadsheet file where you want to get or send data from the .
+sdm
+ file.
+ [Refresh button]
+Loads the form values for any changes in the spreadsheet.
+Excel sheet
+The sheet to use for importing and exporting data.
+Get data [button]
+Gets attributes from spreadsheets.
+Send data [button]
+Sends attributes to spreadsheets.
+Fields on the 
+Caving display: label
+ form
+Field
+Description
+Project input
+Project name
+The name of the input project file that you want to use for generating the draw points. 
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Slice file
+The .
+dsf
+ slice file that you want to load and display.
+Draw points
+The name of the input draw points 
+.sdm
+ file to use for opening the slice file.
+Description
+The descriptive name given to the project that contains various scenarios.
+Label
+<number>
+Enabled
+Selected: The 
+Label
+ section is available.
+Cleared: The 
+Label
+ section is unavailable.
+Data type
+The attribute that you want to display in 
+Graphics
+.
+Text height
+The height of the display text.
+Number of decimals
+The decimal number of the display numeric text.
+Scale factor
+The amount to scale the output.
+Rotation angle (degrees)
+The number of degrees to rotate the output.
+Offset X
+The offset amount on the x axis.
+Offset Y
+The offset amount on the y axis.
+Offset from
+The position from where you want to offset data.
+Colour
+The colour you want to select for the columns. You can select a colour from the existing swatch of colours.
+Colour profile
+The style (.ssi) file that you want to select to visualize the slice file with different colour profiles. In the .ssi file, you can define the colours for different range of values.
+Tip
+: You can define a colour profile in the 
+Colour Widget
+.
+Data options
+Grade block model
+The grade element that displays slice file data in the draw cone.
+Note
+: The list is available only when you select the 
+Grade
+ option in the 
+Data type
+ list.
+Refresh 
+Loads the grade labels from the slice file. Depends on the Slice file and Draw points fields.
+Note
+: The icon is available only when you select the 
+Grade
+ option in the 
+Data type
+ list.
+Restricted by a HOD
+Selected: 
+Registered list HOD
+ and 
+Registered list HOD field
+ are available.
+Cleared; The 
+Slice number
+ field is available.
+Note
+: The check box is available only when you select the 
+Grade
+ option in the 
+Data type
+ list.
+Slice number
+The grade element to display slice file data in the draw cone.
+Note
+: The list is available only when you select the 
+Grade
+ option in the 
+Data type
+ list.
+Refresh 
+Loads the slice numbers from the slice file. Depends on slice file and draw point fields.
+Note
+: The list is available only when you select the 
+Grade
+ option in the 
+Data type
+ list.
+Registered list HOD
+The height of draw (HOD) is limited based on field value.
+Note
+: The field is available only when you select the 
+Grade
+ option in the 
+Data type
+ list.
+Registered list HOD field
+The HOD field values.
+Note
+: The list is available only when you select the 
+Grade
+ option in the 
+Data type
+ list.
+Project output
+Project name
+The project file name to be saved.
+Buttons on the 
+Caving display: 
+<vertical column, label, or ring>
+ form
+Field
+Description
+Validate
+Validates the mandatory inputs that you have provided on this form.
+Save
+Saves the values in the 
+.xml
+ file.
+Apply
+Initializes and applies the 
+Caving display: label
+ form. Also, validates and saves the values on the 
+Caving display: label
+ form.
+Cancel
+Closes this form.
+Fields on the 
+Caving display: vertical column
+ form
+Field
+Description
+Project input
+Project name
+The name of the input project file that you want to use for generating the draw points. 
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Slice file
+The .
+dsf
+ slice file that you want to load and display.
+Draw points
+The name of the input draw points 
+.sdm
+ file to use for opening the slice file.
+Description
+The descriptive name given to the project that contains various scenarios.
+Data type
+The stored attribute from the draw point file or if data type is 
+Grade
+ the grade label stored in the slice file. 
+Vertical scale
+The height of the display text.
+Tube radius
+The radius of the visualized columns.
+Tube sides
+The number of facets of each visualized column.
+Show azimuth, zenith
+Selected: The real orientation of the draw cone is displayed according to the draw cone information.
+Cleared: The real orientation of the draw cone is not displayed according to the draw cone information.
+Show draw cone
+Selected: The real draw cone shape is displayed in 
+Graphics
+.
+Cleared: The real draw cone shape is not displayed in 
+Graphics
+.
+Colour
+The colour you want to select for the columns. You can select a colour from the existing swatch of colours.
+Colour profile
+The style (.ssi) file that you want to select to visualize the slice file with different colour profiles. In the 
+.ssi
+ file, you can define the colours for different range of values.
+Tip
+: You can define a colour profile in the 
+Colour Widget
+.
+Data options
+Grade label
+The grade element that displays slice file data in the draw cone.
+Refresh 
+Loads the grade labels from the slice file. Depends on Slice file and Draw points fields.
+Restricted by a HOD
+Selected: 
+Registered list HOD
+ and 
+Registered list HOD field
+ are available.
+Cleared; The 
+Slice number
+ field is available.
+Registered list HOD
+The height of draw (HOD) is limited based on field value.
+Registered list HOD field
+The HOD field values.
+The draw point file must have the specific BHOD attributes.
+Restricted by tons
+Selected: The display is limited depending on the tonnage.
+Cleared: The display is limited depending on the tonnage.
+Exclude when less than
+The value limits the display according to the tonnage.
+Project output
+Project name
+The project file name to be saved.
+Fields on the 
+Caving display: ring
+ form
+Field
+Description
+Show rings
+Selected: The ring display is enabled.
+Cleared: The ring display is disabled.
+Project name
+The name of the input project file that you want to use for generating the draw points. 
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Ring file
+The file that you want to load and display.
+Description
+The descriptive name given to the project that contains various scenarios.
+Data type
+Colour
+The colour you want to select for the columns. You can select a colour from the existing swatch of colours.
+Colour profile
+The style (.ssi) file that you want to select to visualize the slice file with different colour profiles. In the .ssi file, you can define the colours for different range of values.
+Tip
+: You can define a colour profile in the 
+Colour Widget
+.
+Draw
+Ring polygon
+2D plan view footprint
+3D Solid
+Fixed shrinkage factor
+The fraction of the original size. The value must be 0 and 1.
+Show arrow pointing in the ring mining direction
+Selected: The arrows showing the mining direction is displayed.
+Cleared: The arrows showing the mining direction is not displayed.
+Draw filled
+Selected: The ring shape is filled.
+Cleared: The ring shape is not filled.
+Project output
+Project name
+The project file name to be saved.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,79 @@
+Slice solid using plane group
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Solids tools
+ > 
+Slice solid using plane group
+GEOVIA Surpac
+Slice solid using plane group
+You can use this function to generate solids from a group of planes. The solids are created by slicing the input trisolation based on the input plane group and corridor length.
+Prerequisites:
+ A solid is available in 
+Graphics
+.
+To run this function:
+ Select 
+Solids > Solid tools > Slice solid using plane group
+, or
+In the 
+Function Chooser
+, type SOLID SLICER, and press ENTER.
+Fields on the 
+Solid slicer
+ form
+Field
+Description
+Input
+Graphics layer
+The layer that has the DTM file you want to slice.
+Object ID
+The ID number of the object that has the trisolation which you want to slice.
+Trisolation ID
+The ID number of the trisolation which you want to slice.
+Planes
+Plane group
+The plane group by which you want to slice the input solid trisolation.
+Start at plane
+The plane which defines the start of the output solid.
+Corridor length
+The length of the output solid.
+Output
+Layer name
+The output layer in which the output trisolations are created.
+Report name
+The report file name (without the extension) in which the volume of new solids are reported.
+Report format
+The file format of the report. The available options are:
+.not
+ (Surpac Note File): The original text-based note file output.
+.csv
+ (Comma Separated Values): This file format can be imported into a spreadsheet or database program. 
+.htm/html
+ (Hyper Text Markup Language): The standard format for viewing with a Web browser.
+.rtf
+ (Rich Text Format): This format is used in many word processors, especially Microsoft Word.
+.pdf
+ (Adobe Acrobat, Portable Document Format): A common format for reports and documents.
+.ps
+ (PostScript): Some printers can handle this format, so sending this file directly to the printer results in consistent printouts.
+Output
+The solids are generated from the group of planes in the output layer. The solid slicer report is generated having volume of all the output solid trisolations.
+Messages
+Message
+Description
+The object no. <x> : trisolation no. <x> does not exist.
+The 
+Object ID
+ and 
+Trisolation ID
+ were not available.
+Input trisolation (Object 1 Trisolation 1) is invalid or has open sides, and therefore stope slicing cannot be performed on it.
+The input trisolation had open sides.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

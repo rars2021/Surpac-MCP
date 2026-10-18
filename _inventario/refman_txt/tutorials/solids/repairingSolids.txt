@@ -1,0 +1,199 @@
+Repairing a solid
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Solids
+ > 
+Solids
+ > 
+Repairing a solid
+ > 
+Task: Repair a solid
+GEOVIA Surpac
+Repairing a solid
+When a solid is valid it does not contain geometric or topological errors. Some solids functions, such as reporting solids volumes, require the solids to be valid. If a solid is not valid, you can use the Solids Repair panel to repair the errors, and validate the solid.
+Task: Repair a solid
+Click 
+Reset graphics
+.
+Open 
+problem_solid_1.dtm
+ in 
+Graphics
+. 
+Choose 
+Solids > Validation > Solids repair
+. 
+The Solids Repair panel is displayed in the right hand side of 
+Graphics
+. The number of groups and individual errors triangles are identified in the 
+Validation Errors
+ table.
+In 
+Selections
+, click 
+Move to next problem group
+ to zoom into each group of problem geometry in this solid.
+Note
+: The groups of trisolation that contain validation errors are coloured for the types of problems they contain. To see a key for the which colours identify the different problem types, click the 
+Legend 
+button on the far right of the 
+Selections 
+options. The legend is displayed in the 
+Legend 
+pane on the left-hand side.
+In the 
+Selections 
+drop-down, select 
+All
+.
+Click 
+Delete and fill
+.
+The problem geometry has been corrected.
+Note
+: The refresh icon changes to a green check mark 
+ to show that the solid is valid.
+Choose 
+File > Save > string/DTM
+, and save your model as 
+corrected_solid_1.dtm
+.
+Note
+: 
+You can now use this solid to calculate a volume, or as a constraint in block model filling. 
+To see all of the steps performed in this task, run 
+_07b_solids_repair_simple.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Task: Repair a solid with complex problems
+Click 
+Reset graphics
+.
+Open 
+problem_solid_2.dtm
+ in 
+Graphics
+. 
+Choose 
+Solids > Validation > Solids repair
+. 
+The number of groups and errors in geometry are identified in the 
+Validation errors
+ table.
+Click 
+Delete and Fill
+.
+Some of the errors are corrected and the 
+Validation errors
+ table is updated.
+Click 
+Split disconnected trisolations
+.
+The disconnected trisolation is corrected and the 
+Validation errors
+ table is updated.
+Click 
+Delete and Fill
+.
+Some of the errors are corrected and the 
+Validation errors
+ table is updated.
+Click 
+Delete invalid triangles
+.
+The intersecting triangles are corrected, and only holes remain.
+Click
+ Delete and fill
+.
+The holes are filled, but the intersecting triangles have been created again when filling the holes. This situation will continue if you keep using these functions with the current settings.
+In 
+Selections
+, click the 
+Expand selection
+ drop-down, and choose 
+1
+.
+The expanded selection is displayed in 
+Graphics
+.
+Click 
+Delete and fill
+.
+All errors are corrected and the solid is valid.
+Note
+: To see all of the steps performed in this task, run 
+_07c_solids_repair_multi_step.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Task: Validate as surface
+Click 
+Reset graphics
+.
+Open 
+final_mii_pit1_1500.dtm
+ in 
+Graphics
+. 
+Choose 
+Solids > Validation > Solids repair
+ and select 
+Validate as a surface
+ check box.
+Note
+: When you select this check box the 
+Foldbacks
+ check box under the 
+Validation errors
+ section is enabled. The 
+Set valid objects to
+ filter option and the 
+Holes
+ check box under the 
+ Validation errors
+ section is disabled.
+The Solids Repair panel is displayed in the right hand side of 
+Graphics
+. The number of groups and individual errors triangles are identified in the 
+Validation Errors
+ table.
+In 
+Selections
+, click 
+Move to next problem group
+ to zoom into each group of problem geometry in this solid.
+Note
+: The groups of trisolation that contain validation errors are colored for the types of problems they contain. To see a key for the which colors identify the different problem types, click the 
+Legend 
+button on the far right of the 
+Selections 
+options. The legend is displayed in the 
+Legend 
+pane on the left-hand side.
+In the 
+Selections 
+drop-down, select 
+All
+.
+Click 
+Delete invalid triangles
+.
+Note
+: The
+ Delete and fill
+ button cannot fill holes in the linked file when the 
+Validate as a surface
+ check box is selected.
+The problem geometry has been corrected. When you delete the invalid triangles, the number of holes and foldbacks increases.
+Choose 
+File > Save > string/DTM
+, and save your model as 
+corrected_surface.dtm
+.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,238 @@
+Inverse Distance
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Estimation
+ > 
+Inverse distance
+GEOVIA Surpac
+Block model inverse distance estimation
+You use this function to estimate values based on the weighted values of data points closest to the block centroid. The weighting is the inverse of the distance of the data point from the centroid raised to a specified power.
+To run this function:
+ Choose 
+Block model > Estimation > Inverse distance
+, or...
+In the 
+Function Chooser
+, type BM FILL INVERSE DISTANCE, and press ENTER.
+You can use a 3D ellipsoid in the estimation process.
+The source of sample data can be either a string file or another block model.
+You can fill in several attributes at the same time, either from different description fields in the same string file, or from different attributes in the filling block model.
+ To run this function:
+ Choose 
+Block model > Estimation > Inverse distance
+.
+Fields on the 
+Data source specifications
+ form
+Field
+Description
+Data source type
+BLOCK MODEL: The data you are using for estimation is in a block model.
+STRING FILE: The data you are using for estimation is in a string file.
+Location
+The name of the string files that contain the data you want to use for estimation.
+Id range
+The Id range of string files you want to use for estimation.
+String range
+The range of string files that contain the data you want to use for estimation.
+Weight by a field
+Selected: The result of the estimation is additionally weighted by the value of a D field of a string. This feature is useful when the composite length is stored in a D field. If there are many samples with a small composite length, when this option is selected (and 
+Desc field
+ is set to the D field that contains the composite length) the small samples do not have a disproportionate influence on the estimated result.
+Cleared: The result of the estimation is not weighted by the value of a D field.
+This field is available only when 
+Data source type
+ is set to 
+STRING FILE
+.
+Desc field
+The D field that the estimation uses to weight the result. Typically, this is a D field that contains a composite length. This field is available only when 
+Data source type
+ is set to 
+STRING FILE
+, and 
+Weight by a field
+ is selected.
+Constrain data
+Selected: The block model data is constrained before it is used for estimation.
+Cleared: The block model data is not constrained before estimation.
+Note
+: When you constrain the data source, a block model constraint is used to determine which sample points to select. If you use a geometric constraint that involves a solid or surface, such as inside a 3DM or above a DTM, the sample points selected will not comply exactly with the geometric boundary. Instead they will be consistent with the block model constraint of the geometric boundary. This approximation is dependent on the block model resolution.
+Save constrained sample points
+Selected: The constrained sample data, used for estimation, is saved to a string file.
+Cleared: The constrained sample data is not saved.
+Output location
+The name and directory location where you would like to save the constrained sample points.
+Output id number
+The id number for the string file that contains the constrained sample points.
+Attribute to fill
+The names of the attributes you are modelling. These attributes can be modelled from the same, or different, description fields in the string file, or from different attributes in the block model.
+Description Field
+The description field for the attribute. If you are estimating from a string file, you must complete this field.
+Attribute Name
+The name of the attribute. If you are estimating from a block model, you must complete this field.
+Anisotropic dist to nearest sample
+The attribute to store the anisotropic distance to the nearest informing sample. This must be a real attribute. If the attribute does not already exist, it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+True dist to nearest sample
+The attribute that stores the distance from the block centroid to the nearest informing sample. This must be a real attribute. If the attribute does not already exist, it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Average anisotropic dis to sample
+The average anisotropic distance to all informing samples. This must be a real attribute. If the attribute does not already exist then it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Average true dist to samples
+The average distance to all informing samples. This must be a real attribute. If the attribute does not already exist, it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Number of samples
+The attribute that stores the number of informing samples. This must be an integer attribute. If the attribute does not already exist then it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Number of drillholes
+The attribute that stores the number of drillholes used by the estimation process. This must be an integer attribute. If the attribute does not already exist then it is created with a background value of -99. If you leave this field blank, the number of drillholes is not stored.
+Classification attribute
+The type of the attribute. For example, Integer or Character.
+Note
+: You can select an existing attribute or enter a new attribute. 
+Surpac
+ creates the new attribute with the provided name, and the attribute type is decided from the 
+Classification value
+.
+Classification value
+The value of the attribute. 
+The value of the attribute depends on the selected attribute type. For example, if the selected attribute type is integer, the value of the attribute will be an integer.
+Fields on the 
+Search parameters 
+form
+Field
+Description
+Standard
+Search type
+Ellipsoid: A 3D ellipsoid search can be used if the data points used are reasonably distributed and do not show any significant clustering. 
+ It simply uses the nearest samples to the block being estimated up to the maximum number of samples specified.
+Octant: An octant search should be used where there is significant clustering of data points. 
+ It divides the horizontal plane into eight equal areas and takes up to n/8 samples from each octant for use in the estimation where 'n' is the specified maximum number of samples. 
+ If there are too many empty octants around a block then that block will not be estimated.
+Tip
+: Use the 
+Ellipsoid Visualiser
+ to assist in defining your search ellipsoid.
+Minimum number of samples to select
+The lower limit on the number of samples to use for the estimation so as to ensure a valid estimation.
+Maximum number of samples to select
+The upper limit on the number of samples to use for the estimation to minimise processing time. 
+Maximum search radius
+The maximum search distance is used in conjunction with the maximum number of samples to select samples to be used in the kriging calculations. 
+ It should generally (although not necessarily) be set to a value slightly greater than the range of the variogram of the major axis. 
+ The exception to this would be where it has been established that the kriging weights based on a typical block / sample configuration tend to zero at a distance shorter than this range. 
+ While the range of the variogram gives the maximum distance at which there is some correlation between data points, it is the magnitude of the kriging weights that ultimately determine the distance o which significant samples will be found.
+The maximum search radius is measured in the direction of the major axis.
+The search distances for the semi-major and minor axes are influenced by the anisotropy ratios which are used to define the shape of the ellipsoid. 
+ Only if these ratios are both equal to 1.0 will the maximum search distance be equal in all directions.
+Maximum vertical search distance
+This allows rejection of a data point if it is too far away vertically from the block to provide a meaningful estimation. 
+ Note that this is a VERTICAL search distance and is not influenced by the orientation of the search ellipsoid. 
+ To be used in estimating a value for a block, a point must first fall within the search ellipsoid and it must also be within the maximum vertical search distance.
+Constrain by drill hole?
+This option allows you to constrain sample points by selecting a limited number from each drill hole. 
+ This option will only appear if you defined your data to be from a string file (that is, it won't appear if you have defined block model data).
+Desc field containing hole id
+ The description field that contains the drill hole id. This field is available only when 
+Constrain by drill hole?
+ is selected.
+Tip
+: String file data is often produced from Surpac compositing functions. 
+ Each compositing function describes which description field the hole id is saved to. 
+Maximum number of samples per drill hole
+The maximum number of samples per hole that can be used in the estimation. This field is available only when 
+Constrain by drill hole?
+ is selected.
+Estimation Block Size (X, Y, Z)
+The estimation block size you want to use at the time of estimation. The available values are multiples of the existing model. This variable cell size feature makes estimate easier when the data density and ore body shape requires different “user" block sizes.
+For example:
+for a close drilling pattern and narrow vein domain, you can use a smaller cell size
+for larger ore bodies with wider drill spacing, you can use a multiple of the smallest block size 
+Search Ellipsoid Specifications
+Bearing
+This is the bearing of the long axis of the search ellipsoid. 
+ The anisotropy defined by this ellipsoid is used to determine the distances of samples from the block centroid in order to select those that will inform the estimate.
+Plunge
+This is the angular displacement of the major axis from the horizontal in a vertical plane through the major axis. 
+ The displacement is negative if the major axis plunges downwards.
+Plunge is measured from a horizontal plane (measured from X or Y when rotation convention is ZXY or ZYX) and pitch is a measurement form an inclined plane (measured from Z axis if the rotation convention is ZXZ or ZYZ).
+Dip
+This is the angular displacement of the semi-major axis from the horizontal in a vertical plane normal to the major axis. 
+ The displacement is positive if the dip is to the left looking down the plunge of the major axis.
+ 1. minor axis
+ 2. major axis
+ 3. semi-major axis
+ 4. positive tilt direction
+ 5. tilt about major axis
+Anisotropy Ratios
+major / semi-major
+The ratio of the length of the major axis to the length of the semi-major axis.
+major / minor
+The ratio of the length of the major axis to the length of the minor axis. 
+Rotation Convention
+The order of the axis and rotation direction for each axis. The drop down lists commonly used rotations. To define an alternative that is not listed, choose 'Other' and use the option buttons to select the rotation you require.
+Ellipsoid Visualiser
+Displays a visual representation of the search ellipse. The ellipsoid visualiser can make it easier to see which search parameters you should adjust.
+Grade dependent
+Adjust search radius by grade cutoff
+Selected: Anisotropic search distances are defined for specific grade ranges. You specify the grade ranges in the 
+Grade range table
+.
+Cleared: The anisotropic search distance is the same for all grade ranges.
+Default search radius
+Read only. The value entered for the 
+Maximum search radius
+ on the 
+Standard 
+tab.
+Note
+: This value is used as the search radius for any data that is above the highest or below the lowest grade range that is specified in the 
+Grade range table
+.
+Grade range table
+Defines the anisotropic search distance used for each grade range.
+Note
+: A maximum of five grade ranges can be entered in the table.
+Grade from (>=)
+: The minimum value of the grade range.
+Grade to (<)
+: The maximum value of the grade range.
+Search distance
+: The anisotropic search distance for the grade range.
+Note
+: For the grade range table to be valid the following conditions must be met:
+all search distances are greater than zero
+no grade ranges overlap
+the grade ranges do not leave a "gap" (that is, each minimum follows from the previous maximum value)
+the initial grade is always less than the final grade
+data is provided for all cells of all rows of the table
+Fields on the 
+Inverse distance parameters
+ form 
+Field
+Description
+Inverse distance power
+The power to which the distances between the data points and the block centroid are raised to provide a weighting for the data. 
+Number of descretisation points
+The number of points that are distributed evenly through the block to provide targets for estimation. The points are averaged to provide an estimate for the entire block. The samples used for calculation at each descretisation point are selected from the block centroid location using either the ellipsoid or octant method.
+Note
+: The time for processing increases as you increase the number of descretisation points. 
+Include debug output
+Selected: An extended report is produced.
+Cleared: A summary report is produced.
+Constrain interpolation?
+Selected: Constrains the blocks that are estimated.
+Cleared: The blocks are not constrained.
+Report file name
+The name of the file to contain the estimation parameters.
+Format
+The file format for the file to contain the estimation parameters.
+Output
+The value of the modelled attribute is estimated, and stored in 
+Attribute to fill
+, for all the blocks that pass any constraint you specified.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

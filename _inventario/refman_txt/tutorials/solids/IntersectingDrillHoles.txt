@@ -1,0 +1,90 @@
+Intersecting Drill Holes with Solid Models
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Solids
+ > 
+Solids
+ > 
+Task: Intersect drill holes with solid models
+GEOVIA Surpac
+Intersecting drill holes with solid models
+Task: Intersect drill holes with solid models
+Click 
+Reset graphics
+.
+Open 
+mod12.dtm
+ in 
+Graphics
+.
+Open 
+solids.ddb
+.
+Choose 
+Database > Display > Drillholes
+.
+Accept the default values, and click 
+Apply
+.
+Accept the default values, and click 
+Apply
+.
+The solid with drillholes is displayed.
+The database has an optional table called 
+Intersect
+, where you will store the results of this processing.
+Choose 
+Database > Analysis > Drillhole 3DM intersection
+.
+On the blank constraint form, click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+. 
+The table called Intersection within the database now contains a field called 
+zone
+, in which a character code 
+south
+ has now been stored.
+The Drillhole Object Intersection report is displayed.
+Close 
+intersect.not
+. 
+Choose 
+Database > Edit > View table constrained
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+Enter the information as shown, and click 
+Apply
+.
+The intersections will be displayed.
+Click 
+Apply
+ on the form.
+Note
+: You can also view the results in the intersection table in the geological database.
+Choose 
+Database > Database > Close
+.
+Turn 
+Faces Off
+ and rotate the data to see the intersections clearly.
+The drillhole trace is displayed.
+Note
+: To see all of the steps performed in this task, run
+_12_intersect_drillholes_solids.tcl
+. You need to click 
+Apply
+ on any forms presented.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

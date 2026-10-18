@@ -1,0 +1,263 @@
+New Variogram Map (Indicator)
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Geostatistics
+ > 
+Indicator variogram modelling
+ > 
+File
+ > 
+New
+ > 
+Variogram Map
+GEOVIA Surpac
+New Variogram Map (Indicator)
+Overview
+You can use this function to calculate multiple experimental indicator variograms within a plane from string file data.
+Function: VG INDICATOR VARIOGRAM MAP or choose 
+Variogram map > New variogram map
+.
+Note
+: 
+ Variogram maps can be used to determine 3D anisotropy ellipsoid parameters. Best practice for calculating a small number of variograms, 
+ such as one omnidirectional variogram, is to use a
+String File Variogram
+.
+Procedure
+Choose 
+File > New > Variogram map
+ or click the 
+ icon in the 
+Variogram map
+ window.
+The 
+Basic tab on the 
+ Indicator variogram map calculation 
+form appears.
+Form Feature
+Description
+Location, Id range, String range
+Specify the sample population by providing the Location, Id range and String range of the string file(s) data. If the String range is left blank, all strings in the specified files will be used. 
+D field
+Select the description field containing the data. 
+ Only one description field may be selected at a time. 
+Minimum value, Maximum value
+You may exclude samples which are either below a minimum and/or 
+ above a maximum value. If both the minimum and maximum value are 
+ blank, all samples will be used.
+Plane dip
+Variograms will be calculated for several directions 
+ within a plane. The plane is defined by a dip and 
+ dip direction.
+Valid values: -90 (vertically down) to 90 
+ (vertically up)
+Dip direction
+The dip direction is the azimuth (in decimal 
+ degrees) in which the plane is dipping. 
+Valid 
+ values: 0 to 360
+Number of variograms, Angular increment
+Select the number of variograms to calculate in the plane. 
+ The angular increment is calculated from the number of 
+ variograms. For example, if 36 variograms are 
+ selected, the angular increment will be displayed as 10 
+ degrees. 
+Search type
+Cone
+. The area that the variogram uses for the search is in the shape of a cone. The cone can be limited in length, depending on the 
+Spread limit
+ setting that you enter, and you can extend a cylinder from the flat end of the cone for a specified 
+Maximum distance
+.
+1. spread.
+2. spread limit 
+3. search line
+Pyramid
+. The area that the variogram uses for the search is in the shape of a pyramid. The pyramid can be limited in length, depending on the 
+horizontal spread limit
+ and 
+vertical spread limit
+ settings that you enter, and you can extend a rectangular prism from the base of the pyramid for a specified 
+Maximum distance
+. The 
+Pyramid
+ type is useful if you need to increase the height or width of the search area, rather than having a search area that extends equally in all directions.
+Tip
+: To create a solid and a string file that show the search cone or pyramid, add the following to 
+SSI_ETC\default.ssi
+, and then, in the 
+Variogram Calculation
+ form (or 
+Indicator Variogram Calculation
+ form), click 
+Apply
+. The solid and string files, 
+debug0.dtm
+ and 
+debug0.str
+, are created in the working directory. They show the search shapes around a sample point with the coordinates 10,10,5.
+debug_vg_search_constraints=debug
+ debug_vg_sample_x=10
+ debug_vg_sample_y=10
+ debug_vg_sample_z=5
+Spread
+This field is available only when 
+Search Type
+ is 
+Cone
+. For each direction, you must specify a search spread (angular tolerance). 
+ This is the angle (in decimal degrees) between the search 
+ direction and the edge of the window (search cone). 
+ Valid values: 0 to 90. For example, a spread of 5 
+ degrees and a search direction azimuth of 45 degrees 
+ will result in a search between 40 and 50 degrees.
+ Note: Generally, you will want to reduce the spread as 
+ much as possible to give a reliable variogram for each direction. A 
+ spread of 90 degrees will result in an omnidirectional 
+ variogram for all directions, which is not useful in 
+ determining anisotropy. 
+Spread limit
+This field is available only when 
+Search Type
+ is 
+Cone
+. The lateral extent of the search may be restricted by a spread limit which is the maximum distance the search may extend from the search line. In effect, the search cone degenerates to a search cylinder with a radius equal to the spread limit. No limit is applied if this field is left blank. 
+Horizontal spread
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. 
+Horizontal spread
+ is the horizontal angle (in decimal degrees) between the search line and the edge of the search pyramid.
+The following diagram shows the 
+Horizontal spread
+ where the 
+Plunge
+ is 0.
+Horizontal spread limit
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. The distance away from the search line, in the horizontal direction, at which the search pyramid becomes a rectangular prism.
+The following diagram shows the 
+Horizontal spread limit
+ where the 
+Plunge
+ is 0.
+Vertical spread
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. 
+Vertical spread
+ is the vertical angle (in decimal degrees) between the search line and the edge of the search pyramid.
+The following diagram shows the 
+Vertical spread
+ where the 
+Plunge
+ is 0.
+Vertical spread limit
+This field is available only when 
+Search Type
+ is 
+Pyramid
+. The distance away from the search line, in the vertical direction, at which the search pyramid becomes a rectangular prism.
+The following diagram shows the 
+Vertical spread limit
+ where the 
+Plunge
+ is 0.
+Lag, Maximum distance
+The experimental variogram is a graph which displays 
+ the average squared difference between sample pairs 
+ which are separated by a range of integral multiples of the specified lag up to a given maximum distance. 
+ The first lag is from zero to one-half the specified 
+ lag. For example, if a lag of 3 and a maximum 
+ distance of 10 are used, sample pairs are grouped 
+ into separation distances of 0-1.5, 1.5-4.5, 4.5-7.5, 
+ and 7.5-10.0.
+Valid values for Lag: 0.1 to 
+ infinity (999999999 or other large number)
+ Recommended value: 50% of sample spacing
+Valid values for 
+ Maximum distance: 1 to infinity (999999999 or other 
+ large number)
+Recommended value: maximum distance 
+ between furthest samples
+Output report file name, Output report file format
+All parameters used to calculate the variogram are 
+ stored in an output file. Enter a name and format 
+ of the file. If Output report file name is blank, no 
+ file will be created. 
+Display report
+You can display the output report after processing 
+ by selecting this option. If you do not want to 
+ see the report file, clear this checkbox. 
+Fill in the fields on the 
+Basic
+ tab.
+Click the 
+Cutoffs
+ tab.
+The 
+Cutoffs tab on the 
+ Indicator variogram calculation
+ form appears.
+Form Feature
+Description
+Cutoffs
+Enter a real number greater than zero for each of 
+ the cutoffs. 
+Fill in the fields on the 
+Cutoffs
+ tab.
+Click the 
+Advanced
+ tab.
+The 
+Advanced tab on the 
+ Indicator variogram calculation
+ form appears.
+Form Feature
+Description
+Minimum XYZ, Maximum XYZ
+The data may be constrained geographically by specifying minimum and/or maximum X, Y and/or Z coordinates. Samples are constrained only by those fields specified. For example, entering a minimum Y coordinate of 10000 and leaving the rest of the fields blank will result in all samples whose Y coordinate is greater than or equal to 10000 being selected regardless of their X or Z coordinates. 
+Lag Slider Minimum, Maximum, Increment
+The left (minimum) and right (maximum) values of the 
+ lag slider are set using these values. The increment 
+ value is the amount which the lag is moved when the buttons either side of the lag slider are used. 
+ Minimum lag slider values less than one are possible, 
+ but are not recommended - this can result in very slow 
+ refresh rates when moving the lag slider. Some example values are 
+Minimum
+ 1, 
+Maximum
+ 100, and 
+Increment
+ 0.5.
+Treat negative values as
+ZEROS: All negative samples are transformed to zero 
+ before statistical calculations are performed.
+ UNDEFINED: Any negative sample is not included in the 
+ statistical calculations.
+NEGATIVE: All 
+ negative samples are included in the statistical 
+ calculations with their original value. 
+Fill in the fields on the 
+Advanced
+ tab.
+Click 
+Apply
+.
+The experimental variogram for each direction is displayed. The variogram map is displayed in the variogram map window.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

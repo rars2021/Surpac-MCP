@@ -1,0 +1,137 @@
+Remove Small Triangles
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Solids
+ > 
+Validation
+ > 
+Remove Small Triangles
+GEOVIA Surpac
+Remove Small Triangles
+You can use this function to delete small triangles from a mesh.
+Prerequisites:
+ A DTM file is available in 
+Graphics
+.
+To run this function:
+ Select 
+Solids > Validation > Remove Small Triangles
+, or
+In the 
+Function Chooser
+, type MESH CONDITIONING REMOVE SMALL TRIANGLES (MCRST), and press ENTER.
+Fields on the 
+Remove Small Triangles
+ form
+Field
+Description
+Selected objects
+Active layer
+The active layer in which the DTM file is available.
+Note
+: This field is read-only.
+Object Range
+The range of objects from which small triangles will be deleted.
+Note
+: This field is filled automatically when you use the 
+Select
+ button to select a mesh in 
+Graphics
+.
+Select button
+Allows you to select a mesh in 
+Graphics
+.
+Trisolation Range
+The range of the trisolations from which small triangles will be deleted.
+Note
+: This field is filled automatically when you use the 
+Select
+ button to select a mesh in 
+Graphics
+.
+Triangle Surface Area <=
+The limit of surface area for small triangles. The triangles that have surface area less than or equal to this area will be evaluated further for deletion.
+Note
+: To avoid poor geometry, geometrical restrictions have been applied. Therefore, some triangles will not be deleted, even if their surface area is less than or equal to the 
+Triangle Surface Area <=
+ field. In this case, a warning message will be displayed in the output window.
+Preview button
+Allows you to preview the new mesh after you have selected the small triangles to be deleted. You can also preview the triangle statistics after previewing the new mesh.
+ The triangle statistics consists of the 
+Object ID
+, 
+Trisolation ID
+, 
+Triangles Originally Present
+, 
+Triangles After Modification
+, and 
+Surface Area Change
+.
+No. of triangles targeted
+The ratio of the number of small triangles to be deleted to the total number of triangles in the mesh.
+Note
+: This field is read-only.
+Object ID
+The object ID of the mesh from which small triangles are deleted.
+Trisolation ID
+The trisolation ID of the mesh from which small triangles are deleted.
+Triangles Originally Present
+The total number of triangles in the mesh.
+Triangles After Modification
+The total number of triangles in the mesh after the small triangles are deleted.
+Surface Area Change
+The change in the surface area of the mesh after the small triangles are deleted. This change is also calculated in percentage.
+Output
+Overwrite existing objects
+: When this option is selected, the mesh is saved with the changes in the existing layer. 
+New Layer
+: When this option is selected, the mesh is saved with the changes in a new layer. You can also enter a name for the new layer, in the field next to the 
+New Layer
+ option.
+Note
+: The field next to the 
+New Layer
+ option is available only when the 
+New Layer
+ option is selected.
+Note
+: After small triangles are deleted from a mesh, the mesh may have holes. To make the mesh free of holes, new points are created in a new string in the string file associated with the DTM file. The new points in the string file will have the default string number as 32,000.
+Output
+The small triangles are deleted from the mesh. You can save the mesh with the changes in the existing layer or a new layer.
+Messages
+Message
+Description
+There are no objects to process in the active graphics layer.
+A DTM file was not in the active layer.
+Some of the targeted (small) triangles could not be removed due to geometrical issues, thus avoiding poor geometry.
+To avoid poor geometry, geometrical restrictions have been applied. Therefore, some triangles will not be deleted, even if their surface area is less than or equal to the 
+Triangle Surface Area <=
+ field. 
+Triobject 
+ID
+, containing trisolation 
+ID
+, could not be found!
+The value entered in the 
+Object Range
+, 
+Trisolation Range
+, or both the fields, are incorrect.
+Output triobject 
+ID
+, trisolation 
+ID
+, is not valid.
+The mesh in the DTM file is invalid.
+Area entered in the field exceeds the maximum area of triangle present in selected dataset.
+The value entered in the 
+Triangle Surface Area <=
+ field is greater than the area of the largest triangle in the DTM file.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

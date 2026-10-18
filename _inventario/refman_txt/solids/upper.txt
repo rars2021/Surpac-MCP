@@ -1,0 +1,145 @@
+DTM/DTM Upper
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Surfaces
+ > 
+Clip or intersect DTMs
+ > 
+Upper triangles of 2 DTMs
+GEOVIA Surpac
+Trisolation DTM/DTM upper
+You can use this function, for example, to combine a DTM representing 
+ a proposed waste stockpile and a DTM representing a topological ground 
+ profile to produce a new DTM of the ground profile containing the stockpile.
+This function creates a new DTM by intersecting the triangles in the 
+ two source DTMs and saving the triangles from the first DTM which are 
+ above the second DTM and the triangles from the second DTM which are above 
+ the first DTM to the resultant DTM. The new DTM follows the uppermost 
+ of the source DTMs away from the line of intersection ending at the boundary 
+ of this DTM. 
+To run this function:
+ Choose 
+Surfaces > Clip or intersect DTMs > Upper triangles of 2 DTMs
+, or...
+In the 
+Function Chooser
+, type TRISOLATION DTM/DTM UPPER, and press ENTER.
+This process is demonstrated by considering a cross section 
+ through two intersecting DTMs.
+cross section of two intersection DTMs
+resulting 'upper' DTM
+If there is no actual region of intersection between the triangles of 
+ the two trisolations the function gives no result.
+Graphics layer name
+Enter the name of the graphics layer in which the resultant trisolation will be stored. 
+ This must be a new graphics layer, i.e. it cannot be the same as any layer currently in the system.
+Object number
+Enter the object number for the resultant trisolation.
+Complete the 
+DTM/DTM UPPER RESULTS STORAGE
+ form and choose 
+Apply
+ to display the prompt:
+Select first trisolation
+Position the pointer and select the first trisolation to display the message:
+Select second trisolation
+For this function the order of selection is not important.
+Processing
+The triangles of each of the trisolations are intersected and subdivided to create a network of triangles which share common edges.
+Triangles are then deleted from each of the modified trisolations. 
+ The triangles which are deleted are determined using the triangle retention criterion stated at the start of this section. 
+ Finally the remaining triangles are combined to give the resultant object.
+While the triangle intersections are being performed, two triangles may be found that intersect to form a very small intersection segment (less than 0.001 units). 
+ If this is not corrected, it could lead to numerical error in the calculations. 
+ To combat this, the functions use CONSOLIDATION, a process where triangle vertices are moved fractionally (at most at a third decimal place level) to avoid a very small intersection segment. 
+ After CONSOLIDATION has occurred the triangle intersection process restarts. 
+ The limit on the number of times CONSOLIDATION is allowed is 50. 
+ If this level is reached the function terminates with an error message.
+Note
+: You can modify the adjustment parameters of the triangle intersection while performing this function. Currently, when two surfaces are extremely close to each other, this function can fail due to computational approximations of small numbers. When this function fails, the 
+Adjust Triangle Intersection
+ form appears. In this form, you can adjust the parameters and optionally save them as the default settings. The fields on the this form are the same as the fields on 
+Default preferences
+.
+Messages
+If CONSOLIDATION occurs during the triangle intersection process the following messages appear and the triangle intersection process is restarted:
+Trisolation consolidation has occurred, first trisolation count = xxx, second trisolation count = yyy
+Restarting triangle intersection process
+Result
+The result of this operation is a single DTM stored as the first trisolation of the specified object number. 
+ The neighbour list of the trisolation is set automatically. 
+ The two source trisolations are erased from the screen and are replaced by the resultant trisolation. 
+ The original source trisolations are not altered or deleted and can easily be redisplayed.
+The newly created object is not saved to a file automatically. 
+ To do so you must save using 
+Save File
+.
+The debug files "consolidation_triangles1.str" and "bad_triangle1.str"
+To act as a guide to help you resolve any problems that might occur to 
+ prevent the intersection function completing, Surpac outputs the vertices 
+ of any problem triangles encountered in the two debug string files 
+consolidation_triangles1.str
+ and 
+bad_triangle1.str
+. For more details on the use of 
+ these debug files 
+see here
+.
+Limitation
+It is not possible to operate on two DTMs where the boundary of one DTM is in contact with the surface of the other DTM. 
+ If this is attempted the function will exit with an error message.
+Warning
+There is no region of intersection between the two trisolations
+Errors
+The first group of error messages are associated with sanity checks on the input data:
+This layer is currently in the system. 
+ A brand new layer must be chosen for the results
+Same trisolation has been chosen twice
+This prohibits double clicking on the same trisolation.
+The first trisolation is closed and is therefore not a valid DTM
+By definition a DTM cannot be closed.
+The second trisolation is closed and is therefore not a valid DTM
+By definition a DTM cannot be closed.
+The selected were not created on the same plane.
+The DTMs used must be created on the same plane. 
+ Choose different DTMs, recreate the DTMs on the same plane, or transform the data in one of the DTMs to match the plane of the other.
+Fatal error, boundary of one DTM in contact with surface of other DTM
+The recommended course of action is to use the debug string files 
+consolidation_triangles1.str
+ and 
+bad_triangle1.str
+ to manually correct the problems 
+see here
+.
+The next group of error messages are associated with errors which arise during the calculations:
+The maximum number of consolidations has occurred
+More than 50 CONSOLIDATION restarts have occurred. 
+ The recommended course of action is to use the debug string files 
+consolidation_triangles1.str
+ and 
+bad_triangle1.str
+ to manually correct the problems 
+see here
+.
+The line of intersection is not closed
+It is a prerequisite of the 
+Intersect Trisolations
+ functions that the line of intersection between the two trisolations is closed.
+Fatal retriangulation error
+Fatal error in calculations module
+The recommended course of action is to use the debug string files 
+consolidation_triangles1.str
+ and 
+bad_triangle1.str
+ to manually correct the problems 
+see here
+.
+Extent of data is too large to give accurate results with current settings
+The spread of the data is too large to give accurate results with the current settings of the sensitivity parameters in the CONSOLIDATION module. 
+ To comply with the current settings (i.e. the minimum intersection segment length of 0.001 units), the spread of the data must not exceed 100000 units.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

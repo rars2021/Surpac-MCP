@@ -1,0 +1,255 @@
+Point cloud for surface
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+DTM Surfaces
+ > 
+DTM Surfaces Tutorial
+ > 
+Overview
+GEOVIA Surpac
+Point cloud for surface
+Overview
+In this chapter, you can learn to:
+Create a surface mesh from point cloud data
+Restrict surface mesh generation within an area defined by digitising a polygon
+Restrict mesh generation within an area defined by selecting an existing closed segment
+Calculate the deviation of a point cloud from a surface mesh
+Recalculate the deviation of a point cloud from a surface mesh
+Create a point cloud from a trisolation
+Remove outlier points from the point cloud file
+Requirements
+In order to understand this information, you should have 
+a good understanding of point cloud, DTM, and string files
+Surpac 64-bit installed
+Create a surface mesh
+Task: Create a surface mesh from point cloud data
+Click 
+Reset graphics 
+.
+Open 
+cloud_surface_mesh.xyz
+ in 
+Graphics
+. 
+Choose 
+Surfaces > Mesh tools > Point cloud mesh
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+A surface mesh of point cloud data is created in the output layer.
+Point cloud file
+Surface mesh
+Create a surface mesh with classification
+Task: Create a surface mesh from point cloud data with one or more classifications
+Click 
+Reset graphics 
+.
+Open 
+ComplexSRSInfo.dspc
+ in 
+Graphics
+.
+The 
+Classification list
+ form appears.
+Select the 
+Select all
+ check box, and click 
+Apply
+.
+The point cloud data belonging to all of the classifications appears in 
+Graphics
+.
+Choose 
+Surfaces > Mesh tools > Point cloud mesh
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+A surface mesh of point cloud data belonging to all to the classifications is created in the output layer.
+Point cloud file with all classifications
+Generated surface mesh with all classifications
+The following details are displayed in the message window:
+Restrict surface mesh generation within an area defined by digitising a polygon
+Task: Restrict surface mesh generation within an area defined by digitising a polygon inside a point cloud
+Click 
+Reset graphics 
+.
+Open 
+cloud_surface_mesh.xyz
+ in 
+Graphics
+. 
+Choose 
+Surfaces > Mesh tools > Point cloud mesh
+.
+Enter the information as shown.
+Click 
+Apply
+.
+Start a new segment, digitise a polygon, and press ESC. 
+The area defined by the digitised polygon is meshed and presented in the output layer.
+Point cloud file
+Generated surface mesh restricted by a polygon
+The following details are displayed in the message window:
+Restrict mesh generation within an area defined by selecting an existing closed segment
+Task: Restrict mesh generation within an area defined by selecting an existing closed segment inside a point cloud
+Click 
+Reset graphics 
+.
+Open 
+cloud_surface_segment.str
+ in 
+Graphics
+. 
+Open 
+cloud_surface_mesh.xyz
+ in 
+Graphics
+. 
+Note
+: The point cloud file must be in the active layer.
+Choose 
+Surfaces > Mesh tools > Point cloud mesh
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+Choose a closed segment.
+The area defined by the selected segment is meshed and presented in the output layer.
+Point cloud and string files
+Generated surface mesh restricted by a closed segment
+The following details are displayed in the message window:
+Restrict mesh generation within an area defined by selecting an existing closed string
+Task: Restrict mesh generation within an area defined by selecting an existing closed string inside a point cloud
+Click 
+Reset graphics 
+.
+Open 
+cloud_surface_segment.str
+ in 
+Graphics
+. 
+Open 
+cloud_surface_mesh.xyz
+ in 
+Graphics
+. 
+Note
+: The point cloud file must be in the active layer.
+Choose 
+Surfaces > Mesh tools > Point cloud mesh
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+Choose a closed string.
+The area defined by the selected string is meshed and presented in the output layer.
+Point cloud and string files
+Generated surface mesh restricted by a closed string
+The following details are displayed in the message window:
+Calculate the deviation of a point cloud
+Task: Calculate the deviation of a point cloud from a surface mesh
+Click 
+Reset graphics 
+.
+Open 
+cloud_surface_mesh.dtm
+ in 
+Graphics
+.
+Open 
+cloud_surface_mesh.xyz
+ in 
+Graphics
+.
+Note
+: The point cloud file must be in the active layer.
+Choose 
+Surfaces > Mesh tools > Point cloud devation
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+The deviation of a point cloud is displayed in 
+Graphics
+ based on the selected colour and deviation values.
+DTM file and Point cloud file
+Deviation of point cloud
+The deviation data is saved in the 
+Deviation.dat
+ file in the point cloud cache folder. You can store the deviation of a point cloud with only one mesh in the 
+Deviation.dat
+ file. Once the deviation is calculated for a point cloud, you can display it without recalculating with a different minimum deviation, maximum deviation, and colours.
+Recalculate the deviation of a point cloud
+Task: Recalculate the deviation of a point cloud from a surface mesh
+Open a 
+.dtm
+ file for which you want to recalculate deviation in 
+Graphics
+. 
+Choose 
+Surfaces > Mesh tools > Point cloud devation
+.
+ Enter the required information.
+Click 
+Apply
+.
+The deviation of a point cloud is recalculated, and displayed based on the selected colour and deviation values in 
+Graphics
+.
+Create a point cloud from a trisolation
+Task: Create a point cloud from a trisolation
+Click 
+Reset graphics 
+.
+Open 
+pit1.dtm
+ in 
+Graphics
+.
+Choose 
+Surfaces > Mesh tools > DTM to a point cloud file
+.
+ Enter the information as shown.
+Click 
+Apply
+.
+The 
+Result.dspc
+ file and 
+result_dscache
+ cache folder are created in the working directory.
+DTM file
+Point cloud file
+Remove outlier points from the point cloud file
+Task: Remove outlier points that act as noise (when you generate a surface) from the point cloud file 
+Click 
+Reset graphics 
+.
+Choose 
+Surfaces > Mesh tools > File function point cloud clean
+.
+Enter the information as shown.
+Click 
+Apply
+.
+The 
+output.dspc
+ file and 
+output_dscache
+ cache folder are created in the working directory.
+Point cloud file before clean
+Point cloud file after clean
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

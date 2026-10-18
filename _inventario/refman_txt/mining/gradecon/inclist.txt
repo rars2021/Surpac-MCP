@@ -1,0 +1,60 @@
+INTRP INC List
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Design
+ > 
+Grade Control
+ > 
+Hole numbering options
+ > 
+Number all holes by listing
+GEOVIA Surpac
+Interpolate list inclusive
+This is one of a number of functions which you can use to interpolate 
+ and label new drill holes by selecting two existing drill holes. With 
+ this function you can select two existing drill holes (points) and enter 
+ a list of drill hole IDs on a data entry form which will then cause zero 
+ or more new drill holes to be interpolated.
+To run this function:
+ Choose 
+Design > Grade control > Hole numbering options > Number all holes by listing
+, or...
+In the 
+Function Chooser
+, type INTERPOLATE LIST INCLUSIVE, and press ENTER.
+Note that this function labels the selected end points so you must enter at least two hole IDs on the data entry form.
+Select the first point
+Position the cursor and select the point at which you want to start interpolating and labelling drill holes.
+Select the point of interest to display the prompt:
+Select the second point
+Position the cursor and select the point at which you want to end interpolating and labelling drill holes.
+Select the point of interest to display the 
+GRADE CONTROL - DEFINE LIST OF HOLE IDS
+ form.
+String
+Enter the string number to which each of the affected points will be assigned. 
+ The reason for defining a string number here is that in some circumstances a drill pattern may have been drilled with holes of different depths, azimuths, dips or sampling intervals. 
+ By differentiating holes with the same characteristics into different strings the different characteristics can be easily assigned to the different holes when loading the drill holes into the database.
+1, 2, 3, ... ,30
+Enter up to 30 hole IDs to label both the selected end points and also to interpolate and label at most 28 new drill holes between the two selected endpoints. 
+ You must enter at least 2 hole IDs to provide labels for the two selected endpoints.
+This function does not use the hole formatting characteristics entered using the 
+DEFINE HOLE ID FORMAT
+ function. 
+ It accepts the value which you enter as the hole ID.
+Note: It is not permitted to have gaps in the list of hole IDs.
+Choose 
+Apply
+ to interpolate and label the holes. 
+ After the holes have been interpolated and labelled you will be prompted to select the first point again. 
+ The function will continue until you choose 
+Cancel
+.
+The two selected end points are labelled and any intervening points which need to be interpolated are created and labelled. 
+ Markers and labels are drawn on the screen to indicate the changes which have been made.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

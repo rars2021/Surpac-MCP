@@ -1,0 +1,369 @@
+Simple Kriging
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Estimation
+ > 
+Simple kriging
+GEOVIA Surpac
+Simple Kriging
+Simple Kriging is similar to 
+Ordinary Kriging
+ except that the weights of all samples used in an estimation are not required to sum to 1.0. 
+ Simple Kriging uses the average of the entire data set while Ordinary Kriging uses a local average (the average of the scatter points in the kriging subset for a particular interpolation point). 
+ Simple Kriging thus requires that the mean be specified (and removed) prior to modeling the second order effects.
+To run this function:
+ Choose 
+Block model > Estimation > Simple kriging
+, or...
+In the 
+Function Chooser
+, type BM FILL SK, and press ENTER.
+Before using this function you must have variogram model parameters, anisotropy ratios, and other geostatistical parameters.
+Attribute Name
+Enter the name of the attribute to be modelled.
+Choose 
+Apply
+ to display the 
+Estimation Attributes
+ form or 
+Cancel
+ to exit the function.
+A number of parameters relating to the informing samples may be extracted and stored. 
+ Enter the name of the attribute for each of the available parameters.
+Field
+Description
+Distance
+Anisotropic distance to nearest sample
+The attribute to store the anisotropic distance to the nearest informing sample. This must be a real attribute. If the attribute does not already exist, it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+True distance to nearest sample
+The attribute that stores the distance from the block centroid to the nearest informing sample. This must be a real attribute. If the attribute does not already exist, it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Average anisotropic distance to sample
+The average anisotropic distance to all informing samples. This must be a real attribute. If the attribute does not already exist then it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Average true distance to samples
+The average distance to all informing samples. This must be a real attribute. If the attribute does not already exist, it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Kriging
+Kriging variance
+This is a measure of the distribution of the data around the block being estimated.
+ It is only related to the location of the data around the block and the variogram model.
+ Low kriging variance values can indicate good distribution of data around the block.
+ High kriging variance values can occur when data is clustered, or poorly distributed around the block.
+ Kriging variance is sometimes useful in classifying ore into measured, indicated and inferred categories.
+Kriging variance = sum of (weighted point to block variance) - (variance within the block) + LaGrange multiplier
+To store this value, you can select an existing float or real attribute, or enter a name for a new attribute.
+ If you enter a name, a new float attribute is created with three decimal places and a background value of -99.000.
+ If you leave this field blank, no attribute is created, and the kriging variance is not stored.
+Kriging efficiency
+The kriging efficiency is calculated by dividing the difference between the block variance and the kriging variance by the block variance. Kriging efficiency can be used to determine optimum block size, and for classifying individual blocks into resource categories such as measured, indicated, and inferred.
+Kriging efficiency = (block variance - kriging variance) / block variance
+To store this value, you can select an existing float or real attribute, or enter a name for a new attribute.
+ If you enter a name, a new float attribute is created with three decimal places and a background value of -99.000. 
+ If you leave this field blank, no attribute is created, and the kriging efficiency is not stored.
+Classification
+Classification attribute
+The type of the attribute. For example, Integer or Character.
+Note
+: You can select an existing attribute or enter a new attribute. 
+Surpac
+ creates the new attribute with the provided name, and the attribute type is decided from the 
+Classification value
+.
+Classification value
+The value of the attribute. 
+The value of the attribute depends on the selected attribute type. For example, if the selected attribute type is integer, the value of the attribute will be an integer.
+Other attributes
+Number of samples
+The attribute that stores the number of informing samples. This must be an integer attribute. If the attribute does not already exist then it is created with a background value of -99. If you leave this field blank, the estimation attribute is not stored.
+Number of drillholes
+The attribute that stores the number of drillholes used by the estimation process. This must be an integer attribute. If the attribute does not already exist then it is created with a background value of -99. If you leave this field blank, the number of drillholes is not stored.
+Block variance
+The difference in value between the average value for variance of all samples in the block model, and the variance of samples within an individual block.
+Block variance = average sample variance - block sample variance
+where:
+Average sample variance = cumulative sill of the variogram model - dispersion variance of the block
+Block sample variance = cumulative gamma/(number of descretisation points)
+2
+To store this value, you can select an existing float or real attribute, or enter a name for a new attribute.
+ If you enter a name, a new float attribute is created with three decimal places and a background value of -99.000.
+ If you leave this field blank, no attribute is created, and the block variance is not stored.
+Number of negative weights
+The number of samples which receive negative weights during the ordinary kriging estimation. 
+ Often, where informing samples are clustered, some samples receive negative weights. 
+ The number of samples which were assigned negative weights can be used for classifying individual blocks into resource categories such as measured, indicated, and inferred.
+To store this value, you can either select an existing integer attribute, or enter a name for a new attribute.
+ If you enter a name, a new integer attribute is created with a background value of -99.
+ If you leave this field blank, no attribute is created, and the number of samples with negative weights is not stored.
+Lagrange multiplier
+The Lagrange multiplier is used in the kriging matrix to minimize estimation error by ensuring that the weights of the sample values used to krige a block sum to 1. 
+ A large positive value for the Lagrange multiplier generally indicates that samples are far from the block, or are highly clustered.
+ A large negative value for the Lagrange multiplier usually indicates that samples are too close to the block, or are widely spaced around it. 
+ The Lagrange multiplier can be used for classifying individual blocks into resource categories such as measured, indicated, and inferred.
+To store this value, you can select an existing float or real attribute, or enter a name for a new attribute. 
+ If you enter a name, a new float attribute is created with three decimal places and a background value of -99.000. If you leave this field blank, no attribute is created, and the Lagrange multiplier is not stored.
+Conditional bias slope
+Also known as the slope of regression, conditional bias slope identifies the correlation expected between the estimated block values and the actual block values. 
+ Conditional bias slope can be used to determine optimum block size, and for classifying individual blocks into resource categories such as measured, indicated, and inferred.
+Conditional bias slope = ( Block variance - Kriging variance + |Lagrange multiplier| ) / ( Block variance - Kriging variance + 2 x |Lagrange multiplier| )
+To store this value, you can select an existing float or real attribute, or enter a name for a new attribute. 
+ If you enter a name, a new float attribute is created with three decimal places and a background value of -99.000. 
+ If you leave this field blank, no attribute is created, and the conditional bias sloper is not stored.
+ Choose 
+Apply
+ to display the 
+Data Source Specifications
+ form, or 
+Cancel
+ to return to the 
+Select Attribute to Model
+ form.
+Fields on the 
+Data Source Specifications
+ form
+Field
+Description
+Data source type
+The data may come from either a STRING FILE or a BLOCK MODEL.
+Location, ID range, String range, D field
+If the data source is a string file you must complete each of these inputs to describe the string file or files from which the sample data is to be obtained.
+Enter the Location and Id range of the required string files. 
+ Enter the String range and the description field to define the data from the string file or files which are to be used for estimation.
+Desc Labels
+The description field labels for the string file input. The list is available only for an 
+.sdm
+ input file format.
+Tip
+: Click 
+Load
+ to get the complete list of description field labels as available in the 
+.sdm
+ file.
+Model name and Attribute
+If the data source is Block Model then you must enter the name of the block model and the attribute field within that model which is to be used as the data source for estimation.
+Weight by a field
+Selected: The result of the estimation is additionally weighted by the value of a D field of a string. This feature is useful when the composite length is stored in a D field. If there are many samples with a small composite length, when this option is selected (and 
+Desc field
+ is set to the D field that contains the composite length) the small samples do not have a disproportionate influence on the estimated result.
+Cleared: The result of the estimation is not weighted by the value of a D field.
+This field is available only when 
+Data source type
+ is set to 
+STRING FILE
+.
+Desc field
+The D field that the estimation uses to weight the result. Typically, this is a D field that contains a composite length. This field is available only when 
+Data source type
+ is set to 
+STRING FILE
+, and 
+Weight by a field
+ is selected.
+Constrain data
+Select this check box if you want to restrict data selection or leave it unchecked for unconstrained selection. 
+ See 
+Make Constraint
+.
+Constraining the data effectively removes all sample points which are not required from the estimation process completely.
+Note
+: Constraining the data source uses a block model constraint to determine which sample points to select. 
+ Consequently, if using a geometric constraint like inside a 3DM, above a DTM, etc., the sample points selected will not comply exactly with the geometric boundary. 
+ Rather they will be consistent with the block model constraint of the geometric boundary. 
+ This is an approximation which is dependent on the block model resolution.
+Save constrained sample points?
+Saving the constrained sample points to a string file can be used to confirm the correct constraint has been applied. 
+This option is available only if 
+Constrain data
+ is selected.
+Output location
+The location for the string file for saving the constrained points. 
+This option is available only if 
+Save constrained sample points?
+ is selected.
+Output id number
+The ID for the string file for saving the constrained points. 
+This option is available only if 
+Save constrained sample points?
+ is selected.
+ Choose 
+Apply
+ to display the 
+Search Parameters
+ form or 
+Cancel
+ to return to the 
+Estimation Attributes
+ form.
+Fields on the 
+Search Parameters
+ form
+Field
+Description
+Search type
+The search type, which may be ELLIPSOID or OCTANT. 
+A 3D ellipsoid search can be used if the data points used are reasonably distributed and do not show any significant clustering. 
+ It simply uses the nearest samples to the block being estimated up to the maximum number of samples specified.
+An octant search should be used where there is significant clustering of data points. 
+ It divides the horizontal plane into eight equal areas and takes up to n/8 samples from each octant for use in the estimation where 'n' is the specified maximum number of samples. 
+ If there are too many empty octants around a block then that block will not be estimated.
+Use the 
+Ellipsoid Visualiser
+ to assist in defining your search ellipsoid.
+Minimum number of samples to select
+The lower limit on the number of samples to use for the estimation so as to ensure a valid estimation. 
+Maximum number of samples to select
+The upper limit on the number of samples to use for the estimation to minimise processing time. 
+Maximum search radius
+The maximum search distance is used in conjunction with the maximum number of samples to select samples to be used in the kriging calculations. 
+ It should generally (although not necessarily) be set to a value slightly greater than the range of the variogram of the major axis. 
+ The exception to this is where it has been established that the kriging weights based on a typical block / sample configuration tend to zero at a distance shorter than this range. 
+ While the range of the variogram gives the maximum distance at which there is some correlation between data points, it is the magnitude of the kriging weights that ultimately determine the distance to which significant samples will be found.
+The maximum search radius is measured in the direction of the major axis.
+The search distances for the semi-major and minor axes are influenced by the anisotropy ratios which are used to define the shape of the ellipsoid. 
+ Only if these ratios are both equal to 1.0 will the maximum search distance be equal in all directions.
+Maximum vertical search distance
+This allows rejection of a data point if it is too far away vertically from the block to provide a meaningful estimation. 
+ Note that this is a VERTICAL search distance and is not influenced by the orientation of the search ellipsoid. 
+ To be used in estimating a value for a block, a point must first fall within the search ellipsoid and it must also be within the maximum vertical search distance.
+Constrain by drill hole?
+This option allows you to constrain sample points by selecting a limited number from each drill hole. 
+ This option will only appear if you defined your data to be from a string file (ie it won't appear if you have defined block model data). 
+Desc field
+The description field that contains the drill hole id. 
+Tip
+: String file data is often produced from Surpac compositing functions. 
+ Each compositing function describes which description field the hole id is saved to, so the online documentation for the compositing function of interest should be reviewed for further details on where the hole id is stored. 
+This option is available only if 
+Constrain by drill hole?
+ is selected.
+Maximum number of samples per drill hole
+The maximum number of samples per hole that can be used in the estimation. 
+This option is available only if 
+Constrain by drill hole?
+ is selected.
+Maximum number of adjacent octants with no samples
+The maximum number of adjacent octants which may have no samples and yet calculations will still be performed (octant search only).
+Estimation Block Size (X, Y, Z)
+The estimation block size you want to use at the time of estimation. The available values are multiples of the existing model. This variable cell size feature makes estimate easier when the data density and ore body shape requires different “user" block sizes.
+For example:
+for a close drilling pattern and narrow vein domain, you can use a smaller cell size
+for larger ore bodies with wider drill spacing, you can use a multiple of the smallest block size 
+Bearing of major axis
+The bearing of the long axis of the search ellipsoid. 
+ The anisotropy defined by this ellipsoid is used to determine the distances of samples from the block centroid in order to select those that will inform the estimate.
+Plunge or pitch of major axis
+The angular displacement of the major axis from the horizontal in a vertical plane through the major axis. 
+ The displacement is negative if the major axis plunges downwards.
+Plunge is measured from a horizontal plane (measured from X or Y when rotation convention is ZXY or ZYX) and pitch is a measurement form an inclined plane (measured from Z axis if the rotation convention is ZXZ or ZYZ). 
+Dip of semi-major axis
+The angular displacement of the semi-major axis from the horizontal in a vertical plane normal to the major axis. 
+ The displacement is positive if the dip is to the left looking down the plunge of the major axis . 
+ 1. minor axis
+ 2. major axis
+ 3. semi-major axis
+ 4. positive tilt direction
+ 5. tilt about major axis
+ Anisotropy Ratios
+major / semi-major
+The ratio of the length of the major axis to the length of the semi-major axis.
+major / minor
+The ratio of the length of the major axis to the length of the minor axis. 
+Choose 
+Apply
+ to display the 
+Kriging Parameters
+ form or 
+Cancel
+ to return to the 
+Data Source Specifications
+ form.
+Fields on the 
+Kriging Parameters
+ form
+Field
+Description
+Variogram file name
+The name of the file containing the variogram model parameters to use. 
+ After a value is selected and focus is moved to another field on this form, the file will be read and the variogram model parameters will be populated into the variogram parameter fields. 
+ These fields can be modified if necessary before applying the form. 
+ Leave this field blank if the variogram model parameters to use have not been saved to a file.
+Variogram model
+The model type which is to be used for kriging. 
+ This may be one of Spherical, Nested Spherical, Exponential, Gaussian, or Hole Effect.
+Number of structures
+If a Nested Spherical model is selected, specify the number of structures (1 to 5). 
+ For all other model types, this will be ignored.
+Nugget(Co)
+The nugget value for the model.
+Sill(C(#))
+The difference between the total sill and the nugget. 
+ A value for each structure is required. 
+Range (A(#))
+The range of the model. A value for each structure is required. 
+ Anisotropy Parameters (one per structure)
+Bearing
+The bearing of the long axis of the anisotropy ellipsoid for this structure. 
+ The anisotropy defined by this ellipsoid is used to determine the distances of informing samples from the block centroid. 
+ The defaults provided are those of the search ellipsoid.
+Plunge
+The angular displacement of the major axis from the horizontal in a vertical plane through the major axis. 
+ The displacement is negative if the major axis plunges downwards.
+Dip
+The angular displacement of the semi-major axis from the horizontal in a vertical plane normal to the major axis. 
+ The displacement is positive if the dip is to the left looking down the plunge of the major axis.
+Major/Semi
+The ratio of the length of the major axis to the length of the semi-major axis. 
+Major/Minor
+The ratio of the length of the major axis to the length of the minor axis. 
+Number of descretisation points
+These points will be distributed evenly through the block to provide targets for estimation and will then be averaged to provide an estimate for the entire block. 
+Include debug output
+Check this box if you want an extended report or leave it unchecked if you want only a summary of the estimation parameters.
+Additional information include:
+Estimated Grade
+Kriging variance
+Standard deviation * 2
+Block variance
+Kriging efficiency = (block variance - kriging variance) / block variance
+Slope of regression = standard deviation / Estimated grade
+Conditional bias slope = (block variance - kriging variance + | LaGrange |) /
+(block variance - kriging variance + |2 * LaGrange |) 
+Constrain interpolation
+Select this option to restrict the blocks to be estimated inside a constraint.
+ Leave the check box cleared for unconstrained interpolation. 
+ See 
+Make Constraint.
+Report file name
+You must enter a name for the report file which will contain estimation parameters. 
+Format
+The output report can be created as 
+.NOT - Surpac text file
+.CSV - Comma Separated Variable (spreadsheet)
+.HTM - Hypertext Markup Language (web)
+.HTML - Hypertext Markup Language (web)
+.RTF - Rich Text Format (Microsoft Word)
+PDF - Adobe Acrobat
+.PS - Postscript
+.LOG - Surpac log file
+Click 
+Apply
+ to perform kriging estimation or 
+Cancel
+ to return to the 
+Search Parameters
+ form.
+Output
+A value is estimated for the nominated attribute within the blocks selected by the search ellipsoid and constraints. 
+Note
+: The negative dip or plunge values, which are required for anisotropy, can be estimated.
+Messages
+WARNING - Negative kriging variance - check block size and/or number of descretisation points
+A negative kriging variance will occur if the dispersion variance of a block is greater than the weighted average extension variance of the samples informing the block. 
+ This may be due to overly large blocks relative to the spacing between samples, an insufficient number of descretisation points used to characterise the block, or an unfortunate coincidence of sample and descretisation points. 
+ No block will be written where a negative kriging variance occurs. 
+ If it becomes obvious that negative kriging variances are being calculated for each block, the function may be halted using the ABORT key.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

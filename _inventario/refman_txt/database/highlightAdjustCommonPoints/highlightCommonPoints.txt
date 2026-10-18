@@ -1,0 +1,54 @@
+Highlight Common Points
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Database
+ > 
+Analysis
+ > 
+Highlight or Adjust Common Points
+ > 
+Highlight Common Points
+GEOVIA Surpac
+Highlight Common Points
+You can use this function to highlight points in a digitised string file (loaded in active layer), that are not coincident or snapped with the drillhole intervals coordinates of an active database, within some specified distance (tolerance limit).
+This function is useful if segments are incorrectly snapped during digitising and the resultant drillhole does not match the sampled interval. 
+You can highlight where a snap has not occurred correctly, validate the digitising, and make corrections.
+Prerequisites:
+A geology database is connected.
+To run this function:
+ Select 
+Database > Analysis > Highlight common points
+, or...
+In the 
+Function Chooser
+, type COMMON POINT HIGHLIGHT (CPH), and press ENTER.
+Fields on the 
+Validate common points from database
+ form
+Field
+Description
+Define the input data
+Domain table
+The table that contains interval coordinates that you want to compare.
+Tolerance value
+The maximum distance from the drillhole interval coordinates, inside which the not-snapped point in the digitised string is highlighted.
+Graphical example of COMMON POINT HIGHLIGHT (CPH)
+Points are highlighted
+(markers are circled in red) 
+Output
+All points that do not snap to the drillhole interval according to the specified tolerance value, are highlighted.
+Messages
+Message
+Description
+Database not connected
+You must connect to a geology database to use this function.
+No common points to highlight
+You cannot highlight points as common points do not exist.
+No points in the active layer
+You cannot highlight points as there are no points in the active layer.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

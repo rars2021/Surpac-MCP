@@ -1,0 +1,34 @@
+Define Query Constraints
+Open topic with navigation
+GEOVIA Surpac
+Define Query Constraints
+You use this form to constrain values in the collar tables for the upload.
+You can enter up to 17 constraints.
+Fields on the 
+Define Query Constraints
+ form
+Field
+Description
+Field name
+The name of the field on which you want to impose a constraint.
+Operand
+The mathematical operation that defines the constraint. The operands are:
+< less than
+<= less than or equal to
+> greater than
+>= greater than or equal to
+<> not equal to
+= equal to
+Constraint Value
+The value for the constraint. Press TAB to add a second row. 
+When you have multiple constraint rows, only the records that pass 
+all the constraints
+ are returned. The only exception is that you can you use the hole_id field and the = operator to return multiple rows — in that situation, an OR operator is used between the two constraints. For example, the following constraint would return two records:
+hole_id = WRC075
+hole_id = WRC044
+See also
+Upload drillhole data from a database
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

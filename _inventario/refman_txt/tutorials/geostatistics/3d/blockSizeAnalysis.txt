@@ -1,0 +1,110 @@
+Block Size Analysis
+Open topic with navigation
+You are here: 
+Tutorials
+ > 
+Geostatistics
+ > 
+Geostatistics tutorial
+ > 
+3D case study: ore reserve
+ > 
+Overview
+GEOVIA Surpac
+Block size analysis
+Overview
+An important end product of a geostatistical evaluation is a “model”, or a set of points in space which contain estimated values. The points are representative of the centroid of a block of material. The determination of the spacing between these points, or the block size is often a critical factor in a geostatistical estimation. By evaluating two parameters derived from ordinary kriging, you can determine the optimal block size. The ultimate selection of the block size, however, may be based on other factors, such as minimum mining width.
+You will learn about:
+debugging output from ordinary kriging
+using kriging efficiency and conditional bias slope
+block site selection
+Requirements
+In order to understand this information, you should be familiar with:
+Surpac string files
+Surpac block models
+isotropy and anisotropy
+anisotropy ellipsoid 
+ordinary kriging
+Debug output from ordinary kriging
+When using ordinary kriging to estimate values in a block model, the debug output will contain two parameters which you can use in the analysis of block size.
+Run 
+kriging_debug.tcl
+. 
+This macro:
+creates a block model
+performs ordinary kriging within a constraint to estimate a value for a single block
+uses debug output in the report file 
+The output file, 
+block_size.not
+ is displayed. Near the bottom of the file, you will see the following parameters:
+Estimated grade: 4.452
+Kriging variance: 0.250
+Twice std. dev.: 1.000
+Block variance: 0.907
+Kriging efficiency: 0.724
+Slope of regression: 0.112
+Lagrange multiplier: 0.053
+Conditional bias slope: 0.930
+The values of kriging efficiency and conditional bias slope are used in analysing block size.
+Kriging Efficiency = (block variance - kriging variance)/block variance
+Conditional Bias Slope = (Block variance – kriging variance + | lagrange multiplier |)/(Block variance - kriging variance + 2x | lagrange multiplier |)
+Using kriging efficiency and conditional bias slope
+Ideally, both the kriging efficiency and the conditional bias slope should have a value of 1.00. In practice, this is impossible, but what you can do is compare the values of these two parameters for a variety of block sizes.
+To do this in Surpac, you would perform the following procedure for a set of block sizes:
+Select the X, Y, and Z coordinates of a location where you wish to perform the analysis.
+Select the X, Y, and Z block dimensions.
+Create a block model using an origin such that the coordinates of the centroid of the first block in the model are the same as the coordinates in step 1.
+Perform ordinary kriging within a constraint to estimate a value for the first block.
+Ensure “debug output” option is used in the report file .
+Note the values for kriging efficiency and conditional bias slope in the debug file.
+For example, using the data from the 
+kriging_debug.tcl
+ example:
+coordinates to perform the analysis: Y=7340 X=1660 Z=110
+block dimensions: Y=10 X=10 Z=10
+block model origin: Y=7335 X=1655 Z=105
+ordinary kriging within constraint: Y< 7345, X<1665, Z<115
+debug output selected
+output file: 
+block_size.not
+ contained:
+Estimated grade: 4.452
+Kriging variance: 0.250
+Twice std. dev.: 1.000
+Block variance: 0.907
+Kriging efficiency: 0.724
+Slope of regression: 0.112
+Lagrange multiplier: 0.053
+Conditional bias slope: 0.930
+Given these same data in step 1, here are some examples for different block sizes. In each example, the coordinates of the centroid will be the same.
+Coordinates to perform the analysis: Y=7340 X=1660 Z=110
+block dimensions: Y=10 X=5 Z=5
+block model origin: Y=7335 X=1657.5 Z=107.5
+ordinary kriging within constraint: Y< 7345., X<1662.5, Z<112.5
+block dimensions: Y=5 X=5 Z=2
+block model origin: Y=7337.5 X=1657.5 Z=109
+ordinary kriging within constraint: Y< 7342., X<1662.5, Z<111
+block dimensions: Y=2 X=2 Z=2
+block model origin: Y=7339 X=1659 Z=109
+ordinary kriging within constraint: Y< 7341., X<1661, Z<111
+Block site selection
+If your data is fairly regular, as is the case with the string file 
+gold_cut17.str
+, you would want to choose a location which is in the middle of the data. 
+For example, using the block site location and string file data used in the 
+kriging_debug.tcl
+ example:
+However, if there were one or more clusters within the data, you should perform the study at each of several locations, each representative of different types of data clustering. This is because the kriging efficiency and conditional bias slope are determined by block size and sample locations near the block. 
+ For example, you may want to choose several locations as demonstrated in 
+ the following list: 
+area representative of average sample spacing
+within or near cluster #1
+within or near cluster #2
+within or near cluster #3
+within or near cluster …
+Kriging efficiency and conditional bias slope are not dependent upon sample values, but are related to block size, sample locations, and variogram parameters.
+After you have determined an optimal block size, you can use the procedure described here to compare other factors, such as maximum number of samples, search radius, and discretisation points.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,326 @@
+Point cloud mesh
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Point Cloud
+ > 
+Point cloud mesh
+GEOVIA Surpac
+Point cloud mesh
+You can use this function to create a surface mesh from point cloud data.
+Tip
+: This function is multithreaded for 2D meshing on the XY plane. To get results quickly, you can use multiple CPU cores while meshing by changing the 
+System.Multithread Count
+ flag in the 
+defaults.ssi
+ file. 
+Prerequisites:
+ A point cloud file and a string file are loaded in 
+Graphics
+.
+Note
+: The point cloud file must be in the active layer.
+To run this function:
+ Choose 
+Surfaces > Mesh tools > Point cloud mesh
+, or
+In the 
+Function Chooser
+, type CLOUD 2D MESH (2PCM), and press ENTER.
+The 
+Point cloud 2D mesher
+ form has the following tabs.
+Main
+You can use this tab to view the name of the input file, and specify the 2D mesher settings and output parmeters.
+Fields on the 
+Point cloud 2D mesher
+ form, 
+Main
+ tab
+Field
+Description
+Input
+Cloud layer
+The active layer in which the point cloud file is available.
+2D mesher settings
+Projection plane
+The plane on which the surface will be created by meshing the projected points of the point cloud. The available options are:
+XY
+YZ
+ZX
+Mesh area
+The area you want to mesh. The available options are:
+Screen extents
+: The points (in a point cloud) within the current screen extents will be meshed.
+Selection window
+: The selected subset (area) of a point cloud will be meshed. You can use this option in Plan, Section, or Long section view.
+Layer
+: The point cloud in the current layer will be meshed.
+Digitise a polygon
+: The points (in a point cloud) within a closed polygon, which is digitiszd in the area of interest will be meshed.
+Select an existing segment
+: The points (in a point cloud) within an existing closed segment, which is defined in the area of interest will be meshed.
+Select an existing string
+: The points (in a point cloud) within an existing closed string, which is defined in the area of interest will be meshed.
+Note
+: The 
+Digitise a polygon
+, 
+Select an existing segment
+, and 
+Select an existing string
+ options are available only when the 
+XY
+ option is selected in the 
+Projection plane
+ list.
+Mesh points inside the polygon
+When this option is selected, the cloud points inside the polygon or selected region will be meshed.
+Note
+: This option is available only when the 
+Select an existing segment
+ or 
+Select an existing string
+ option is selected in the 
+Mesh area
+ list.
+Mesh points outside the polygon
+When this option is selected, the cloud points outside the polygon or selected region will be meshed.
+Note
+: This option is available only when the 
+Select an existing segment
+ or 
+Select an existing string
+ option is selected in the 
+Mesh area
+ list.
+Mesh auto repair
+Selected: Repairs the generated surface mesh and displays it in 
+Graphics
+.
+Cleared: Does not repair the generated surface mesh. 
+Output
+Layer options
+Overwrite existing objects
+: When this option is selected, the output surface of meshing is written or the existing object is overwritten in the active layer.
+New layer
+: When this option is selected, the output surface of meshing is written in a new layer.
+Layer name
+The new layer in which the output surface will be written.
+Note
+: This field is available only when the 
+New layer
+ option is selected.
+Classification
+You can use this tab to apply classification to point cloud data and use the classified data for meshing. All the fields on this tab are available only when you have:
+Selected the 
+Display classifications list
+ check box in the 
+Customise > Default preferences > Settings > Graphics > Display options
+ section
+Loaded a point cloud file with data that has been classified, for example, a 
+.dspc
+ or 
+.las
+ file
+Clicked 
+Apply
+ on the 
+Classification list
+ form
+.
+Fields on the 
+Point cloud 2D mesher
+ form, 
+Classification
+ tab
+Field
+Description
+Use classifications
+Selected: The point cloud data belonging to the selected classifications is used for meshing.
+Cleared: Classification of point cloud data is not used for meshing.
+Select all
+Selected: All of the 
+Select
+ check boxes are selected. Point cloud data belonging to all of the classifications is used for meshing.
+Cleared: All of the 
+Select
+ check boxes are cleared. Point cloud data belonging to any of the classifications is not used for meshing.
+Note
+: This check box is available only when the selected 
+Use classifications
+ check box is selected.
+Select
+Selected: The point cloud data belonging to the classifications is used for meshing.
+Cleared: The point cloud data belonging to the classifications is not used for meshing.
+Note
+: This check box is selected, by default.
+Classification name
+The name of the classification available for the point cloud data. For example, 
+Created
+, 
+Water
+, or 
+Ground
+.
+Cloud density reduction
+You can use this tab to choose to reduce cloud density and specify the method of cloud density reduction.
+Fields on the 
+Point cloud 2D mesher
+ form, 
+Cloud density reduction
+ tab
+Field
+Description
+Reduce cloud density
+Selected: The cloud density is reduced before meshing.
+Cleared: The cloud density is not reduced. All of the points are meshed.
+Note
+: This check box is available only when the 
+XY
+ option is selected in the 
+Projection plane
+ list on the 
+Main
+ tab.
+Density reduction method
+Sub-sampling
+: The cloud density is reduced based on the specified cell sizes along X and Y directions. The entire point cloud is divided into rectangular two dimensional cells of a specified size. After filtration, each cell contains a single point closest to the centroid of the cell.
+Note
+: A higher cell count results in excessive processing time.
+Deviation
+: The cloud density is reduced based on the maximum deviation and maximum distance.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box is selected.
+Cell size along X
+The cell size along the x-axis.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Cell size along Y
+The cell size along the y-axis.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Cell count along X
+The cell count along the x-axis.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Cell count along Y
+The cell count along the y-axis.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Count of points in cell
+The number of points to be considered inside a cell that will be used to reduce the cloud density. The cloud density is reduced by dividing the entire point cloud into two-rectangular cells of a specified size. After filtration, each cell contains a specified number of points that are closest to the centroid of the cell. The maximum limit of count of points in a cell is 10 points.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Pre-calculate density reduction
+Original point count
+The point count before reducing the data density.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Reduced point count
+The point count after reducing the data density.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Percentage reduction
+The percentage of data density reduction.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Calculate button
+Calculates the 
+Original point count
+, 
+Reduced point count
+, and 
+Percentage reduction
+.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Sub-sampling
+ option are selected.
+Deviation parameters
+Maximum deviation
+The maximum distance for which points are retained to a local fitted plane.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Deviation
+ option are selected.
+Maximum distance
+The size to fit the local plane that is used to determine which points should be retained.
+Note
+: This field is available only when the 
+Reduce cloud density
+ check box and the 
+Deviation
+ option are selected.
+Output
+A surface mesh of point cloud data is created in the output layer. The following details are displayed in the message window:
+Point count before reducing data density
+Point count after reducing data density
+Reduction in data density
+Messages
+Message
+Description
+No point cloud in the active layer to process
+A point cloud file was not in the active layer.
+<Caching data> <Meshing>
+Meshing is in progress.
+The selected string is not closed
+The selected string was not closed.
+Troubleshooting
+If...
+then...
+You see a warning message: 
+Meshing a cloud that contains more than 1,000,000 points causes longer processing time and
+consumes more memory. Click 
+Yes
+ to continue the meshing process or click 
+No
+ to abort the meshing process.
+There can be more than 1 million points in a point cloud to be meshed, which leads to excessive processing time and memory consumption. In the warning message, you can click 
+Yes
+ to continue the meshing process, or 
+No
+ to stop the meshing process.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

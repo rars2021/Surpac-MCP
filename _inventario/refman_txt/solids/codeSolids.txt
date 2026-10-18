@@ -1,0 +1,186 @@
+Code Solids from Block Model 
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+BM grade control
+ > 
+Code Solids from Block Model
+GEOVIA Surpac
+Code Solids from Block Model 
+You use this function to populate a solid with the volumetric and grade metadata from a connected block model. SDM files are the preferred save plugin to preserve metadata. 
+You can pick the desired trisolation on the 
+Graphics
+ pane, using the 
+Select
+ button on the form and choose a block model using the 
+Block model
+ field. After selecting a block model, you can proceed to pick specific attributes and values from it in the table at the bottom of the form . When you click 
+Apply
+, all the selected attributes from block model will be applied on the trisolations selected.
+The following image shows a section view of a sliced stope.
+Prerequisites:
+ A valid solid to populate metadata into, is loaded in the 
+Graphics
+. 
+To run this function:
+ Choose 
+Solids
+ > 
+Solids tools
+ > 
+SDM tools
+ > 
+Code solid from block model
+, or 
+Block model
+ > 
+BM grade control
+ > 
+Code solid from block model
+, or...
+In the 
+Function Chooser
+, type BM CODE SOLIDS, and press ENTER.
+On the 
+Code solid from block model
+ form, you can specify the solid you want to populate with the attributes or metadata from a block model opened in the active layer. The 
+Code solid from block model
+ form contains the following fields.
+Fields on the 
+Code solid from block mode
+ form, 
+Field
+Description
+Selected object
+Active layer
+The name of the DTM file containing the solids that you want to populate metadata into. If 
+Active layer
+ is blank, open the DTM file that contains the solids you want to populate, click 
+Select
+ and select the DTM in 
+Graphics
+.
+Select
+You use the 
+Select
+ button to select an open DTM to slice.
+Object range
+The range of triobject number of the solid that you want to compute. Only the triobjects whose triobject number is within this range will be computed with the selected metadata from a connected block model.
+Tip
+: To see the triobject number for any part of the solids, on the 
+Tools
+ toolbar, click the 
+Select
+ tool, and choose 
+Select Segment/Trisolation
+.
+Trisolation range
+The range of trisolation number of the solids that you are computing. Only the triobjects whose triobject number is within this range will be computed with the selected metadata from a connected block model.
+Tip
+: To see the triobject number for any part of the solids, on the 
+Tools
+ toolbar, click the 
+Select
+ tool, and choose 
+Select Segment/Trisolation
+.
+Block model
+Select the block model you want to use to fetch metadata to populate the solid in the active layer.
+Block model settings
+Specific gravity by
+attribute
+. The 
+Attribute
+ field provides the density value.
+value
+. The 
+Value
+ field provides the density value as a single number.
+Attribute
+The attribute, in the block model, that stores density.
+Replace negatives with
+Any negative value in the density attribute in the block model, is replaced by the 
+Replace negatives with
+ value. For example, if you have some air blocks, in the model, that currently have a negative density, you might use a 
+Replace negatives with
+ value of 0.
+Use partial percentages
+Selected: Uses sub-blocking to include data from blocks that are partially within the objects you are selecting to copy attributes from, but whose centroids are outside the objects. 
+Cleared: For the solids report to use any data from a given block, the centroid of that block must be inside the objects you are selecting to copy attributes from.
+Precision
+Precision level 1 means that Surpac splits each block into 8 when doing sub-blocking. Precision level 2 means that each of those 8 subblocks are split into 8 more subblocks.
+Ore/rock type attribute for classification
+You can optionally specify an attribute such as material, zone, or ore_waste. For example, the ore_waste attribute indicates whether a block is ore or waste. The code solids report then shows how much ore is in each stope, and how much waste.
+The attribute must have a type of character, integer, or be a calculated attribute that evaluates to a character or integer.
+Attributes
+The attribute that stores the resource grade. You can add additional rows for each additional resource of interest.
+Contained metal factor
+A number that is multiplied by the grade when the populated solids report is produced. Usually 
+Contained metal factor
+ is 1. Contained metal factor is useful if you need to convert grade from one unit of measurement to another, for example from ounces per tonne to grams per tonne.
+Metal units
+The unit of measurement that you would like to appear in the populated solids report in the column that shows the weight of resource in each stope.
+Replace negatives with
+Any negative value in the resource grade is replaced with the 
+Replace negatives with
+ value. This is useful when a negative grade in the block model has been used to mark a block as waste. In that situation you could use a 
+Replace negatives with
+ value of 0. 
+If you did not replace negatives , the blocks with a negative grade would reduce the contained metal values shown in the code solids report.
+The values written to the report (such as names, volume, block model attribute) are all also written directly into the solids. The values are saved in the file if you save the output layers. 
+Notes
+:
+Some of these values, such as block model grades, are invalidated (and therefore deleted) when you modify the solids. 
+After the stopes are created, the stopes that have volume below a certain limit defined will be automatically deleted. This limit is defined in the 
+Delete trisolation less than volume
+ field in the 
+Customise
+ > 
+Default preferences
+ > 
+Settings
+ > 
+Applications
+ section.
+Tip
+: To view the values in the 
+Properties
+ pane, click the 
+Select
+ tool from the 
+Tools
+ toolbar, and select the trisolation. You can edit the 
+Trisolation
+, 
+Triobject
+, and 
+Name
+ values for the selected trisolation in the 
+Properties
+ pane.
+Tip
+: To save one of the three layers, activate the layer and save it. If you want the objects in the layer to keep the same colour each time you reopen them, select the 
+Save styles
+ box when you save the layer.
+Messages
+Message
+Description
+Warning: Select at least one grade attribute.
+Select at least one attribute under the 
+Attributes
+ drop-down column on the form. 
+Warning: Validation of field 'Block model' failed
+Enter a valid block model file to fill the 
+Block model
+ field on the form. 
+Warning: Cannot load the block model. Select a valid block model
+Choose a valid block model file to fill the 
+Block model
+ field on the form. This warning message appears when the command fails to connect to a block model. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

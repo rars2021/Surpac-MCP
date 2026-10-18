@@ -1,0 +1,85 @@
+Generate DTM gradient data
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Database
+ > 
+Structural suite
+ > 
+Generate DTM gradient data
+GEOVIA Surpac
+Generate DTM gradient data
+You can use this function to generate DTM gradient data. This data is suitable for importing into discrete database tables for visualization as oriented symbols.
+Prerequisites:
+ A DTM file is available in 
+Graphics
+.
+To run this function:
+ Select 
+Database > Structural suite > Generate DTM gradient data
+.
+Select trisolation
+Select the trisolation for which you want to generate DTM gradient data.
+After you select the trisolation, the 
+Generate DTM gradient data
+ form is displayed.
+Fields on the 
+Generate DTM gradient data
+ form
+Field
+Description
+Grid options
+Grid cell edge length (m)
+The length of the edge of the grid cell.
+Preview button
+Displays the DTM gradient data in the XY plane.
+Use sub-dividing
+Selected: A subgrid is created for each node do that an average dip and dip direction can be calculated.
+Cleared: A simple estimation is performed at the node.
+Divider
+The size of the subgrid interval for calculation. 
+Select output file type
+The format of the output file. The available options are:
+CSV file
+String file
+File options
+Output file location
+The name and location of the output file. 
+Write column headers
+Selected: The headers (sampid, x, y, z, dip, and dipdir) in the form are added to the first line of the CSV
+file. 
+Cleared: The headers are not added to the first line of the CSV file
+Note
+: This field is available only when the 
+CSV file
+ option is selected.
+String number
+The string number of the generated string.
+Note
+: This field is available only when the 
+String file
+ option is selected.
+Generate data as
+The format of the generated DTM gradient data. The available options are:
+Points
+Segments
+Note
+: This field is available only when the 
+String file
+ option is selected.
+Complete the 
+Generate DTM gradient data
+ form, and click 
+Apply
+.
+Output
+The DTM gradient data is generated in the output file (
+.csv
+ or 
+.str
+).
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

@@ -1,0 +1,70 @@
+Print Survey Stations
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Survey
+ > 
+Reports
+ > 
+Stations report
+GEOVIA Surpac
+Stations report
+This function allows you to generate a report of your stations stored in the database. 
+ This report is printed to a file.
+To run this function:
+ Choose 
+Survey > Reports > Stations report
+, or...
+In the 
+Function Chooser
+, type PRINT SURVEY STATIONS, and press ENTER.
+Define output file for report
+Specify the `.not' file to be created by entering the 
+Location
+ and 
+ID number
+.
+Complete the 
+PRINT SURVEY STATIONS
+ form and choose 
+Apply
+ to display the 
+DEFINE QUERY CONSTRAINTS
+ form.
+Table Name
+This is the name of the `stations' table and cannot be changed in this form.
+Field Name
+Enter the name of the field upon which you wish to impose field constraints.
+Operand
+Enter the operation that will define the field constraints.
+Valid entries for the operand are:
+Constraint Value
+Enter the value for the constraint that you wish to apply. 
+ Remember, for character constraint values, like station names, the comparison test is case sensitive.
+For example, you may wish to report on all stations in particular area:
+Field Name
+Operand
+Constraint Value
+area
+>
+pit3
+When you have finished entering constraints, choose 
+Apply
+ from the 
+DEFINE QUERY CONSTRAINTS
+ form to begin extracting those stations that satisfy the constraints to the report. 
+ The 
+SURVEYING
+ menu will be displayed.
+Messages
+'n' points written to file filename.not.
+Note:To print all stations leave the 
+DEFINE QUERY CONSTRAINTS
+ form blank.
+Result
+A report will be generated listing station id, Northing, Easting, Elevation, area, status, and comments.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

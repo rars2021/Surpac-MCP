@@ -1,0 +1,147 @@
+Import Centroids
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Block model
+ > 
+Estimation
+ > 
+Text file
+GEOVIA Surpac
+Import text file
+You use this function to import block-centroid based data from a text file directly to the current block model. 
+ Each line of the input file must contain one point (with x, y, and z coordinates). 
+ The block in which each point is located is calculated, and the specified attributes for each block are populated using the data in the input file. This function is useful for importing data that has been exported to a text file from another block model.
+Note
+: Before you import centroid data, you must create the block model attributes to which you want to import the data.
+Prerequisites:
+The attributes that you want to fill must exist in the block model before you load the centroids. If the attributes do not exist, you can create them using 
+BM ADD ATTRIBUTE
+.
+To run this function:
+ Choose 
+Block model > Block model > Import > Text file
+, 
+Block model > Estimation > Import text file
+, or...
+In the 
+Function Chooser
+, type BM IMPORT CENTROIDS, and press ENTER.
+Fields on the 
+Import Centroids
+ form
+Field
+Description
+Input File Properties
+Input file
+The text file from which the data is loaded.
+Number of header lines
+The number of lines at the top of the file that you want to ignore. Surpac string files contain one line for the header and one line for the axis, so if you are loading from a Surpac string file, you would enter 2 to ignore the header and axis records. 
+Comment Characters
+Lines which begin with any character listed in this field are ignored. 
+ If you are loading from a Surpac string file, you would usually enter a zero (0) in this field, so that the segment, string, and string file records are ignored. 
+Delimited
+Selected: The import file uses a delimiter to signify the break between columns. For example, a comma is used to separate the values from one column to another.
+Cleared: The import file is a fixed format file, which uses specified spacing to signify the break between columns. 
+Delimiter
+The character that separates each column of data a delimited text file. 
+ If the input file is a Surpac string file, this is a comma (,). 
+Import Parameters
+Regular block size
+Selected: All blocks in the import file are the same size.
+Cleared: Blocks in the import file vary in size.
+Target block size
+The length of the target block in the X, Y, and Z directions. That is, the number of minimum sub-blocks in each direction. 
+ This 
+virtual block
+ is the block to which the data is imported for each centroid in the import file.
+The default value is the user block size.
+It is important that the dimensions of the target block closely match the dimensions of the blocks loaded from the input file. If the block sizes do not match, performance of the function is reduced. For example, if you load centroids from blocks which are 1x1x1 minimum sub-blocks in size, but specify a target block of 4x4x4 minimum sub-blocks:
+each target block will load point data 64 (4x4x4) times
+each target block will contain only the first (or last) data point that were loaded to it
+the data might load slowly
+Tip
+: 
+ If a data file contains more than one block size, you can load the file multiple times specifying a new target block size each time. For example, if you have a data file that contains 20x20x20 and 10x10x10 blocks, you can import the file once with a target block size of 20x20x20 and then a second time with a target block size of 10x10x10.
+Point count attribute
+The block model attribute in which the number of data points located in each block is recorded. 
+ Leave this field blank if you do not want to record the number of data points. 
+If multiple data points use
+The data point to use for the block values if more than one data point is located within a block.
+first point
+: The first point located in the block is used.
+last point
+: The last point located in the block is used.
+Constrain
+Selected: Only the centroids that satisfy the constraints are imported. If you select this option, the 
+Add Constraints
+ form appears after you apply the 
+Import Centroids
+ form.
+Note
+: Centroids that are not loaded because they do not satisfy the constraints are listed in the log file.
+Cleared: All centroids are imported.
+Output log parameters
+Report file name
+The name of the log file to be produced. 
+ Leave the field blank if you do not want to create a log file.
+Note
+: The report file lists the number of rows loaded and rejected and the reasons for any rejections. It also provides a record of the parameters used for the import.
+Format
+The file format to which the log file is saved. Options are;
+ .not
+, 
+.csv
+,
+ .htm
+, 
+.html
+,
+ .rtf
+,
+ .pdf
+, 
+.ps
+, and 
+.log
+.
+Errors reported
+The maximum number of errors to be written to the log file. Leave this field blank if you want to report all errors.
+After you apply the settings on the 
+Import Centroids
+ form, the 
+Define Attributes
+ form appears, allowing you to specify the columns of data that you want to load into the block model. 
+If you are loading data from a delimited file, the form contains the first few lines of data from the input file. You use the 
+Attribute for column #
+ table to specify the attribute to which each column is imported. You must specify an attribute for the columns that contain the x, y, and z coordinates and for at least one block model attribute.
+If you are loading data from a fixed format file, the form displays a small section of the import file with the first two lines structured for you to use as a ruler. You use the 
+Define attributes for fixed format
+ table to specify start and end columns for each attribute you want to import. You must specify the start and end columns for the x, y, and z coordinates and for at least one block model attribute.
+Troubleshooting
+Message
+Description
+You must select a model first
+You do not have a block model loaded. Use 
+BLOCK MODELLING Graphics
+ or 
+MODEL 
+Select Model
+ to select the model to which you want to import the data.
+You have specified more than one column for 
+attribute_name
+You have selected the same attribute for more than one column.
+You have not specified columns for X, Y and Z
+You must specify the columns which contain the x, y, and z coordinates of each data point.
+No attribute has been selected
+ You must specify at least one block model attribute to be loaded from the input file.
+Error opening file 
+file name
+Either the input file or log file could not be opened. If the input file could not be opened, the function will end. If the log file could not be opened, the function will continue without producing a log file.
+To column cannot be less than From column (Row #)
+In the row number specified, you have selected a From column value that is less than the To column value. The From column value cannot be less than the To column value. 
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

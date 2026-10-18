@@ -1,0 +1,54 @@
+Tcl Built-In Commands - linsert manual page
+Open topic with navigation
+You are here: 
+Surpac Concepts
+ > 
+Macros
+ > 
+TCL
+ > 
+TCL Commands
+ > 
+K - R
+ > 
+linsert
+GEOVIA Surpac
+linsert
+NAME
+linsert - Insert elements into a list
+SYNOPSIS
+linsert
+list index element
+ ?
+element element ...
+?
+DESCRIPTION
+This command produces a new list from 
+list
+ by inserting all of the 
+element
+ arguments just before the 
+index
+th element of 
+list
+. Each 
+element
+ argument will become a separate element of the new list. If 
+index
+ is less than or equal to zero, then the new elements are inserted at the beginning of the list. If 
+index
+ has the value 
+end
+, or if it is greater than or equal to the number of elements in the list, then the new elements are appended to the list.
+KEYWORDS
+element, insert, list
+Copyright
+ © 1993 The Regents of the University of California.
+Copyright
+ © 1994-1996 Sun Microsystems, Inc.
+Copyright
+ © 1995-1997 Roger E. Critchlow Jr.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

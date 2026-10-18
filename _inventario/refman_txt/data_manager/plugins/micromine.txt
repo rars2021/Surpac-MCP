@@ -1,0 +1,64 @@
+Micromine plugin
+Open topic with navigation
+You are here: 
+Modules
+ > 
+Plugins
+ > 
+Micromine PLUGINS
+GEOVIA Surpac
+Micromine plugin
+Overview
+This plugin supports data formats used by Micromine.
+Supported File Types
+The file types supported by this plugin are described in the following table:
+FILE TYPE
+EXTENSION
+DATA TYPE
+Point file
+.dat
+String and 3D object data
+String file
+Drillhole file
+Model file
+Wireframe model
+Drawing interchange format file
+.out
+String and 3D object data
+Mind map, source file, or macro file
+.mm
+JSON
+String file
+.str
+String data
+Triangular data base
+.tridb
+JSON
+Saving
+You can save 
+.sdm
+ or 
+.dtm
+ file as a micromine 
+.tridb
+ file format.
+Limitations
+3D object data in a 
+.sdm
+ or 
+.dtm
+ file with multiple geometries have different triobject and trisolation numbers. However, when you save 
+.sdm
+ or 
+.dtm
+ to a micromine 
+.tridb
+ file, the triobject numbers are numbered in ascending order starting from 1. For each triobject number the trisolation number remains constant as 1. When the saved 
+.tridb
+ file is opened in 
+Surpac
+, all the data has different triobject numbers and the same trisolation number.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation

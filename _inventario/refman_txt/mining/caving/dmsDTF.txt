@@ -1,0 +1,673 @@
+DMS/DTF
+Open topic with navigation
+You are here: 
+Menu Commands
+ > 
+Caving
+ > 
+Operations Scheduler
+ > 
+DMS/DTF
+GEOVIA Surpac
+DMS/DTF
+You can use this command to manage rings in the short term for shifts or days, track tons extracted from each ring, and assist with the generation of a daily draw order. You can also track rings which are being drilled, charged, and blasted before loading. 
+The main features of the system are:
+Draw order generation using multiple methods
+Support for variable time frames for each order
+Operational constraints
+Operational constraints
+The following can be applied:
+Multiple sets of constraints
+Minimum tons for each ring
+Maximum tons for each ring
+Grouped tonnage constraints (for each tunnel, group, or sector)
+Grade constraints (limits on grades)
+LHD hours constraint
+Reporting options
+Basic tunnel report (tons and next activities)
+Summary reports (tunnels, sectors, and groups)
+Single field bucket reports (multi-period)
+Constraints report
+DMS and Scenario bucket report (from tree view)
+Prerequisites:
+The draw points 
+.sdm
+ file with the ring order information and specified attributes 
+ Input spreadsheet (
+DMS_surpac.xlsx
+) with 
+detail
+, 
+Buckets
+, 
+constraints
+, and 
+shift
+ sheets
+Draw point area workspace with mandatory pblock, sector, group, excel_row, and excel_col fields set up (as well as, name, x,y,z, and so on)
+Rings grouped into drill sets
+Cycle time estimate for each ring
+String buckets to set up constraint groupings
+XY Curves as set up in the Advanced profile
+Project set up (color profiles, display profiles, and so on)
+Defining input sheets
+The 
+detail
+ sheet:
+The columns defined in the sheet are:
+Period
+Keyword
+String
+Value
+Note
+: Use uppercase characters for keywords and match the available keyword options. For example, LOADTARGET.
+The 
+Buckets
+ sheet:
+You can define the required additional draw point attributes. The format for this sheet is fixed and so, ensure that each draw point and column value is in the correct row and column position, respectively.
+Notes
+:
+Min
+ is the minimum tons (to the nearest scoop factor) for each ring (per period).
+Max
+ is the maximum tons (to the nearest scoop factor) for each ring (per period).
+Scoopfactor
+ is the tons per load from the LHD.
+tons_special
+ is the preset tonnage to assign to a ring if the ring is selected when a draw order is generated. 
+tons_bhod
+Alias
+ is an alias name for each draw point that can be used to set up the alias field in the ring (draw point) workspace. If not defined in the sheet, the alias field in the workspace is used instead.
+Wet/Dry
+ to specify WET or DRY for use with the wet or dry constraint option. The default value for all draw points is DRY if you are not using this option.
+G1
+, 
+G2
+, up to 
+G5
+ are for input of grade elements for tracking and constraint usage. Typically, the values match with the grade element profile.
+The 
+shift
+ sheet:
+Field
+Typical value
+Description
+Period
+1, 2, 3
+A value that usually starts from one and gets incremented by one for the next value. 
+Now
+01.01.23
+The date for the current order or the current date. 
+Now Name
+Not used
+Not used
+Status file
+S20230102.csv
+Import file that contains the latest available status for the current date or 
+Now
+.
+Next order
+02.01.23
+The period for which the next order is generated. 
+Next name
+Not used
+Not used
+Order File
+20230102
+The name of the export file that contains the order tons.
+Actual date
+31.12.22
+The date of the latest available actual tons.
+Past name
+Not used
+Not used
+Actual File
+P20230101.xlsx
+The import file with the latest actual tons.
+TotTarget
+3000
+The tonnage target for the next period.
+TotExtra
+100
+The required extra tons (from active draw points).
+HupExtra
+0
+The required hang up tons from active draw points.
+METHOD
+QREMAIN/QRATING/SCENARIO
+The method that is used to compute the draw order. The methods are:
+QREMAIN: the order depends on the tons remaining for each draw point to reach the monthly target tons.
+QRATING: the order depends on the rating value assigned to each draw point. The tons are set so that the draw points with a higher rating receives more tons (up to the maximum tons value set for each draw point). Rating depends on monthly progress, total tonnage order, days idle, and so on.
+SCENARIO: sets up new data when no data exists.
+The 
+constraints
+ sheet:
+The sheet limits the tons for groups of draw points for each period in the schedule.
+The various types of constraints that can be applied:
+The total tons does not exceed the tons target. If less draw points are available and the value of maximum tons for each draw point is not sufficient, the total tonnage is below the target value.
+Minimum tons for each draw point. You can specify if the active draw points are idle (zero tons) or not.
+Maximum tons per draw point. The equivalent of the PRC limited tons, but no direct PRC value is now required. 
+Grouped tonnage constraints. For example, limiting the tons per sector or tunnel.
+Wet or dry constraints. 
+XY curves
+ The following XY curves are required for DMS/DTF:
+Days idle (IDLE1)
+Rating (RATING1)
+Tons (TONS1)
+The IDLE1 curve here allocates one point of priority for each idle day, up to a maximum of 20.
+The RATING1 curve allocates two points of priority if a draw point is 10% behind for the month and up to -2 points if a draw point is up to 20% overpull.
+The TONS1 curve allocates up to five points extra priority for draw points with a higher monthly target up to a maximum of five points.
+Note
+: To display the selected curves in the widget, the curves must be located in the 
+products/share/caving/xycurves
+ folder.
+To run this function
+: Choose 
+Caving
+ > 
+Operations Scheduler
+ > 
+DMS/DTF
+ or...
+In the 
+Function Chooser
+, type DTF OPEN, and press ENTER.
+Fields on the 
+Caving detailed tons file tool kit
+ form
+Field
+Description
+DMS/DTF project input
+Project name 
+The name of the input project file to use for the DMS/DTF tool.
+ [Refresh button]
+Loads the form values for any changes in the input project file.
+Block model
+The input block model that spatially represents the location of the mineralization.
+ [Refresh button]
+Loads the form values for any changes in the block model file.
+Slice file
+The .
+dsf
+ slice file that you want to load and display.
+Draw points
+The name of the input draw points .
+sdm
+ file to use for opening the slice file.
+Daily tons file
+The tons are enabled and stored daily in the file. 
+Description
+The description of the project (useful if using various scenarios).
+Block model grade attributes
+Grade attributes
+The attribute name of the component grade of a block model that needs to be mined.
+ [Refresh button]
+Loads the form values for any changes in the block model grade attributes.
+Start [button]
+Initializes the tool and loads the attributes and available profile data from the DTF workspace.
+Note
+: You cannot modify any data after you have clicked this button.
+Excel file
+The spreadsheet that contains the following information:
+Shifts sheet with shift details.
+Buckets with draw point-specific input.
+Status map with the latest draw point status (map format).
+Constraints (operational) with string buckets to identify special order draw point groupings for constraints.
+Assay import with latest assay information per draw point.
+Detail with optional extra inputs and controls.
+ [Refresh button]
+Loads the form values for any changes in the spreadsheet .
+csv
+ file.
+Shift
+The working shift or the current period from the shifts sheet is displayed.
+Generate order [button]
+Runs the draw order tool for one period. The period is selected in the 
+Shift
+ list.
+ The following actions are performed on clicking the button:
+Inputs for the tool are validated.
+Import files are processed.
+Draw point ratings are generated.
+A draw order is generated. (If over-constrained, no order is generated).
+ A progress window is updated showing progress or warnings.
+The export files are generated.
+Various sheets in the 
+Excel file
+ spreadsheet are updated.
+Automate [button]
+Puts the Short interval control tool in the wait mode for an external trigger to generate multiple orders.
+DTF
+Save [button]
+Saves the new DTF data to the workspace.
+Revert [button]
+Loads the last saved data in the workspace. 
+Note
+: You can use the button when there is an issue while importing data.
+Send to Excel [button]
+Exports the DTF data to the 
+DMS_surpac.xlsx
+ spreadsheet.
+Get from Excel [button]
+Loads new data from the DTF sheet in 
+DMS_surpac.xlsx
+ to the daily tons file.
+Daily report [button]
+Generates a daily report in the 
+DMS_surpac.xlsx
+ spreadsheet.
+Total summary report [button]
+Generates a total summary report in the 
+DMS_surpac.xlsx
+ spreadsheet.
+Validate [button]
+Performs integrity checks of the DTF data and displays a suitable text in the 
+Message
+ window.
+Excel files
+The spreadsheet that contains the 
+.dtf
+ data.
+ [Refresh button]
+Loads the form values for any changes in the spreadsheet file.
+Excel sheet
+The sheet that contains the 
+.dtf
+ data.
+Import [button]
+Imports the daily tons data from the selected sheet in the 
+Excel files
+ spreadsheet.
+Display
+Constraint
+Selected: The constraint display options are available.
+Cleared: The constraint display options are unavailable
+Note
+: The section below the check box is available. That is:
+Attribute
+Value
+Automatically select constrained rings
+Validate constraints
+Text
+ and icons for the plot display
+Attribute
+The constraint that you want to apply.
+Value
+The name of the constraint attribute.
+Automatically select constrained rings
+The constrained rings are selected.
+The constrained rings are not selected.
+Validate constraints
+The constraints are validated and the result is displayed in the 
+Message
+ window.
+Text
+Selected: Displays the 
+Select plot display option
+ form in which you can select the plot display options to be displayed in the 
+Graphics
+ window.
+Cleared: The icons for plot display are not available.
+Plot display options:
+When you select the 
+Text
+ check box, you can choose any option in the list on the 
+Select plot display option
+ form and the corresponding label appears in the 
+Graphics
+ window. The following 
+Plot display options
+ are available on the 
+Select plot display option
+ form:
+Comment
+idle days
+Rating
+User status
+Status
+Actual
+Order
+Extra
+Past
+Target
+To Date
+Remain
+% Drawn
+% Deviation for month
+Min Tons
+Max tons
+G1
+G2
+G3
+Moves the display text upwards in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Moves the display text downwards in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Moves the display text to the right in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Moves the display text to the left in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Increases the display text size in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Decreases the display text size in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Increases the number of decimal places in the display text in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Decreases the number of decimal places in the display text in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Refreshes the display text in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Resets the attributes of the display text in the 
+Graphics
+ window.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Use offsets when displaying data.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Displays the 
+Draw Management System
+ information in the 
+Properties
+ pane for a selected point.
+Note
+: The icon is available only when the 
+Constraint
+ and 
+Text
+ check boxes are selected.
+Group reports [button]
+Generates the group, pb, and sector summary reports.
+Tunnel reports [button]
+Generates the tunnel reports.
+Validation options [button]
+Performs the validations on the DMS scenario. The output is then displayed in 
+Graphics
+.
+The 
+Validation options
+ form appears in which you can select an option from a list.
+The 
+Validation options
+ are:
+Show load and end info and violations
+Show internal DCBL violations
+Show tunnel directions
+Show drill sets
+Additional DMS utilities [button]
+Displays the 
+Additional DMS utilities
+ form where you can select the DMS utility function that you want to perform.
+The utilities are:
+Update dpt sequence from current scenario
+Select active rings (for now)
+Use table sheet to make import files and BDMS buckets
+Report activities for next periods (activities sheet)
+Restore scenario from backup to current
+Adjust DBL dates for selected rings
+Excel report of scenario activities for current shift
+Export DMS feeder table to external
+Face shape (venter factor) report
+Import DMSFEEDER from Excel
+Automine import [button]
+Import DMS values using SQL.
+Close DMS [button]
+Ends the current DMS session.
+Project output
+Project name
+The path of the output project file name, generated by the DMS/DTF function.
+Draw points
+The name of the output draw points .
+sdm
+ file.
+ Buttons on the 
+Caving detailed tons file tool kit
+ form
+Field
+Description
+Save
+Saves the values in the 
+.xml
+ file.
+Key profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the draw management system key profile.
+User profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to define a reference list between user status codes and system status codes.
+Economic profile
+Opens the 
+Caving advanced profile
+ form. You can use the form to update the economic parameters for draw points, depending upon the materials collected by each draw cone.
+Close tab
+Closes this form.
+Columns on the 
+Caving detailed tons file tool kit
+ form
+Column
+Description
+Active
+Selected: The advanced profile setting is applied.
+Cleared: The advanced profile setting is not applied.
+Name
+The name of the attribute imported from the profile that is already defined for the playback tool.
+Value
+The value for the attribute.
+Comment
+The description of the attribute that is defined for a profile.
+Note
+: You can also add, delete, or insert values for one or more rows for generating a different output.
+ Fields on the 
+Caving advanced profile
+ form
+using the Key profile button
+Field
+Description
+XY_RATING
+The rating from percentage draw (XY Curve).
+XY_IDLE
+The rating from idle days.
+XY_TONS
+The rating from the monthly tons target.
+XY_FVV
+The rating from the monthly tons target.
+SCENARIO_WORK
+The workspace for scenarios.
+SCENARIO
+The name of the base scenario.
+The 
+.sdm
+ file contains attributes for the current scenario that you can view in the 
+Properties
+ window. A prefix, 
+<name_of_the_ scenario>
+, is appended to the attribute name. For example, if the value of SCENARIO is 
+Run03
+, the prefix 
+Run03_
+ is appended to the attribute name, like, 
+Run03_SEQUENCE
+.
+SCENARIO_BACKUP
+The backup workspace for scenarios.
+If the field is applied, the 
+.sdm
+ file contains attributes with the prefix 
+NEXT_
+ that contains the backup for the current scenario. You can view the attributes in the 
+Properties
+ window.
+USE_GRADES
+The grades are fetched from a location according to the given value. The values that you can enter are: 1 to get from the DMS buckets, 2 to get from rings, and 0 to not use grades.
+USE_DMSFEEDER
+The old or new DMSFEEDER table is used according to the given value. The values that you can enter are: 1 to use the old DMSFEEDER table, 2 to use the new DMSFEEDER table, and 0 to not use the DMSFEEDER table.
+FORMAT_ORDER
+The values that you can enter are: greater than 1 for the export format and 0 to not use the format order.
+DISPLAY_WORK
+The workspace to store the text display.
+DISPLAY_BUCKET
+The bucket to store the text display.
+NSIM
+The number of periods to simulate.
+PLOT_SAVE
+The screen image is plotted to the file.
+FEEDER_TABLE
+The name of the feeder table if the USE_DMSFEEDER value is 0.
+FEEDER_REMOTE
+The feeder table on the remote SQL database.
+REMOTE_IMPORT
+The option to import remotely with 
+Generate order
+.
+LOCAL_IMPORT
+The local import format option.
+REMOTE_EXPORT
+The option to export remotely with 
+Generate order
+.
+DRILL_EXPORT
+The option to include drill information in DMSFEEDER.
+DEBUG
+Extra messages are displayed in the 
+Message
+ window.
+DMS_UTIL
+The bucket name for the DMS Util bucket.
+DMS_UTIL_WORK
+Workspace for DMS Util buckets.
+BASELINE
+The bucket for baseline distances.
+BASELINE_WORK
+The workspace for baseline distances.
+ONE_STOP_MODE
+One step is enabled (DTF import and generate).
+ Fields on the 
+Caving advanced profile
+ form
+using the User profile button
+Field
+Description
+Active
+User to system status codes.
+Loading
+The first value is user status.
+Charged
+The second value is system status.
+Charge
+The system status codes are fixed.
+Blasted
+The first character in system is upper case.
+Blast
+Blast.
+Drilled
+Drill default.
+Drill
+Alternate code for drill default.
+HangUp
+HangUp. The values that you can enter are: active or hangup.
+Planned
+Planned (Do not use blanks). 
+Closed
+Closed. 
+TempClosed
+Closed temporarily.
+Special
+Special.
+Fields on the 
+Caving advanced profile
+ form using the 
+Economic profile
+ button
+ Fields
+ Description
+MCOST 
+ Defines the mining cost per ton if not already defined in the dollar value block model (keyword DOLLAR).
+CUTDOL
+The cutoff value for the height of the column of material above the draw point which you want to extract.
+Add grade elements below
+The grade elements are entered in the rows below and their revenue factors are entered in the 
+Description
+ field.
+Cu
+Enter the revenue factor for Cu element (here) or any other grade element you define in the field. The revenue factor is calculated as dollar per ton. You include the metallurgy recoveries such as mining, processing, and so on when calculating the revenue factor for an element. 
+Note
+: When you define NSR grade element in the field, enter a revenue factor value 1 in the 
+Description
+ field. NSR models contain the Net Smelter Return (NSR) values which is the net revenue that the owner of a mining property receives from the sale of the mines metal or non-metal products leaving the transportation and refining costs.
+Copyright © 
+2025
+Dassault Systèmes
+Open topic with navigation
