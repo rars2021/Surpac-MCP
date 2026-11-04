@@ -1,6 +1,6 @@
 ######################################################################
 #
-# Macro Name    : c:/softminsme/surpac mcp/_salidas/exp1/grabado1.tcl
+# Macro Name    : C:/Dev-Rars/softmin/surpac-mcp/_salidas/exp1/grabado1.tcl
 #
 # Version       : Surpac 7.9 (x64)
 #

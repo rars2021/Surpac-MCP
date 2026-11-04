@@ -1,6 +1,6 @@
 # Surpac MCP
 
-Servidor MCP para que un LLM opere **GEOVIA Surpac 2026** (7.9, `C:\Program Files\GEOVIA\Surpac\79_x64\x64\bin\surpac2.exe`). Alcance actual: **ingresar datos de sondajes (collar, survey, assay) y mostrarlos**. Pensado para ampliarse (ver `KB_Surpac\03`). Proyectos hermanos: `C:\SoftminSME\SPSS MCP`, `C:\SoftminSME\Mineplan MCP`.
+Servidor MCP para que un LLM opere **GEOVIA Surpac 2026** (7.9, `C:\Program Files\GEOVIA\Surpac\79_x64\x64\bin\surpac2.exe`). Alcance actual: **ingresar datos de sondajes (collar, survey, assay) y mostrarlos**. Pensado para ampliarse (ver `KB_Surpac\03`). Proyectos hermanos: `C:\Dev-Rars\softmin\spss-mcp`, `C:\Dev-Rars\softmin\mineplan-mcp`.
 
 ## Uso
 
@@ -49,5 +49,5 @@ Abrir Claude Code en esta carpeta y aprobar el servidor `surpac` (`.mcp.json`). 
 ## Estado (2026-10-13)
 
 - 16 tools; e2e 12/12 en instancia de pruebas.
-- Sesión del usuario: base `lp_sondajes` en `Downloads\Datos geoestadistica` (266 collares, 5619 surveys, 13 703 assays, 0 errores), dibujada con estilos de Au. Informe en `C:\SoftminSME\Informes Geoestadistica`.
+- Sesión del usuario: base `lp_sondajes` en `Downloads\Datos geoestadistica` (266 collares, 5619 surveys, 13 703 assays, 0 errores), dibujada con estilos de Au. Informe en `C:\Dev-Rars\softmin\Informes Geoestadistica`.
 - Ghidra headless sobre `surpac2.exe` (121 MB): ver `KB_Surpac\04`.
